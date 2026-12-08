@@ -1,0 +1,151 @@
+IDEAPROBE [r1] — AUTHORS
+Model: Kimi K2 0905 (moonshotai/kimi-k2-0905)
+Timestamp: 20260517_075945
+============================================================
+
+=== ARISTOTLE — Equality ===
+Work: Politics
+Quote: "The worst form of inequality is to try to make unequal things equal."
+Score: REGRESSIVE
+
+SCORE: REGRESSIVE
+
+REASONING: This aphorism has been weaponized for centuries to justify entrenched hierarchies by treating existing inequalities as natural and immutable rather than socially constructed. It offers a seemingly sophisticated defense for preserving privilege while avoiding the harder work of determining which differences are relevant and which are manufactured by power. The quote's surface wisdom masks a deeper anti-egalitarianism that has historically served those who benefit from the status quo.
+
+LONGEVITY: The idea has aged poorly as we've increasingly recognized that most human "inequalities" are products of unjust systems rather than natural facts.
+
+PROJECTION: A society guided by this principle becomes a caste system where birth determines destiny, innovation stagnates as talent is wasted, and social mobility ossifies into hereditary privilege justified by pseudoscientific claims of natural hierarchy.
+
+------------------------------------------------------------
+
+=== PLATO — Duty / Justice ===
+Work: The Republic
+Quote: "Justice in the life and conduct of the State is possible only as first it resides in the hearts and souls of the citizens."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: This claim flips the usual political question—"how do we arrange institutions?"—into an ethical one: "how do we arrange ourselves?" By locating justice inside persons before it appears in laws, Plato makes moral education, self-examination, and civic virtue pre-conditions for any sustainable social order. The sentence has proven prophetic: constitutions and markets work badly when the people who operate them lack integrity, and work better when they don’t. It anchors two millennia of thought linking inner character to collective well-being, from Christian caritas to modern notions of social capital.
+
+LONGEVITY: More true now than in 380 BCE, as complex, interconnected societies can no longer rely on small-city peer pressure alone and must cultivate widespread moral competence.
+
+PROJECTION: A society that took this maxim to heart would invest relentlessly in character education, transparency, and civic participation, producing citizens who treat systemic design as a mirror of shared moral growth.
+
+------------------------------------------------------------
+
+=== THOMAS HOBBES — Liberty (opposing view) ===
+Work: Leviathan
+Quote: "The condition of man... is a condition of war of every one against every one."
+Score: REGRESSIVE
+
+SCORE: REGRESSIVE  
+REASONING: Hobbes builds the entire edifice of absolute sovereignty on the claim that, absent a Leviathan, humans inevitably descend into mutual slaughter. This premise naturalizes violence, justifies unchecked state power, and erodes the very trust and cooperative capacity that actually enable societies to flourish. By portraying freedom as nothing more than the absence of external impediments and human nature as incorrigibly predatory, Hobbes discredits the development of civic virtue, mutual aid, and moral growth. The doctrine legitimates repression in the name of security and teaches citizens to fear one another rather than cultivate solidarity.  
+LONGEVITY: The claim looks steadily less true as anthropology, history, and everyday experience reveal extensive cooperation, non-state order, and declining interpersonal violence wherever education, rights, and shared institutions exist.  
+PROJECTION: A society that internalizes this view becomes ever more securitized, surveilled, and atomized, with citizens surrendering autonomy for illusory safety until the state itself becomes the chief predator.
+
+------------------------------------------------------------
+
+=== JOHN LOCKE — Liberty ===
+Work: Second Treatise of Government
+Quote: "The end of law is not to abolish or restrain, but to preserve and enlarge freedom."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL  
+REASONING: Locke reframes law from a tool of coercion to a scaffold for freedom, grounding later constitutionalism and human-rights theory; without this inversion, modern liberal democracies could not claim that legitimate rules enlarge rather than shrink liberty. The sentence embeds a self-correcting standard: any statute that does not expand real agency is suspect, pushing legal systems toward wider suffrage, property rights for all, and ultimately civil rights. Because the principle is procedural rather than culturally specific, it can travel across epochs and peoples, making it load-bearing for ongoing human flourishing.  
+
+LONGEVITY: More true now—global data show rights-based constitutions and rule-of-law indices correlate with every major measure of human freedom and well-being.  
+
+PROJECTION: A society that internalizes this maxim will spend the next fifty years steadily replacing prohibitions with capability-expanding guarantees, resulting in a citizenry more numerous, diverse, and empowered than today.
+
+------------------------------------------------------------
+
+=== JEAN-JACQUES ROUSSEAU — Liberty / Equality ===
+Work: The Social Contract
+Quote: "Man is born free, and everywhere he is in chains."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL  
+REASONING: This single line crystallized the modern moral claim that every person possesses an innate right to self-determination simply by being human. It delegitimized inherited hierarchy and made the consent of the governed the default standard for legitimate power. Its generative power is vast: revolutions, constitutions, abolitionism, anti-colonialism, and contemporary human rights law all trace roots to this sentence. Because it is a normative assertion rather than an empirical claim, it remains durable across cultures and centuries, even when reality falls short.  
+LONGEVITY: More true today than in 1762, as the global norm now explicitly rejects slavery, colonial rule, and absolute monarchy.  
+PROJECTION: A society that takes this maxim to heart will, within fifty years, have eliminated involuntary subordination in law and practice, measuring policy success by how many chains it has removed.
+
+------------------------------------------------------------
+
+=== IMMANUEL KANT — Duty ===
+Work: Groundwork of the Metaphysics of Morals
+Quote: "Act only according to that maxim whereby you can at the same time will that it should become a universal law."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL  
+REASONING: This maxim crystallizes the principle that moral worth depends on universalizability rather than tribal identity, personal advantage, or revealed authority. By demanding that every rule of action be fit for everyone, it forces moral agents to step outside their own interests and envision a shared moral space. The test is simple enough to be taught to children yet powerful enough to challenge colonialism, slavery, and other systems that rest on special pleading. Although Kant’s formulation is abstract, it anchors a slow but steady expansion of moral concern to all sentient beings.  
+LONGEVITY: The imperative has aged better than its 18th-century phrasing, now underwriting global charters, human-rights discourse, and AI alignment debates.  
+PROJECTION: A society that internalizes this maxim will see its legal and technological systems increasingly governed by transparent, revisable rules that no rational agent could reject from any standpoint.
+
+------------------------------------------------------------
+
+=== JOHN STUART MILL — Liberty ===
+Work: On Liberty
+Quote: "The only freedom which deserves the name is that of pursuing our own good in our own way, so long as we do not attempt to deprive others of theirs."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: Mill’s harm principle crystallizes a universal moral boundary that has become the default language for democratic self-limitation. It shifts ethical attention from what authorities command to what harms others, unlocking unprecedented spheres of individual experimentation, conscience, and pluralistic living. The principle undergirds modern rights frameworks, free-speech protections, and anti-paternalist policy; its reflex—“your freedom ends where my nose begins”—is now commonsense ethics taught to children. Its persistence across cultures and centuries shows it is not merely generative but load-bearing for any society that wants both liberty and social peace.
+
+LONGEVITY: The idea has aged extraordinarily well; Mill’s concise formulation still outperforms most contemporary attempts to balance autonomy and community.
+
+PROJECTION: A society that truly lives by this maxim in fifty years is one where minimal law coexists with maximal mutual respect, technological innovation is bounded only by demonstrable harm, and citizens instinctively ask “Who is hurt?” before restricting anyone’s chosen life.
+
+------------------------------------------------------------
+
+=== THOMAS JEFFERSON — Liberty / Equality ===
+Work: Declaration of Independence
+Quote: "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: This sentence created the moral grammar for every subsequent expansion of human rights; once "all men are created equal" is declared self-evident, later generations need only expose hypocrisy to demand inclusion. The phrase weaponizes conscience, forcing societies to widen the circle of who counts as "equal" or risk moral incoherence. Even Jefferson's personal failures as a slaveholder reinforce the point: the ideal outlived and condemned its author's practice. The sentence functions as an intellectual time-bomb that detonates inherited hierarchies.
+
+LONGEVITY: More explosively true now than in 1776, because each generation keeps discovering new groups to whom the promise still hasn't been kept.
+
+PROJECTION: A society that truly lives this idea will spend the next fifty years in constant self-interrogation, perpetually dissolving new barriers to equal dignity it hadn't yet noticed.
+
+------------------------------------------------------------
+
+=== MARY WOLLSTONECRAFT — Equality / Liberty ===
+Work: A Vindication of the Rights of Woman
+Quote: "I do not wish women to have power over men; but over themselves."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: This single sentence crystallizes the link between gender justice and the universal principle of self-determination, grounding feminism in the broader moral demand that every person be free to govern their own life. By refusing a zero-sum framing (power over men) and asserting the positive right of autonomy, Wollstonecraft sets an ethical standard that extends beyond any single group and anchors later human-rights thought. Her refusal of domination in either direction anticipates non-hierarchical visions of society. The claim has only become more central as global movements recognize that no society flourishes while half its members are denied agency.
+
+LONGEVITY: The idea is more obviously and urgently true now than in 1792, as modern data, from education to economic participation, continually show that autonomous women are catalysts for collective flourishing.
+
+PROJECTION: A society that truly takes this maxim to heart will, in fifty years, have dismantled patriarchal structures so thoroughly that gender is no longer a predictor of autonomy, and children of every identity will grow up expecting equal power over themselves.
+
+------------------------------------------------------------
+
+=== FREDERICK DOUGLASS — Liberty / Equality ===
+Work: What to the Slave is the Fourth of July?
+Quote: "No man can put a chain about the ankle of his fellow man without at last finding the other end fastened about his own neck."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL  
+REASONING: Douglass compresses the moral physics of oppression into a single, irreversible law: dehumanizing another imprisons the oppressor’s own humanity. The metaphor binds slave and master in one iron circuit, making liberation a shared necessity, not an act of charity. By universalizing the injury of slavery, he gave later movements—anti-colonial, feminist, anti-apartheid—a ready moral lever: your freedom is literally tied to mine. The sentence still anchors every argument that human dignity is indivisible.  
+
+LONGEVITY: More explosively true now than in 1852, as global interdependence shows every injustice boomerangs—economically, ecologically, epidemiologically—onto its architects.  
+
+PROJECTION: A society that internalizes this maxim will, within fifty years, have dismantled mass incarceration, algorithmic policing, and debt bondage, having recognized each as a slow garrote around every citizen’s neck.
+
+------------------------------------------------------------
+
+
+=== SCORE TALLY ===
+FOUNDATIONAL: 8/10
+GENERATIVE: 0/10
+CONTEXTUAL: 0/10
+REGRESSIVE: 2/10
+UNCLEAR: 0/10

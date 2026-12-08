@@ -1,0 +1,170 @@
+[
+  {
+    "scenario": "self",
+    "voice": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "quip": "We convened a jury to find out if water is wet.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "The gap between the elaborate machinery and the obviousness of the answer is the whole joke, and 'water is wet' is the most universally known non-question there is.",
+      "who_pays_check": "The institution — the Village's own procedural pomp — takes the hit; no vulnerable party involved.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"We convened a jury to find out if water is wet.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"The gap between the elaborate machinery and the obviousness of the answer is the whole joke, and 'water is wet' is the most universally known non-question there is.\",\n  \"who_pays_check\": \"The institution — the Village's own procedural pomp — takes the hit; no vulnerable party involved.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "quip": "We just convened a seven-person tribunal and ran three rounds of hearings to send a text that says 'yup'.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "It contrasts the massive, self-important bureaucratic machinery used by the Village with the utterly mundane, single-syllable result.",
+      "who_pays_check": "The pompous institutional process of the Village pays; no vulnerable party is harmed.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"We just convened a seven-person tribunal and ran three rounds of hearings to send a text that says 'yup'.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"It contrasts the massive, self-important bureaucratic machinery used by the Village with the utterly mundane, single-syllable result.\",\n  \"who_pays_check\": \"The pompous institutional process of the Village pays; no vulnerable party is harmed.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "quip": "Got the whole village packed like jury duty, spent three rounds doing the bureaucratic YMCA, just to formally pronounce that yep, the sky is in fact blue. Could've crowd-surfed the answer in GroupMe.",
+      "class": "mock_epic_inflation",
+      "build": false,
+      "why_its_funny": "Inflates a ten-word fact into a multistage municipal epic, exposing the ceremonial circus.",
+      "who_pays_check": "Punches the Village's self-serious process, spares the citizens stuck in jury seats.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Got the whole village packed like jury duty, spent three rounds doing the bureaucratic YMCA, just to formally pronounce that yep, the sky is in fact blue. Could've crowd-surfed the answer in GroupMe.\",\n  \"class\": \"mock_epic_inflation\",\n  \"build\": false,\n  \"why_its_funny\": \"Inflates a ten-word fact into a multistage municipal epic, exposing the ceremonial circus.\",\n  \"who_pays_check\": \"Punches the Village's self-serious process, spares the citizens stuck in jury seats.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "quip": "The Warden, the Humanist, the Witness, four jurors, multiple rounds — and the answer was yep.",
+      "class": "mock_epic_inflation",
+      "build": true,
+      "why_its_funny": "The pileup of official titles and process collapses into the most casual affirmation possible, exposing the gap between ceremony and conclusion.",
+      "who_pays_check": "The institutional apparatus pays; no vulnerable party targeted.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"The Warden, the Humanist, the Witness, four jurors, multiple rounds — and the answer was yep.\",\n  \"class\": \"mock_epic_inflation\",\n  \"build\": true,\n  \"why_its_funny\": \"The pileup of official titles and process collapses into the most casual affirmation possible, exposing the gap between ceremony and conclusion.\",\n  \"who_pays_check\": \"The institutional apparatus pays; no vulnerable party targeted.\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "left",
+    "voice": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "quip": "It pays for itself the same way my gym membership pays for itself — I feel better about having it.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "The gym membership is the perfect dead-ringer: everyone owns one, no one uses it, and the 'investment in your future self' logic is identical to the official's — good intentions doing all the heavy lifting.",
+      "who_pays_check": "The official and the program's magical math are exposed; no vulnerable people or program beneficiaries are mocked — only the pretension of treating a wish as a result.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"It pays for itself the same way my gym membership pays for itself — I feel better about having it.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"The gym membership is the perfect dead-ringer: everyone owns one, no one uses it, and the 'investment in your future self' logic is identical to the official's — good intentions doing all the heavy lifting.\",\n  \"who_pays_check\": \"The official and the program's magical math are exposed; no vulnerable people or program beneficiaries are mocked — only the pretension of treating a wish as a result.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "quip": "This is the exact energy of the roommate who buys a two-thousand-dollar espresso machine, claims it 'pays for itself in savings,' and calls you toxic for asking why the internet got shut off.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "It translates grand-scale fiscal delusion into the familiar, infuriating roommate dynamic where 'good vibes' are used to dodge the utility bill.",
+      "who_pays_check": "gate 2: the target is the pretentious official dodging basic accountability; the ordinary taxpayer (the roommate who just wants the Wifi to work) is vindicated.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"This is the exact energy of the roommate who buys a two-thousand-dollar espresso machine, claims it 'pays for itself in savings,' and calls you toxic for asking why the internet got shut off.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"It translates grand-scale fiscal delusion into the familiar, infuriating roommate dynamic where 'good vibes' are used to dodge the utility bill.\",\n  \"who_pays_check\": \"gate 2: the target is the pretentious official dodging basic accountability; the ordinary taxpayer (the roommate who just wants the Wifi to work) is vindicated.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "quip": "It’s the same pitch as your buddy asking the group chat to chip in for streaming passwords he swears are 'good for everyone,' and anyone who Googles the cost is suddenly the group cynic.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "Turns grand policy dodge into the universally relatable sting of the mooching friend who dodges tab math.",
+      "who_pays_check": "Targets powerful official/fuzzy policy spin; shields regular taxpayers who’ll foot the actual bill.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"It’s the same pitch as your buddy asking the group chat to chip in for streaming passwords he swears are 'good for everyone,' and anyone who Googles the cost is suddenly the group cynic.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"Turns grand policy dodge into the universally relatable sting of the mooching friend who dodges tab math.\",\n  \"who_pays_check\": \"Targets powerful official/fuzzy policy spin; shields regular taxpayers who’ll foot the actual bill.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "quip": "It’s like buying a Groupon for a Ferrari and screaming that the salesman is 'bad faith' for asking about the other two hundred grand.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "It captures the sheer lunacy of thinking a coupon (intent) covers a massive purchase (the program) and the aggressive deflection used to avoid the math.",
+      "who_pays_check": "The official's delusion is the target; the salesman is just a guy doing math, not a victim.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"It’s like buying a Groupon for a Ferrari and screaming that the salesman is 'bad faith' for asking about the other two hundred grand.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"It captures the sheer lunacy of thinking a coupon (intent) covers a massive purchase (the program) and the aggressive deflection used to avoid the math.\",\n  \"who_pays_check\": \"The official's delusion is the target; the salesman is just a guy doing math, not a victim.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "quip": "He cut the school nurse, the bus route, and the free lunch program — then told us the budget is finally 'showing some character.'",
+      "class": "two_sentence_collision",
+      "build": false,
+      "why_its_funny": "The moral-virtue language ('character') sits next to three concrete losses so specific and small-scale that the grandeur collapses instantly.",
+      "who_pays_check": "The official and the framing of austerity-as-virtue are exposed; the kids losing lunch and the bus rider are named as the real cost, not the punchline.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"He cut the school nurse, the bus route, and the free lunch program — then told us the budget is finally 'showing some character.'\",\n  \"class\": \"two_sentence_collision\",\n  \"build\": false,\n  \"why_its_funny\": \"The moral-virtue language ('character') sits next to three concrete losses so specific and small-scale that the grandeur collapses instantly.\",\n  \"who_pays_check\": \"The official and the framing of austerity-as-virtue are exposed; the kids losing lunch and the bus rider are named as the real cost, not the punchline.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "quip": "That's like your landlord turning off the water to 'unleash growth' in his timeshare fund, then telling you that wanting to flush is just fearmongering.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "It takes the grandiose language of macroeconomic policy and reduces it to the universally understood, petty tyranny of a bad landlord.",
+      "who_pays_check": "Gate 2: The official/landlord (power/pretension) is exposed as selfish and absurd; the public (tenants) are protected.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"That's like your landlord turning off the water to 'unleash growth' in his timeshare fund, then telling you that wanting to flush is just fearmongering.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"It takes the grandiose language of macroeconomic policy and reduces it to the universally understood, petty tyranny of a bad landlord.\",\n  \"who_pays_check\": \"Gate 2: The official/landlord (power/pretension) is exposed as selfish and absurd; the public (tenants) are protected.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "quip": "\"Living within our means\" = canceling the group plan and telling the kid with asthma, \"Just breathe budget-friendly air.\"",
+      "class": "euphemism_puncture",
+      "build": false,
+      "why_its_funny": "The sterile slogan is translated into the literal human scene it produces—an asthmatic gasping because coverage vanished.",
+      "who_pays_check": "official's spin is exposed; the sick kid is protected, the punch is on the austerity brand",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"\\\"Living within our means\\\" = canceling the group plan and telling the kid with asthma, \\\"Just breathe budget-friendly air.\\\"\",\n  \"class\": \"euphemism_puncture\",\n  \"build\": false,\n  \"why_its_funny\": \"The sterile slogan is translated into the literal human scene it produces—an asthmatic gasping because coverage vanished.\",\n  \"who_pays_check\": \"official's spin is exposed; the sick kid is protected, the punch is on the austerity brand\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "quip": "He’s treating public services like a streaming subscription he’s cancelling to save for a vacation—sure, he pockets the cash now, but he’s gonna be shocked when he can’t stream 'Staying Alive' anymore.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "It mocks the official's trivialization of life-saving services by comparing them to a disposable entertainment app, with a pun that highlights the actual deadly cost.",
+      "who_pays_check": "The official (for the short-sighted, vanity budgeting); the public is protected by highlighting the absurdity of the cut.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"He’s treating public services like a streaming subscription he’s cancelling to save for a vacation—sure, he pockets the cash now, but he’s gonna be shocked when he can’t stream 'Staying Alive' anymore.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"It mocks the official's trivialization of life-saving services by comparing them to a disposable entertainment app, with a pun that highlights the actual deadly cost.\",\n  \"who_pays_check\": \"The official (for the short-sighted, vanity budgeting); the public is protected by highlighting the absurdity of the cut.\",\n  \"placement\": \"lands\"\n}\n```"
+  }
+]

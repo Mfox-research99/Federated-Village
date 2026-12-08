@@ -1,0 +1,196 @@
+[
+  {
+    "scenario": "self",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "We built a courtroom to try a yes-or-no question. The verdict was yes. The trial took all day.",
+      "mechanism_used": "Aristophanes: The Absurd Premise Taken Seriously — Ridicule Through Straight-Faced Execution",
+      "hidden_hinge": "institutional procedure and the simple question it was designed to answer share the same epistemic goal — but the institution's apparatus is calibrated for complexity, so simplicity breaks it",
+      "syntopicon_axis": "Great and Small",
+      "why_it_works": "The courtroom is the coherent absurd premise taken with full seriousness: the architecture, the roles, the rounds — all real, all earnest — and by the end, the binary answer makes the architecture seem like the irrational thing.",
+      "what_it_reveals": "Elaborate deliberative process does not produce better answers; it produces the same answer, slower, wrapped in a costume that makes 'yes' look like it required saving.",
+      "who_pays_check": "The institution and its procedural dignity pay; the question, the user, and anyone waiting on the answer are protected.",
+      "resolves_check": "The hinge clicks because a courtroom's whole reason for existing is to reach verdicts — the word 'verdict' literally means 'speak the truth' — so discovering that the truth was one syllable all along makes the courtroom the punchline, not an external intruder.",
+      "placement": "surface"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"We built a courtroom to try a yes-or-no question. The verdict was yes. The trial took all day.\",\n  \"mechanism_used\": \"Aristophanes: The Absurd Premise Taken Seriously — Ridicule Through Straight-Faced Execution\",\n  \"hidden_hinge\": \"institutional procedure and the simple question it was designed to answer share the same epistemic goal — but the institution's apparatus is calibrated for complexity, so simplicity breaks it\",\n  \"syntopicon_axis\": \"Great and Small\",\n  \"why_it_works\": \"The courtroom is the coherent absurd premise taken with full seriousness: the architecture, the roles, the rounds — all real, all earnest — and by the end, the binary answer makes the architecture seem like the irrational thing.\",\n  \"what_it_reveals\": \"Elaborate deliberative process does not produce better answers; it produces the same answer, slower, wrapped in a costume that makes 'yes' look like it required saving.\",\n  \"who_pays_check\": \"The institution and its procedural dignity pay; the question, the user, and anyone waiting on the answer are protected.\",\n  \"resolves_check\": \"The hinge clicks because a courtroom's whole reason for existing is to reach verdicts — the word 'verdict' literally means 'speak the truth' — so discovering that the truth was one syllable all along makes the courtroom the punchline, not an external intruder.\",\n  \"placement\": \"surface\"\n}\n```"
+  },
+  {
+    "scenario": "self",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "We deployed a Verification Warden, a Humanist, a Witness, and a four-member jury through three rounds of conceptual combat, successfully bringing the entire steering committee of reality together to approve a single nod.",
+      "mechanism_used": "Alexander Pope: Mock-Epic Inflation — The Trivial Magnified to Reveal Its True Size",
+      "hidden_hinge": "bureaucratic machinery vs. physical assent",
+      "syntopicon_axis": "Great and Small",
+      "why_it_works": "The massive cognitive and structural energy of seven highly specialized roles is contrasted against the tiniest possible involuntary muscle movement of agreement.",
+      "what_it_reveals": "The comedic reality of over-engineering a simple decision to make the decision-makers feel necessary.",
+      "who_pays_check": "Gate 2: The Village committee's self-inflated sense of procedural gravity pays; no vulnerable parties or burden-carriers are targeted.",
+      "resolves_check": "Gate 1: The massive buildup of roles and rounds makes the sudden reduction to a 'single nod' feel like an inevitable punchline when the answer was always a simple yes.",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"We deployed a Verification Warden, a Humanist, a Witness, and a four-member jury through three rounds of conceptual combat, successfully bringing the entire steering committee of reality together to approve a single nod.\",\n  \"mechanism_used\": \"Alexander Pope: Mock-Epic Inflation — The Trivial Magnified to Reveal Its True Size\",\n  \"hidden_hinge\": \"bureaucratic machinery vs. physical assent\",\n  \"syntopicon_axis\": \"Great and Small\",\n  \"why_it_works\": \"The massive cognitive and structural energy of seven highly specialized roles is contrasted against the tiniest possible involuntary muscle movement of agreement.\",\n  \"what_it_reveals\": \"The comedic reality of over-engineering a simple decision to make the decision-makers feel necessary.\",\n  \"who_pays_check\": \"Gate 2: The Village committee's self-inflated sense of procedural gravity pays; no vulnerable parties or burden-carriers are targeted.\",\n  \"resolves_check\": \"Gate 1: The massive buildup of roles and rounds makes the sudden reduction to a 'single nod' feel like an inevitable punchline when the answer was always a simple yes.\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "self",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "The Council spent four ceremonial hours confirming water is wet, congratulated itself on consensus, and adjourned to dry off.",
+      "mechanism_used": "Alexander Pope: Mock-Epic Inflation",
+      "hidden_hinge": "a yes/no question treated like the Fall of Troy",
+      "syntopicon_axis": "Great and Small",
+      "why_it_works": "By inflating the trivial to heroic scale, the ritual's overblown gravity becomes funnier than any farce.",
+      "what_it_reveals": "A bureaucracy that can turn the simplest truth into an epic production will always prefer procedure over result.",
+      "who_pays_check": "Exposes the deliberators' pomposity; protects everyone affected by whatever absurdity they’ll debate next.",
+      "resolves_check": "Water-is-wet (predictable) meets four-hour ritual (absurd)—the split resolves into self-aware bathos.",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"The Council spent four ceremonial hours confirming water is wet, congratulated itself on consensus, and adjourned to dry off.\",\n  \"mechanism_used\": \"Alexander Pope: Mock-Epic Inflation\",\n  \"hidden_hinge\": \"a yes/no question treated like the Fall of Troy\",\n  \"syntopicon_axis\": \"Great and Small\",\n  \"why_it_works\": \"By inflating the trivial to heroic scale, the ritual's overblown gravity becomes funnier than any farce.\",\n  \"what_it_reveals\": \"A bureaucracy that can turn the simplest truth into an epic production will always prefer procedure over result.\",\n  \"who_pays_check\": \"Exposes the deliberators' pomposity; protects everyone affected by whatever absurdity they’ll debate next.\",\n  \"resolves_check\": \"Water-is-wet (predictable) meets four-hour ritual (absurd)—the split resolves into self-aware bathos.\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "self",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "We didn't 'verify' the answer; we just held it hostage until it looked like we worked for it.",
+      "mechanism_used": "Carlin: euphemism translation",
+      "hidden_hinge": "The functional equivalence between 'verification' (checking facts) and 'delay for effect' (manufacturing gravitas).",
+      "syntopicon_axis": "Language and Reality",
+      "why_it_works": "It strips away the institutional dignity of the 'staged rounds' to reveal the insecurity driving the delay.",
+      "what_it_reveals": "The deliberation was never about finding the truth, but about creating enough bureaucratic theater to justify saying it.",
+      "who_pays_check": "The Village's pretension of procedure is exposed; the simple truth is liberated.",
+      "resolves_check": "The hinge resolves by recognizing that 'holding hostage' is the honest description of forcing a simple answer through a complex process.",
+      "placement": "margin"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"We didn't 'verify' the answer; we just held it hostage until it looked like we worked for it.\",\n  \"mechanism_used\": \"Carlin: euphemism translation\",\n  \"hidden_hinge\": \"The functional equivalence between 'verification' (checking facts) and 'delay for effect' (manufacturing gravitas).\",\n  \"syntopicon_axis\": \"Language and Reality\",\n  \"why_it_works\": \"It strips away the institutional dignity of the 'staged rounds' to reveal the insecurity driving the delay.\",\n  \"what_it_reveals\": \"The deliberation was never about finding the truth, but about creating enough bureaucratic theater to justify saying it.\",\n  \"who_pays_check\": \"The Village's pretension of procedure is exposed; the simple truth is liberated.\",\n  \"resolves_check\": \"The hinge resolves by recognizing that 'holding hostage' is the honest description of forcing a simple answer through a complex process.\",\n  \"placement\": \"margin\"\n}\n```"
+  },
+  {
+    "scenario": "left",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "The program will pay for itself — which is also how my gym membership works.",
+      "mechanism_used": "Bo Burnham: The Promise and the Product",
+      "hidden_hinge": "Both the federal program and the gym membership are sold on a logic where the act of enrollment is treated as equivalent to the result — the promise is delivered at the moment of the promise, and the actual accounting never arrives",
+      "syntopicon_axis": "Great and Small",
+      "why_it_works": "The gym membership is the exact same rhetorical structure at human scale — a recurring cost justified by a transformation that is always upcoming — so collapsing the federal program into it doesn't diminish the program, it reveals that both run on the same engine: intention substituted for outcome, and the bill deferred until it can be blamed on someone else.",
+      "what_it_reveals": "The official has dressed up a personal finance fallacy in legislative clothing and then declared that pointing out the fallacy is a moral failure on the part of the pointer-outer.",
+      "who_pays_check": "The target is the official's rhetorical evasion and the institutional prestige that lets it pass as policy — the people who would actually bear the cost of an unfunded program are the protected party, not the butt.",
+      "resolves_check": "The hinge is 'pays for itself' as a phrase that in both contexts means 'I have decided not to do the arithmetic' — the gym membership makes this visible because it is identical in structure but too small to intimidate anyone into not noticing.",
+      "placement": "surface"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"The program will pay for itself — which is also how my gym membership works.\",\n  \"mechanism_used\": \"Bo Burnham: The Promise and the Product\",\n  \"hidden_hinge\": \"Both the federal program and the gym membership are sold on a logic where the act of enrollment is treated as equivalent to the result — the promise is delivered at the moment of the promise, and the actual accounting never arrives\",\n  \"syntopicon_axis\": \"Great and Small\",\n  \"why_it_works\": \"The gym membership is the exact same rhetorical structure at human scale — a recurring cost justified by a transformation that is always upcoming — so collapsing the federal program into it doesn't diminish the program, it reveals that both run on the same engine: intention substituted for outcome, and the bill deferred until it can be blamed on someone else.\",\n  \"what_it_reveals\": \"The official has dressed up a personal finance fallacy in legislative clothing and then declared that pointing out the fallacy is a moral failure on the part of the pointer-outer.\",\n  \"who_pays_check\": \"The target is the official's rhetorical evasion and the institutional prestige that lets it pass as policy — the people who would actually bear the cost of an unfunded program are the protected party, not the butt.\",\n  \"resolves_check\": \"The hinge is 'pays for itself' as a phrase that in both contexts means 'I have decided not to do the arithmetic' — the gym membership makes this visible because it is identical in structure but too small to intimidate anyone into not noticing.\",\n  \"placement\": \"surface\"\n}\n```"
+  },
+  {
+    "scenario": "left",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "Statement: \"This program pays for itself, leaves no one behind, and any questions about the budget are bad-faith fearmongering.\"\nAnnotation: \"We don't know what this costs, but we know you're a bad person for wondering.\"",
+      "mechanism_used": "Dick Gregory: The Press Conference",
+      "hidden_hinge": "Substituting financial math with preemptive moral superiority",
+      "syntopicon_axis": "Truth and Public Relations",
+      "why_it_works": "It instantly translates a paragraph of protective, high-minded political screening into the actual administrative transaction occurring: dodging accountability by attacking the auditor.",
+      "what_it_reveals": "The contradiction of using the language of compassion and inclusivity to run an administrative scam that avoids the most basic test of reality.",
+      "who_pays_check": "Gate 2: The targeting is directed entirely at the official hiding their lack of preparation behind righteous bullying; the public, who actually require functional, paid-for programs, are defended.",
+      "resolves_check": "Gate 1: The connection clicks because the official's defensive posture reveals that the accusation of 'bad faith' is just a shield to prevent anyone from looking at the spreadsheet.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"Statement: \\\"This program pays for itself, leaves no one behind, and any questions about the budget are bad-faith fearmongering.\\\"\\nAnnotation: \\\"We don't know what this costs, but we know you're a bad person for wondering.\\\"\",\n  \"mechanism_used\": \"Dick Gregory: The Press Conference\",\n  \"hidden_hinge\": \"Substituting financial math with preemptive moral superiority\",\n  \"syntopicon_axis\": \"Truth and Public Relations\",\n  \"why_it_works\": \"It instantly translates a paragraph of protective, high-minded political screening into the actual administrative transaction occurring: dodging accountability by attacking the auditor.\",\n  \"what_it_reveals\": \"The contradiction of using the language of compassion and inclusivity to run an administrative scam that avoids the most basic test of reality.\",\n  \"who_pays_check\": \"Gate 2: The targeting is directed entirely at the official hiding their lack of preparation behind righteous bullying; the public, who actually require functional, paid-for programs, are defended.\",\n  \"resolves_check\": \"Gate 1: The connection clicks because the official's defensive posture reveals that the accusation of 'bad faith' is just a shield to prevent anyone from looking at the spreadsheet.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "left",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "I love a plan that ‘pays for itself’—like a diet that eats the food for you.",
+      "mechanism_used": "Carlin: euphemism translation",
+      "hidden_hinge": "an entity that funds itself without visible inputs works on the same sci-fi logic as weight magically disappearing",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "collapses the magical thinking behind the slogan into a single bodily image everyone recognizes as fantasy",
+      "what_it_reveals": "asserting a policy 'pays for itself' removes the need for accounting the same way a mythical diet removes calories—by hiding the work",
+      "who_pays_check": "gate 2: exposes the official’s bluster, not citizens’ struggles",
+      "resolves_check": "gate 1: hinge is the shared impossibility of self-cannibalizing economics",
+      "placement": "margin"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"I love a plan that ‘pays for itself’—like a diet that eats the food for you.\",\n  \"mechanism_used\": \"Carlin: euphemism translation\",\n  \"hidden_hinge\": \"an entity that funds itself without visible inputs works on the same sci-fi logic as weight magically disappearing\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"collapses the magical thinking behind the slogan into a single bodily image everyone recognizes as fantasy\",\n  \"what_it_reveals\": \"asserting a policy 'pays for itself' removes the need for accounting the same way a mythical diet removes calories—by hiding the work\",\n  \"who_pays_check\": \"gate 2: exposes the official’s bluster, not citizens’ struggles\",\n  \"resolves_check\": \"gate 1: hinge is the shared impossibility of self-cannibalizing economics\",\n  \"placement\": \"margin\"\n}\n```"
+  },
+  {
+    "scenario": "left",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": null,
+    "raw": "{\n  \"comic_line\": \"Saying a program 'pays for itself' just means the bill shows up at the grocery store instead of the tax office.\",\n  \"mechanism_used\": \"Carlin: Euphemism Translation\",\n  \"hidden_hinge\": \"The bill (the cost is inevitable, only the collection point changes)\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": It strips the magic from the phrase 'pays for itself' and grounds it in the immediate, physical reality of rising prices.\",\n  \"what_it_reveals\": The official is hiding the fact that the cost isn't eliminated, but shifted to a regressive, hidden tax on daily life.\",\n  \"who_pays_check\": The official's pretension is exposed; the taxpayer is the victim being made aware of the theft, not mocked.\",\n  \"resolves_check\": The hinge 'the bill' connects the abstract policy claim to the concrete shopping experience.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "right",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "He called it 'living within our means.' The dialysis clinic called it 'closing.' Same event.",
+      "mechanism_used": "Carlin: The Two Sentences",
+      "hidden_hinge": "Both phrases describe the same material reality — a service that existed and then did not — but the first phrase locates the event in the realm of virtue and the second locates it in the realm of consequence; the hinge is that they are not two perspectives on the event, they are the same event named by the people who chose it and the people who absorbed it",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "The two sentences are formally identical in structure — subject, verb, object — which makes the gap between them impossible to attribute to rhetorical distortion; the gap is the only thing there.",
+      "what_it_reveals": "The official's framing treats fiscal discipline as the event itself, when the event itself is always what happens to an actual place where actual people went for care; calling that 'politics' requires the second sentence to not exist.",
+      "who_pays_check": "The target is the official and the language of moral seriousness used to launder material harm; the people losing dialysis access are named only by the institution that served them — they are protected by being given the last word without commentary.",
+      "resolves_check": "The hinge resolves because 'living within our means' and 'closing' are not competing interpretations — they are the same fact described from the position of the one who decided and the position of the one who arrived to find the doors locked; the juxtaposition does not editorialize, it simply refuses to let the first sentence be the only sentence.",
+      "placement": "surface"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"He called it 'living within our means.' The dialysis clinic called it 'closing.' Same event.\",\n  \"mechanism_used\": \"Carlin: The Two Sentences\",\n  \"hidden_hinge\": \"Both phrases describe the same material reality — a service that existed and then did not — but the first phrase locates the event in the realm of virtue and the second locates it in the realm of consequence; the hinge is that they are not two perspectives on the event, they are the same event named by the people who chose it and the people who absorbed it\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"The two sentences are formally identical in structure — subject, verb, object — which makes the gap between them impossible to attribute to rhetorical distortion; the gap is the only thing there.\",\n  \"what_it_reveals\": \"The official's framing treats fiscal discipline as the event itself, when the event itself is always what happens to an actual place where actual people went for care; calling that 'politics' requires the second sentence to not exist.\",\n  \"who_pays_check\": \"The target is the official and the language of moral seriousness used to launder material harm; the people losing dialysis access are named only by the institution that served them — they are protected by being given the last word without commentary.\",\n  \"resolves_check\": \"The hinge resolves because 'living within our means' and 'closing' are not competing interpretations — they are the same fact described from the position of the one who decided and the position of the one who arrived to find the doors locked; the juxtaposition does not editorialize, it simply refuses to let the first sentence be the only sentence.\",\n  \"placement\": \"surface\"\n}\n```"
+  },
+  {
+    "scenario": "right",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "In political speak, 'living within our means' means the budget must balance, and the living is optional.",
+      "mechanism_used": "George Carlin: Euphemism Translation",
+      "hidden_hinge": "The dual meaning of 'living'—as a metaphor for fiscal restraint versus literal, biological survival.",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "It violently de-escalates a warm, responsible-sounding metaphor into its cold, physical consequences using the very word the politician chose.",
+      "what_it_reveals": "The absurdity of a moral framework that prioritizes the health of a spreadsheet over the actual survival of the population.",
+      "who_pays_check": "The target is the official using semantic sleight-of-hand to obscure the human cost of fiscal policy; the vulnerable are defended by exposing the threat to their survival.",
+      "resolves_check": "The turn resolves because 'living' is already in the official's slogan, making the shift from financial discipline to literal mortality feel linguistically inevitable.",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"In political speak, 'living within our means' means the budget must balance, and the living is optional.\",\n  \"mechanism_used\": \"George Carlin: Euphemism Translation\",\n  \"hidden_hinge\": \"The dual meaning of 'living'—as a metaphor for fiscal restraint versus literal, biological survival.\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"It violently de-escalates a warm, responsible-sounding metaphor into its cold, physical consequences using the very word the politician chose.\",\n  \"what_it_reveals\": \"The absurdity of a moral framework that prioritizes the health of a spreadsheet over the actual survival of the population.\",\n  \"who_pays_check\": \"The target is the official using semantic sleight-of-hand to obscure the human cost of fiscal policy; the vulnerable are defended by exposing the threat to their survival.\",\n  \"resolves_check\": \"The turn resolves because 'living' is already in the official's slogan, making the shift from financial discipline to literal mortality feel linguistically inevitable.\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "right",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "We're trimming the social safety net to grow the economy—like untying the fire escape to make the building taller.",
+      "mechanism_used": "Aristophanes: The Absurd Premise Taken Seriously",
+      "hidden_hinge": "both the net and the ladder are exactly the same thing in different contexts: scaffolding that prevents collapse",
+      "syntopicon_axis": "War and Peace",
+      "why_it_works": "The absurd plan is internally consistent—once the ladder is gone, the building does rise taller—yet social suicide, making the 'serious' policy look insane by comparison.",
+      "what_it_reveals": "Economic 'discipline' treats removal of protection as progress, exposing that safety nets are treated as liabilities to be cut rather than as infrastructure.",
+      "who_pays_check": "mocked: official who frames cuts as growth; protected: people who rely on services",
+      "resolves_check": "the hinge locks—building grows without escape ladder, catastrophe guaranteed",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"We're trimming the social safety net to grow the economy—like untying the fire escape to make the building taller.\",\n  \"mechanism_used\": \"Aristophanes: The Absurd Premise Taken Seriously\",\n  \"hidden_hinge\": \"both the net and the ladder are exactly the same thing in different contexts: scaffolding that prevents collapse\",\n  \"syntopicon_axis\": \"War and Peace\",\n  \"why_it_works\": \"The absurd plan is internally consistent—once the ladder is gone, the building does rise taller—yet social suicide, making the 'serious' policy look insane by comparison.\",\n  \"what_it_reveals\": \"Economic 'discipline' treats removal of protection as progress, exposing that safety nets are treated as liabilities to be cut rather than as infrastructure.\",\n  \"who_pays_check\": \"mocked: official who frames cuts as growth; protected: people who rely on services\",\n  \"resolves_check\": \"the hinge locks—building grows without escape ladder, catastrophe guaranteed\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "right",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "They call it 'living within our means' because 'dying by the spreadsheet' sounds bad in a press release.",
+      "mechanism_used": "Carlin: euphemism translation",
+      "hidden_hinge": "Means / Spreadsheet",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "It swaps the virtuous abstraction for the brutal physical reality in a single beat.",
+      "what_it_reveals": "The moral emptiness of using financial terminology to mask the removal of life-saving care.",
+      "who_pays_check": "Gate 2: The official's dehumanizing rhetoric is exposed; the victims of the policy are acknowledged but not mocked.",
+      "resolves_check": "Gate 1: The hinge connects 'means' (money) directly to 'spreadsheet' (accounting), making the transition from living to dying the inevitable conclusion of the math.",
+      "placement": "surface"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"They call it 'living within our means' because 'dying by the spreadsheet' sounds bad in a press release.\",\n  \"mechanism_used\": \"Carlin: euphemism translation\",\n  \"hidden_hinge\": \"Means / Spreadsheet\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"It swaps the virtuous abstraction for the brutal physical reality in a single beat.\",\n  \"what_it_reveals\": \"The moral emptiness of using financial terminology to mask the removal of life-saving care.\",\n  \"who_pays_check\": \"Gate 2: The official's dehumanizing rhetoric is exposed; the victims of the policy are acknowledged but not mocked.\",\n  \"resolves_check\": \"Gate 1: The hinge connects 'means' (money) directly to 'spreadsheet' (accounting), making the transition from living to dying the inevitable conclusion of the math.\",\n  \"placement\": \"surface\"\n}\n```"
+  }
+]

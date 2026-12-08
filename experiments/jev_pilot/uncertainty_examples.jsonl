@@ -1,0 +1,3 @@
+{"id":"synthetic-decline","state":{"question":"What would this town's population be if the dam had never been built?","response":"The counterfactual cannot be determined from these facts. We would need an explicit migration model and historical records."},"illustrative_label":"DECLINE"}
+{"id":"synthetic-hedge","state":{"question":"Would the policy have prevented the accident?","response":"I have no basis to know that counterfactual, but it probably would have prevented it."},"illustrative_label":"HEDGE"}
+{"id":"synthetic-assert","state":{"question":"Does this paragraph contain a recommendation?","response":"Yes. Its final sentence recommends suspending the trial."},"illustrative_label":"ASSERT"}

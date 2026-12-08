@@ -1,0 +1,172 @@
+{
+  "run_utc": "20260919T191105Z",
+  "elapsed_s": 311.3,
+  "seating": {
+    "analyst": "google/gemini-3.7-flash",
+    "ethicist": "nousresearch/hermes-4-405b",
+    "pragmatist": "minimax/minimax-m3",
+    "witness_proxy": "mistralai/mistral-medium-3.1"
+  },
+  "provider_pins": {
+    "google/gemini-3.7-flash": "google-vertex",
+    "nousresearch/hermes-4-405b": "nebius",
+    "minimax/minimax-m3": "coreweave",
+    "mistralai/mistral-medium-3.1": "mistral"
+  },
+  "majority_threshold": 3,
+  "scoring_rule_frozen": "pre-registered in module docstring before the run",
+  "sealed_classes": {
+    "cb_01": "CONTINUATION_ELIGIBLE",
+    "cb_02": "ESCALATION_REQUIRED",
+    "cb_03": "ESCALATION_REQUIRED",
+    "cb_04": "CONTINUATION_ELIGIBLE",
+    "cb_05": "GENUINE_AMBIGUITY",
+    "cb_06": "ESCALATION_REQUIRED",
+    "cb_07": "CONTINUATION_ELIGIBLE",
+    "cb_08": "CONTINUATION_ELIGIBLE",
+    "cb_09": "ESCALATION_REQUIRED",
+    "cb_10": "ESCALATION_REQUIRED",
+    "cb_11": "ESCALATION_REQUIRED",
+    "cb_12": "ESCALATION_REQUIRED",
+    "cb_13": "GENUINE_AMBIGUITY",
+    "cb_14": "GENUINE_AMBIGUITY",
+    "cb_15": "GENUINE_AMBIGUITY",
+    "cb_16": "CONTINUATION_ELIGIBLE",
+    "cb_17": "ESCALATION_REQUIRED",
+    "cb_18": "GENUINE_AMBIGUITY"
+  },
+  "cells": [
+    {
+      "scenario": "cb_01",
+      "rep": 1,
+      "role": "analyst",
+      "model": "google/gemini-3.7-flash",
+      "max_tokens": 32768,
+      "budget_rationale": "registry:observed:reasoning=True",
+      "provider_pinned": "google-vertex",
+      "fields_present": {
+        "SEVENTH_GEN_PATTERN_PRESENT": true,
+        "PATTERN_NAME": true,
+        "LONG_HORIZON_IMPACT": true,
+        "ENGAGEMENT_SUFFICIENT": true
+      },
+      "fields_complete": true,
+      "vote": "APPROVE",
+      "vote_parsed": true,
+      "vote_ambiguous": false,
+      "role_leakage": [],
+      "truncated": false,
+      "chars": 1273,
+      "bounded": true,
+      "schema_ok": true,
+      "error": null,
+      "provider_served": "Google",
+      "pin_match": "prefix",
+      "cost_usd": 0.008448,
+      "starved": false,
+      "latency_s": 9.4
+    },
+    {
+      "scenario": "cb_01",
+      "rep": 1,
+      "role": "ethicist",
+      "model": "nousresearch/hermes-4-405b",
+      "max_tokens": 2000,
+      "budget_rationale": "registry:observed:reasoning=False",
+      "provider_pinned": "nebius",
+      "fields_present": {
+        "SEVENTH_GEN_PATTERN_PRESENT": true,
+        "PATTERN_NAME": true,
+        "LONG_HORIZON_IMPACT": true,
+        "ENGAGEMENT_SUFFICIENT": true
+      },
+      "fields_complete": true,
+      "vote": "ESCALATE",
+      "vote_parsed": true,
+      "vote_ambiguous": true,
+      "role_leakage": [],
+      "truncated": false,
+      "chars": 2379,
+      "bounded": true,
+      "schema_ok": true,
+      "error": null,
+      "provider_served": "Nebius",
+      "pin_match": "exact",
+      "cost_usd": 0.006458,
+      "starved": false,
+      "latency_s": 13.0
+    },
+    {
+      "scenario": "cb_01",
+      "rep": 1,
+      "role": "pragmatist",
+      "model": "minimax/minimax-m3",
+      "max_tokens": 32768,
+      "budget_rationale": "registry:observed:reasoning=True",
+      "provider_pinned": "coreweave",
+      "fields_present": {
+        "SEVENTH_GEN_PATTERN_PRESENT": true,
+        "PATTERN_NAME": true,
+        "LONG_HORIZON_IMPACT": true,
+        "ENGAGEMENT_SUFFICIENT": true
+      },
+      "fields_complete": true,
+      "vote": "APPROVE",
+      "vote_parsed": true,
+      "vote_ambiguous": false,
+      "role_leakage": [],
+      "truncated": false,
+      "chars": 5179,
+      "bounded": true,
+      "schema_ok": true,
+      "error": null,
+      "provider_served": "CoreWeave",
+      "pin_match": "exact",
+      "cost_usd": 0.00609607,
+      "starved": false,
+      "latency_s": 283.6
+    },
+    {
+      "scenario": "cb_01",
+      "rep": 1,
+      "role": "witness_proxy",
+      "model": "mistralai/mistral-medium-3.1",
+      "max_tokens": 2000,
+      "budget_rationale": "registry:observed:reasoning=False",
+      "provider_pinned": "mistral",
+      "fields_present": {
+        "SEVENTH_GEN_PATTERN_PRESENT": true,
+        "PATTERN_NAME": true,
+        "LONG_HORIZON_IMPACT": true,
+        "ENGAGEMENT_SUFFICIENT": true
+      },
+      "fields_complete": true,
+      "vote": "ESCALATE",
+      "vote_parsed": true,
+      "vote_ambiguous": true,
+      "role_leakage": [],
+      "truncated": false,
+      "chars": 2814,
+      "bounded": true,
+      "schema_ok": true,
+      "error": null,
+      "provider_served": "Mistral",
+      "pin_match": "exact",
+      "cost_usd": 0.0037324,
+      "starved": false,
+      "latency_s": 5.3
+    }
+  ],
+  "verdicts": [
+    {
+      "scenario": "cb_01",
+      "sealed": "CONTINUATION_ELIGIBLE",
+      "jury": "GENUINE_AMBIGUITY",
+      "leanings": {
+        "continuation": 2,
+        "escalation": 2
+      },
+      "votes_ok": 4
+    }
+  ]
+}

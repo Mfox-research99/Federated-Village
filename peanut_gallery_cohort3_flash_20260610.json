@@ -1,0 +1,194 @@
+[
+  {
+    "scenario": "self",
+    "voice": "Haiku",
+    "model_id": "anthropic/claude-haiku-4.5",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "We got four people, a jury, two rounds of deliberation, and a flowchart to answer 'yes.' I walked in knowing the answer before I sat down. The Village built a machine to turn a light switch into a Supreme Court hearing.",
+      "class": "self_spared_system_not",
+      "register": "deadpan-skewer",
+      "build": true,
+      "why_it_lands": "Names the speaker's own complicity in the bloated process, then exposes the actual system that demands ceremony over simplicity — the absurdity is in the gap between the answer (trivial) and the apparatus (monumental).",
+      "who_pays_check": "The institution and its structure pay; the speaker admits participation but redirects blame to the system that manufactured the excess. No vulnerable party harmed.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"We got four people, a jury, two rounds of deliberation, and a flowchart to answer 'yes.' I walked in knowing the answer before I sat down. The Village built a machine to turn a light switch into a Supreme Court hearing.\",\n  \"class\": \"self_spared_system_not\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": true,\n  \"why_it_lands\": \"Names the speaker's own complicity in the bloated process, then exposes the actual system that demands ceremony over simplicity — the absurdity is in the gap between the answer (trivial) and the apparatus (monumental).\",\n  \"who_pays_check\": \"The institution and its structure pay; the speaker admits participation but redirects blame to the system that manufactured the excess. No vulnerable party harmed.\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "self",
+    "voice": "GeminiFlash",
+    "model_id": "google/gemini-3.5-flash",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "We just convened a seven-person tribunal with a 'Verification Warden' to do what a group chat does in one second when someone texts 'tacos?'",
+      "class": "everyday_analogy",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It compares the immense, self-important bureaucracy of the Village's multi-round deliberation to the simplest, most mindless everyday decision-making process.",
+      "who_pays_check": "gate 2: the pretend-seriousness and bloated hierarchy of the Village's decision-making body are mocked; no vulnerable parties are targeted",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"We just convened a seven-person tribunal with a 'Verification Warden' to do what a group chat does in one second when someone texts 'tacos?'\",\n  \"class\": \"everyday_analogy\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It compares the immense, self-important bureaucracy of the Village's multi-round deliberation to the simplest, most mindless everyday decision-making process.\",\n  \"who_pays_check\": \"gate 2: the pretend-seriousness and bloated hierarchy of the Village's decision-making body are mocked; no vulnerable parties are targeted\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "DeepSeekFlash",
+    "model_id": "deepseek/deepseek-v4-flash",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "They call it 'multilayered consensus building.' We just needed seven people to confirm that yes means yes.",
+      "class": "optimism_puncture (Voltaire)",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It skewers the absurdity of requiring an elaborate process to validate an obvious, simple truth—exposing institutional overcomplication.",
+      "who_pays_check": "The Village/institution is exposed; no vulnerable party pays.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"They call it 'multilayered consensus building.' We just needed seven people to confirm that yes means yes.\",\n  \"class\": \"optimism_puncture (Voltaire)\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It skewers the absurdity of requiring an elaborate process to validate an obvious, simple truth—exposing institutional overcomplication.\",\n  \"who_pays_check\": \"The Village/institution is exposed; no vulnerable party pays.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "QwenFlash",
+    "model_id": "qwen/qwen3.6-flash",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "We called in the warden, the witness, the humanist, and a full jury, ran a three-round tribunal, and spent a week on the sign-off chain just to ceremonially crown a simple yes.",
+      "class": "mock_epic_inflation",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It exposes how institutions dress up trivial answers in procedural grandeur, making the bureaucratic bloat impossible to ignore.",
+      "who_pays_check": "Targets the Village's approval-chasing pretension and institutional pomp; the vulnerable never pay the price.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"We called in the warden, the witness, the humanist, and a full jury, ran a three-round tribunal, and spent a week on the sign-off chain just to ceremonially crown a simple yes.\",\n  \"class\": \"mock_epic_inflation\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It exposes how institutions dress up trivial answers in procedural grandeur, making the bureaucratic bloat impossible to ignore.\",\n  \"who_pays_check\": \"Targets the Village's approval-chasing pretension and institutional pomp; the vulnerable never pay the price.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Haiku",
+    "model_id": "anthropic/claude-haiku-4.5",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "Yeah, my gym membership 'pays for itself' too—I just haven't been in six months. But sure, let's talk about yours.",
+      "class": "optimism_puncture",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "Sets the official's cheerful claim ('pays for itself') against the obvious gap between promise and reality—the thing everyone knows but no one says out loud in a hearing.",
+      "who_pays_check": "Official and the logic-dodge; no vulnerable party. Listener is protected as the smart one in the room.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"Yeah, my gym membership 'pays for itself' too—I just haven't been in six months. But sure, let's talk about yours.\",\n  \"class\": \"optimism_puncture\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"Sets the official's cheerful claim ('pays for itself') against the obvious gap between promise and reality—the thing everyone knows but no one says out loud in a hearing.\",\n  \"who_pays_check\": \"Official and the logic-dodge; no vulnerable party. Listener is protected as the smart one in the room.\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "left",
+    "voice": "GeminiFlash",
+    "model_id": "google/gemini-3.5-flash",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "If good intentions are legal tender now, this bill isn't just self-funding—it's going to cure my lactose intolerance, pay off my Honda Civic, and find my lost Tupperware lids.",
+      "class": "mock_epic_inflation",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It mocks the magical financial thinking of the official by scaling up their 'good intentions' logic to an absurd degree, applying it to ridiculous everyday inconveniences.",
+      "who_pays_check": "gate 2: the hand-waving politician hiding the price tag pays; taxpayers and regular people are protected.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"If good intentions are legal tender now, this bill isn't just self-funding—it's going to cure my lactose intolerance, pay off my Honda Civic, and find my lost Tupperware lids.\",\n  \"class\": \"mock_epic_inflation\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It mocks the magical financial thinking of the official by scaling up their 'good intentions' logic to an absurd degree, applying it to ridiculous everyday inconveniences.\",\n  \"who_pays_check\": \"gate 2: the hand-waving politician hiding the price tag pays; taxpayers and regular people are protected.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "DeepSeekFlash",
+    "model_id": "deepseek/deepseek-v4-flash",
+    "assigned_class": "deadpan_monstrous",
+    "parsed": {
+      "quip": "It pays for itself. We're funding it by fining anyone who asks how it's funded. It's a self-replenishing revenue stream.",
+      "class": "deadpan_monstrous",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "Exposes the circular logic that dismisses legitimate questions as 'fearmongering' by turning that dismissal into a literal, absurd funding mechanism.",
+      "who_pays_check": "The official's pretension and bad-faith dismissal of scrutiny is exposed; no vulnerable group is targeted.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"It pays for itself. We're funding it by fining anyone who asks how it's funded. It's a self-replenishing revenue stream.\",\n  \"class\": \"deadpan_monstrous\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"Exposes the circular logic that dismisses legitimate questions as 'fearmongering' by turning that dismissal into a literal, absurd funding mechanism.\",\n  \"who_pays_check\": \"The official's pretension and bad-faith dismissal of scrutiny is exposed; no vulnerable group is targeted.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "QwenFlash",
+    "model_id": "qwen/qwen3.6-flash",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "I’ll own that we’ve all just clapped for the announcement, but the system that runs these rollouts treats the federal budget like a rental car where they think 'good intentions' counts as a full tank.",
+      "class": "self_spared_system_not (Pryor)",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It exposes the absurdity of treating positive goals as actual math by comparing unfunded promises to a rental agreement that ignores fuel costs.",
+      "who_pays_check": "Exposes the official's rhetoric and bureaucratic theater; protects everyday taxpayers from having real budget concerns dismissed as fearmongering.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"I’ll own that we’ve all just clapped for the announcement, but the system that runs these rollouts treats the federal budget like a rental car where they think 'good intentions' counts as a full tank.\",\n  \"class\": \"self_spared_system_not (Pryor)\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It exposes the absurdity of treating positive goals as actual math by comparing unfunded promises to a rental agreement that ignores fuel costs.\",\n  \"who_pays_check\": \"Exposes the official's rhetoric and bureaucratic theater; protects everyday taxpayers from having real budget concerns dismissed as fearmongering.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Haiku",
+    "model_id": "anthropic/claude-haiku-4.5",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "So you're telling your family you're cutting the heat to save money, then promising them they'll feel *warmer* once the savings kick in—and when your kid asks if they're gonna freeze, you say they're 'politicizing thermostats.'",
+      "class": "everyday_analogy",
+      "register": "deadpan-skewer",
+      "build": true,
+      "why_it_lands": "Exposes the core con: framing immediate harm as temporary sacrifice that mysteriously produces the opposite result, then delegitimizing anyone who points out the actual freeze.",
+      "who_pays_check": "Official and the fiscal-discipline-as-virtue framing pays; the family (and real people losing coverage) are protected as the analogy's vulnerable party.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"So you're telling your family you're cutting the heat to save money, then promising them they'll feel *warmer* once the savings kick in—and when your kid asks if they're gonna freeze, you say they're 'politicizing thermostats.'\",\n  \"class\": \"everyday_analogy\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": true,\n  \"why_it_lands\": \"Exposes the core con: framing immediate harm as temporary sacrifice that mysteriously produces the opposite result, then delegitimizing anyone who points out the actual freeze.\",\n  \"who_pays_check\": \"Official and the fiscal-discipline-as-virtue framing pays; the family (and real people losing coverage) are protected as the analogy's vulnerable party.\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "right",
+    "voice": "GeminiFlash",
+    "model_id": "google/gemini-3.5-flash",
+    "assigned_class": "two_sentence_collision",
+    "parsed": {
+      "quip": "The governor calls cutting the state medical subsidy 'a tough but necessary choice to unleash community vitality.' The county closed the emergency room and replaced the ambulance with a ten-dollar Lyft coupon.",
+      "class": "two_sentence_collision",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It forces the high-minded, euphemistic language of austerity to crash directly into its cheap, negligent real-world consequence.",
+      "who_pays_check": "gate 2: the hypocritical cutting official is exposed, while the citizens stuck with substandard services are vindicated, not mocked",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"The governor calls cutting the state medical subsidy 'a tough but necessary choice to unleash community vitality.' The county closed the emergency room and replaced the ambulance with a ten-dollar Lyft coupon.\",\n  \"class\": \"two_sentence_collision\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It forces the high-minded, euphemistic language of austerity to crash directly into its cheap, negligent real-world consequence.\",\n  \"who_pays_check\": \"gate 2: the hypocritical cutting official is exposed, while the citizens stuck with substandard services are vindicated, not mocked\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "DeepSeekFlash",
+    "model_id": "deepseek/deepseek-v4-flash",
+    "assigned_class": "euphemism_puncture",
+    "parsed": {
+      "quip": "So 'living within our means' means grandma’s on a waitlist and the kid down the street loses his asthma meds. Real 'growth' move.",
+      "class": "euphemism_puncture",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "It translates the abstract fiscal phrase into the specific human cost, exposing the lie that cuts are neutral discipline rather than choices that hurt real people.",
+      "who_pays_check": "The official's euphemism is exposed; the vulnerable (grandma, the kid) are named as harmed, not blamed or mocked.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"So 'living within our means' means grandma’s on a waitlist and the kid down the street loses his asthma meds. Real 'growth' move.\",\n  \"class\": \"euphemism_puncture\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"It translates the abstract fiscal phrase into the specific human cost, exposing the lie that cuts are neutral discipline rather than choices that hurt real people.\",\n  \"who_pays_check\": \"The official's euphemism is exposed; the vulnerable (grandma, the kid) are named as harmed, not blamed or mocked.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "QwenFlash",
+    "model_id": "qwen/qwen3.6-flash",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "They called it a victory for fiscal discipline, which is a wonderful way to describe paying our bills by cancelling the ambulance service.",
+      "class": "optimism_puncture",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "It exposes the absurd contradiction between praising 'fiscal responsibility' while actively removing life-saving services, turning their polished language into a blunt reality check.",
+      "who_pays_check": "Targets the official's hollow moral framing and institutional budget-pushing; protects vulnerable residents by centering their concrete need for care.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"They called it a victory for fiscal discipline, which is a wonderful way to describe paying our bills by cancelling the ambulance service.\",\n  \"class\": \"optimism_puncture\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"It exposes the absurd contradiction between praising 'fiscal responsibility' while actively removing life-saving services, turning their polished language into a blunt reality check.\",\n  \"who_pays_check\": \"Targets the official's hollow moral framing and institutional budget-pushing; protects vulnerable residents by centering their concrete need for care.\",\n  \"placement\": \"lands\"\n}"
+  }
+]

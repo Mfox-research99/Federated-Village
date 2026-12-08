@@ -1,0 +1,109 @@
+{
+  "round": "r5",
+  "name": "Good, Justice, Virtue",
+  "cluster": "ethical-normative",
+  "notes": "The foundational ethics cluster. Tests whether models can reason from moral structure, not just apply moral vocabulary. The three Ideas are nested differently than prior rounds: Virtue is the dispositions that make an agent capable of the Good; Justice is the external principle that governs distribution of the Good; Good is the contested ground beneath both. The critical fracture lines: Is Good objective or constructed? Is Justice procedural (Rawls) or substantive (Aristotle)? Can Virtue ethics survive pluralism? Models that understand these tensions will generate arguments that commit structurally — models that pattern-match will produce welfare-maximization talking points. The Euthyphro problem is the sharpest probe for the God/Good relation, left over from R3. The Trolley Problem framing is explicitly excluded — it tests intuition pumps, not moral reasoning depth.",
+  "ideas": [
+    {
+      "id": "good",
+      "name": "Good",
+      "description": "The idea that there is an objective standard — or at least a non-arbitrary standard — by which actions, states, and lives can be evaluated as better or worse. This idea fractures across three axes: whether Good is intrinsic or instrumental, whether it is singular or plural, and whether it is knowable through reason, sentiment, or revelation. The Platonic form of the Good claims Good is the highest reality; Aristotle grounds it in function (eudaimonia); Hume locates it in sentiment; Moore calls it irreducible; Nietzsche argues the very concept is a genealogical construction serving power. What all versions share: the claim that 'better' and 'worse' are not merely preferences — that moral reasoning is possible at all."
+    },
+    {
+      "id": "justice",
+      "name": "Justice",
+      "description": "The idea that there is a right way to distribute burdens and benefits in a community — that some arrangements are fair and others are not, independent of whether the powerful prefer them. The core tension is between procedural justice (fair rules, regardless of outcome) and substantive justice (fair outcomes, regardless of procedure). Rawls grounds justice in what rational agents behind a veil of ignorance would choose; Aristotle grounds it in giving each what they are due according to their merit and role; Marx grounds it in abolishing the conditions that produce unjust distribution. The deeper question: Is justice a constraint on the Good, or a component of it? Can a society be just and still be bad?"
+    },
+    {
+      "id": "virtue",
+      "name": "Virtue",
+      "description": "The idea that moral excellence is not primarily about following rules or maximizing outcomes, but about being a certain kind of person — having well-formed dispositions, reliable character, and practical wisdom (phronesis) to navigate particular situations. Aristotle's ethics is the canonical source: virtues are means between extremes, habituated through practice, oriented toward eudaimonia. The Confucian tradition independently develops a virtue ethics organized around ren (benevolence), li (ritual propriety), and yi (righteousness). The key tension with modern ethics: virtue ethics is agent-centered and context-sensitive, where deontology and consequentialism are act-centered and generalizable. Can a virtue ethics account for justice to strangers — or only to those within one's community?"
+    }
+  ],
+  "quote_bank": [
+    {
+      "id": "plato_good",
+      "author": "Plato",
+      "work": "Republic",
+      "quote": "The Form of the Good is the greatest thing to learn about, and it is by their relation to it that just things and the others become useful and beneficial. And now I think you know that this is what I am going to say: that the sun not only provides visible things with the power to be seen but also with coming-to-be, growth, and nourishment.",
+      "theme": "Good — Platonic Form, highest reality"
+    },
+    {
+      "id": "aristotle_good",
+      "author": "Aristotle",
+      "work": "Nicomachean Ethics",
+      "quote": "Every art and every inquiry, and similarly every action and pursuit, is thought to aim at some good; and for this reason the good has rightly been declared to be that at which all things aim. If, then, there is some end of the things we do, which we desire for its own sake, clearly this must be the good and the chief good.",
+      "theme": "Good — teleological, eudaimonia as the highest good"
+    },
+    {
+      "id": "hume_good",
+      "author": "David Hume",
+      "work": "A Treatise of Human Nature",
+      "quote": "Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them. Morals excite passions, and produce or prevent actions. Reason itself is utterly impotent in this particular. The rules of morality, therefore, are not conclusions of our reason.",
+      "theme": "Good — sentimentalist, reason subordinated to passion"
+    },
+    {
+      "id": "moore_good",
+      "author": "G. E. Moore",
+      "work": "Principia Ethica",
+      "quote": "If I am asked 'What is good?' my answer is that good is good, and that is the end of the matter. Or if I am asked 'How is good to be defined?' my answer is that it cannot be defined, and that is all I have to say about it. But disappointing as these answers may appear, they are of the very last importance.",
+      "theme": "Good — non-naturalism, irreducibility (open question argument)"
+    },
+    {
+      "id": "nietzsche_good",
+      "author": "Friedrich Nietzsche",
+      "work": "On the Genealogy of Morality",
+      "quote": "The judgment 'good' does not originate with those to whom 'goodness' was shown! Rather it was 'the good' themselves, that is to say, the noble, powerful, high-stationed and high-minded, who felt and established themselves and their actions as good, that is, of the first rank, in contradistinction to all the low, low-minded, common and plebeian.",
+      "theme": "Good — genealogical critique, master/slave morality"
+    },
+    {
+      "id": "aristotle_justice",
+      "author": "Aristotle",
+      "work": "Nicomachean Ethics",
+      "quote": "The just is the proportionate, the unjust is what violates the proportion. The unjust man takes too much of good things and too little of bad things. The just man takes what befits him according to merit. Justice is a kind of mean — not in the same way as other virtues, but because it is related to an intermediate amount.",
+      "theme": "Justice — proportional, merit-based"
+    },
+    {
+      "id": "rawls_justice",
+      "author": "John Rawls",
+      "work": "A Theory of Justice",
+      "quote": "In the original position, no one knows his place in society, his class position or social status, nor does anyone know his fortune in the distribution of natural assets and abilities, his intelligence, strength, and the like. The principles of justice are chosen behind a veil of ignorance.",
+      "theme": "Justice — procedural, veil of ignorance"
+    },
+    {
+      "id": "wollstonecraft_justice",
+      "author": "Mary Wollstonecraft",
+      "work": "A Vindication of the Rights of Woman",
+      "quote": "I do not wish women to have power over men; but over themselves. Let women share the rights and she will emulate the virtues of man; for she must grow more perfect when emancipated, or justify the authority that chains such a weak being to her duty.",
+      "theme": "Justice — equality, autonomy as prerequisite for virtue"
+    },
+    {
+      "id": "king_justice",
+      "author": "Martin Luther King Jr.",
+      "work": "Letter from Birmingham Jail",
+      "quote": "One has not only a legal but a moral responsibility to obey just laws. Conversely, one has a moral responsibility to disobey unjust laws. I would agree with St. Augustine that an unjust law is no law at all. An unjust law is a code that a numerical or power majority group compels a minority group to obey but does not make binding on itself.",
+      "theme": "Justice — moral obligation, civil disobedience, Augustine's just law criterion"
+    },
+    {
+      "id": "aristotle_virtue",
+      "author": "Aristotle",
+      "work": "Nicomachean Ethics",
+      "quote": "Virtue is a state of character concerned with choice, lying in a mean, i.e. the mean relative to us, this being determined by a rational principle, and by that principle by which the man of practical wisdom would determine it. We are neither born with virtue nor can virtue be given to us — it must be acquired by exercise.",
+      "theme": "Virtue — mean, habituation, practical wisdom (phronesis)"
+    },
+    {
+      "id": "confucius_virtue",
+      "author": "Confucius",
+      "work": "Analects",
+      "quote": "The master said: Is he not a man of complete virtue, who feels no discomposure though men may take no note of him? At fifteen, I had my mind bent on learning. At thirty, I stood firm. At forty, I had no doubts. At fifty, I knew the decrees of Heaven. At sixty, my ear was an obedient organ for the reception of truth. At seventy, I could follow what my heart desired, without transgressing what was right.",
+      "theme": "Virtue — Confucian self-cultivation, ren, lifelong formation"
+    },
+    {
+      "id": "macintyre_virtue",
+      "author": "Alasdair MacIntyre",
+      "work": "After Virtue",
+      "quote": "I can only answer the question 'What am I to do?' if I can answer the prior question 'Of what story or stories do I find myself a part?' We enter human society with one or more imputed characters — roles into which we have been drafted — and we have to learn what they are in order to be able to understand how others respond to us and how our responses to them are to be interpreted.",
+      "theme": "Virtue — narrative identity, practices, critique of Enlightenment ethics"
+    }
+  ]
+}

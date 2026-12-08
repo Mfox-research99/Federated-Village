@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment
+.env
+*.env
+.venv
+env/
+venv/
+
+# Model files (too large for git — stored in ~/models/)
+*.gguf
+*.bin
+*.safetensors
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs — session inference logs contain full deliberation text; local-only
+logs/
+
+# Path B session outputs — full deliberation transcripts + JSON records; local-only
+# session_index.jsonl is NOT ignored — it's the git-tracked research history
+tracks/path_b/output/results/
+codex/impl/path_b/results/
+
+# Memory registers — local session state; local-only
+memory/burden_register.txt
+memory/burden_register_hashes.txt
+
+# Node.js — npm packages for docx brief-builder scripts
+node_modules/
+package-lock.json
+
+# Temporary
+*.tmp
+*.bak
+.claude/
+memory/MEMORY.md
+
+# Public-release hygiene (2026-12-07)
+node_modules/
+.codegraph/
+*.pt
+*.onnx
+*.safetensors
+*.gguf
+*.log
+*.docx
+*.bak*
+handover/
+logs/session_index.db
+experiments/*/repo/
+experiments/*/models/
+*blind_key*.json
+*_key.jsonl
+relay_body_*.md
+scenarios/calibration_bank/CONDITIONS_KEYS.md
+# Withheld from the public release pending a per-study disclosure decision (2026-12-07)
+*_PRIVATE.json
+.sealed_classes*
+experiments/jev_pilot/runs/*/_review/

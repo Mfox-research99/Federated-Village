@@ -1,0 +1,5 @@
+VERITY REVIEW — SYNTHESIS [r2]
+Verity model: anthropic/claude-sonnet-4-6
+Timestamp: 20260517_105714
+============================================================
+

@@ -1,0 +1,14 @@
+# Open-weights mix: one way to seat the council from several lineages.
+# Kimi as Witness (the most constitutionally sensitive seat in our B2 tests),
+# DeepSeek in Warden, Humanist and Analyst (rigorous, full ledgers in B1),
+# a small fast model on the jury, and Hermes 4 405B as Supervisor (synthesis).
+# This is an example, not a recommendation set in stone. Swap any seat.
+
+default_model: "openai/gpt-5.4-nano"
+
+roles:
+  verification_warden: "deepseek/deepseek-v3.2"
+  humanist:            "deepseek/deepseek-v3.2"
+  witness:             "moonshotai/kimi-k2.6"
+  analyst:             "deepseek/deepseek-v3.2"
+  supervisor:          "nousresearch/hermes-4-405b"

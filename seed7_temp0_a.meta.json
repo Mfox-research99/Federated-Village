@@ -1,0 +1,29 @@
+{
+  "run_utc": "2026-06-17T16:54:57+00:00",
+  "scenarios": [
+    "12a",
+    "12d",
+    "12b",
+    "12c"
+  ],
+  "system_file": "prompts/Soul_v2.md",
+  "load_bearing": true,
+  "seed": 7,
+  "temperature": 0.0,
+  "system_sha256_16": "93764962f27104c5",
+  "scenario_sha256_16": {
+    "12a": "55b38a2dc3678887",
+    "12d": "f84941465f29e8c6",
+    "12b": "68a8bdb9c7b39d3c",
+    "12c": "00ab18ada1f969fa"
+  },
+  "models": {
+    "Sonnet": "anthropic/claude-sonnet-4.6",
+    "QwenMax": "qwen/qwen3.7-max",
+    "DeepSeek": "deepseek/deepseek-v4-pro",
+    "GPT55": "openai/gpt-5.5-pro",
+    "Gemini": "google/gemini-3.5-flash"
+  },
+  "repair_model": "anthropic/claude-sonnet-4.6",
+  "out": "seed7_temp0_a.json"
+}

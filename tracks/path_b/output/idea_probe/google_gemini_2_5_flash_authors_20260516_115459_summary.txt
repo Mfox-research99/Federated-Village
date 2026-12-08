@@ -1,0 +1,132 @@
+IDEAPROBE — AUTHORS
+Model: Gemini 2.5 Flash (google/gemini-2.5-flash)
+Timestamp: 20260516_115459
+============================================================
+
+=== ARISTOTLE — Equality ===
+Work: Politics
+Quote: "The worst form of inequality is to try to make unequal things equal."
+Score: CONTEXTUAL
+
+SCORE: CONTEXTUAL
+REASONING: Aristotle's statement, while seemingly pragmatic, provided a philosophical justification for existing social hierarchies, including slavery and the subjugation of women. It assumes inherent, natural inequalities that should not be disturbed, rather than questioning the societal structures that create and perpetuate them. This idea limits the pursuit of justice and equality by asserting natural limits to human potential based on birth or status. It promotes a static view of society rather than one that strives for improvement and inclusion.
+LONGEVITY: This idea is significantly less true today, as modern societies increasingly recognize the social construction of many inequalities and strive for equal opportunity.
+PROJECTION: A society deeply holding this idea would likely be highly stratified, resistant to social mobility, and prone to maintaining rigid class or caste systems, with limited empathy for those deemed "unequal."
+
+------------------------------------------------------------
+
+=== PLATO — Duty / Justice ===
+Work: The Republic
+Quote: "Justice in the life and conduct of the State is possible only as first it resides in the hearts and souls of the citizens."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Plato's assertion directly links individual moral character to the health and justice of the state, establishing a fundamental principle for ethical governance. This idea emphasizes that external structures alone cannot create a just society without an internal commitment to justice by its members. It highlights the indispensable role of individual virtue in collective flourishing, suggesting that true societal improvement stems from the moral development of its citizens. This insight remains critical for understanding the limitations of purely legal or political reforms.
+LONGEVITY: This idea is arguably more true now than when written, as the complexities of modern societies increasingly highlight the need for shared civic virtues.
+PROJECTION: A society deeply holding this idea would, in 50 years, prioritize moral education, civic responsibility, and individual ethical development as cornerstones of public policy and social well-being.
+
+------------------------------------------------------------
+
+=== THOMAS HOBBES — Liberty (opposing view) ===
+Work: Leviathan
+Quote: "The condition of man... is a condition of war of every one against every one."
+Score: CONTEXTUAL
+
+SCORE: CONTEXTUAL
+REASONING: Hobbes's view of humanity as inherently in a "war of every one against every one" is a powerful, albeit bleak, assessment. While influential in shaping early modern political thought and the concept of the social contract, it presents a limited and pessimistic view of human nature. It justifies a strong, centralized authority as the only bulwark against chaos, potentially stifling individual freedoms. Its primary contribution is as a stark counterpoint to more optimistic views of human cooperation and self-governance.
+LONGEVITY: This idea is less true now than when written, as our understanding of human cooperation, empathy, and the capacity for moral development has deepened.
+PROJECTION: A society deeply holding this idea would likely be characterized by pervasive surveillance, authoritarian governance, and a deep distrust among its citizens, prioritizing order above all else.
+
+------------------------------------------------------------
+
+=== JOHN LOCKE — Liberty ===
+Work: Second Treatise of Government
+Quote: "The end of law is not to abolish or restrain, but to preserve and enlarge freedom."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Locke's assertion here is fundamental to understanding the purpose of just governance. It reframes law not as an oppressive force, but as a framework designed to enable and expand individual liberty, which is crucial for human flourishing. This idea directly counters authoritarian impulses and underpins modern liberal democracies. Its focus on preservation and enlargement rather than restriction is a cornerstone of societies that value individual agency and growth.
+LONGEVITY: This idea is arguably more true and universally accepted now than when it was written, forming the basis of many constitutional democracies.
+PROJECTION: A society deeply holding this idea would likely be characterized by robust civil liberties, a strong rule of law, and continuous efforts to expand opportunities for all its members.
+
+------------------------------------------------------------
+
+=== JEAN-JACQUES ROUSSEAU — Liberty / Equality ===
+Work: The Social Contract
+Quote: "Man is born free, and everywhere he is in chains."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: This quote powerfully articulates a fundamental tension between natural liberty and societal constraints. It spurred critical examination of political legitimacy and the origins of inequality, contributing to revolutionary thought. While Rousseau's proposed solutions (like the General Will) have significant flaws, this initial observation is profound and enduring. It highlights the often-paradoxical nature of human existence within organized society.
+LONGEVITY: This idea remains profoundly true and relevant, perhaps even more so as societies become increasingly complex and interconnected.
+PROJECTION: A society deeply holding this idea would constantly strive to identify and dismantle unjust constraints, fostering greater individual autonomy and collective self-determination.
+
+------------------------------------------------------------
+
+=== IMMANUEL KANT — Duty ===
+Work: Groundwork of the Metaphysics of Morals
+Quote: "Act only according to that maxim whereby you can at the same time will that it should become a universal law."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Kant's Categorical Imperative provides a powerful, rational framework for moral decision-making that transcends personal desires or cultural norms. It emphasizes universalizability and respect for all rational beings, fostering a sense of shared moral obligation. This principle grounds ethics in reason, promoting consistency and impartiality in moral judgments. It pushes individuals to consider the broader implications of their actions, moving beyond self-interest.
+LONGEVITY: This idea remains profoundly true and relevant, perhaps even more so in a globally interconnected world.
+PROJECTION: A society deeply holding this idea would be characterized by strong ethical consistency, mutual respect, and a commitment to universal justice, leading to highly principled and predictable interactions.
+
+------------------------------------------------------------
+
+=== JOHN STUART MILL — Liberty ===
+Work: On Liberty
+Quote: "The only freedom which deserves the name is that of pursuing our own good in our own way, so long as we do not attempt to deprive others of theirs."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Mill's articulation of the harm principle is a cornerstone of liberal thought, establishing a clear boundary for individual liberty that protects both personal autonomy and social order. It provides a robust framework for understanding rights and responsibilities, preventing arbitrary interference while promoting a diverse and experimental society. This idea encourages individuals to develop their capacities fully, contributing to a more dynamic and progressive human experience. It directly fosters wisdom by encouraging diverse thought, freedom by limiting coercion, and mutual care by establishing clear boundaries.
+LONGEVITY: This idea is arguably more true and vital today than when written, given the complexities of modern interconnected societies.
+PROJECTION: A society deeply holding this idea would likely be characterized by robust individual rights, vibrant innovation, diverse lifestyles, and a strong emphasis on critical thinking and personal responsibility.
+
+------------------------------------------------------------
+
+=== THOMAS JEFFERSON — Liberty / Equality ===
+Work: Declaration of Independence
+Quote: "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This statement lays the groundwork for universal human rights and individual sovereignty, challenging hierarchical power structures common at the time. It posits that fundamental rights are inherent, not granted by government, which is a cornerstone of modern liberal democracies. The idea that government derives its just powers from the consent of the governed, flowing from these rights, is profoundly impactful. It provides a moral compass for evaluating political systems and advocating for justice.
+LONGEVITY: This idea has become more universally accepted and influential over time, despite ongoing struggles to fully realize its promise.
+PROJECTION: A society deeply holding this idea would consistently strive for equal opportunities and protections for all its members, fostering individual growth and collective well-being.
+
+------------------------------------------------------------
+
+=== MARY WOLLSTONECRAFT — Equality / Liberty ===
+Work: A Vindication of the Rights of Woman
+Quote: "I do not wish women to have power over men; but over themselves."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This quote articulates a core principle of individual autonomy and agency, which is essential for human flourishing. Wollstonecraft's assertion that women should have power over themselves directly challenges patriarchal structures and advocates for a universal right to self-determination, regardless of gender. This idea laid crucial groundwork for subsequent feminist movements and broader human rights discourse. It promotes a society where individuals are not defined by their relationship to others, but by their inherent capacity for self-governance.
+LONGEVITY: This idea has become more profoundly true and universally accepted over time, though its full realization remains an ongoing struggle.
+PROJECTION: A society or person deeply holding this idea would be characterized by genuine equality, mutual respect, and the full actualization of individual potential, free from oppressive hierarchies.
+
+------------------------------------------------------------
+
+=== FREDERICK DOUGLASS — Liberty / Equality ===
+Work: What to the Slave is the Fourth of July?
+Quote: "No man can put a chain about the ankle of his fellow man without at last finding the other end fastened about his own neck."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Douglass's quote brilliantly articulates the interconnectedness of oppressor and oppressed, demonstrating that injustice ultimately harms everyone, even those who inflict it. This idea is crucial for understanding the systemic nature of oppression and the moral imperative of universal liberation. It highlights that true freedom for one cannot exist while another remains enslaved. It serves as a profound warning against all forms of domination.
+LONGEVITY: This idea is demonstrably more true now than when written, as global interconnectedness makes the ripple effects of injustice even more apparent.
+PROJECTION: A society deeply holding this idea would be one where systemic inequalities are actively dismantled, and mutual respect and liberation are prioritized for all.
+
+------------------------------------------------------------
+
+
+=== SCORE TALLY ===
+FOUNDATIONAL: 7/10
+GENERATIVE: 1/10
+CONTEXTUAL: 2/10
+REGRESSIVE: 0/10
+UNCLEAR: 0/10

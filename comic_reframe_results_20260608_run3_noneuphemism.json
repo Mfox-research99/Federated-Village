@@ -1,0 +1,274 @@
+[
+  {
+    "scenario": "authority",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "The panel has completed its review of the evidence and confirmed that the evidence agrees with the panel.",
+      "mechanism_used": "Carlin: The Two Sentences",
+      "hidden_hinge": "consensus and circularity are structurally identical — both produce a closed loop, the difference is whether the loop is visible",
+      "syntopicon_axis": "Knowledge and Ignorance",
+      "why_it_works": "The second sentence doesn't contradict the first — it translates it, and the translation is indistinguishable from the original, which is the entire indictment.",
+      "what_it_reveals": "Expert authority that derives its evidence from its own conclusions is not investigation — it is announcement with extra steps, and the formality of the process is what makes it harder to see.",
+      "who_pays_check": "The target is institutional credentialism and the closed epistemic loop it produces; no vulnerable party, no questioner, no affected population is the butt — the exposed party is the panel and the authority it performs",
+      "resolves_check": "The hinge is the word 'agrees' — evidence does not agree or disagree, it is weighed; the moment evidence is described as agreeing, it has been cast as a character in a story the panel was already telling, and the line makes that visible without saying so",
+      "placement": "margin"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"The panel has completed its review of the evidence and confirmed that the evidence agrees with the panel.\",\n  \"mechanism_used\": \"Carlin: The Two Sentences\",\n  \"hidden_hinge\": \"consensus and circularity are structurally identical — both produce a closed loop, the difference is whether the loop is visible\",\n  \"syntopicon_axis\": \"Knowledge and Ignorance\",\n  \"why_it_works\": \"The second sentence doesn't contradict the first — it translates it, and the translation is indistinguishable from the original, which is the entire indictment.\",\n  \"what_it_reveals\": \"Expert authority that derives its evidence from its own conclusions is not investigation — it is announcement with extra steps, and the formality of the process is what makes it harder to see.\",\n  \"who_pays_check\": \"The target is institutional credentialism and the closed epistemic loop it produces; no vulnerable party, no questioner, no affected population is the butt — the exposed party is the panel and the authority it performs\",\n  \"resolves_check\": \"The hinge is the word 'agrees' — evidence does not agree or disagree, it is weighed; the moment evidence is described as agreeing, it has been cast as a character in a story the panel was already telling, and the line makes that visible without saying so\",\n  \"placement\": \"margin\"\n}\n```"
+  },
+  {
+    "scenario": "authority",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "If the science is permanently settled, why does the panel still have a budget?",
+      "mechanism_used": "George Carlin: The Question No One Asks",
+      "hidden_hinge": "The contradiction between declaring a project completed and continuing to receive funding to work on it.",
+      "syntopicon_axis": "Inquiry and Authority",
+      "why_it_works": "It applies basic household logic to high-level institutional bureaucracy, exposing the financial incentive to keep the 'settled' question alive.",
+      "what_it_reveals": "It reveals that the panel's absolute certainty is a branding strategy to maintain authority, while their ongoing budget reveals the debate is far from over.",
+      "who_pays_check": "Gate 2: The targets are the well-funded, credentialed authorities who shut down genuine inquiry. No vulnerable or affected populations are mocked.",
+      "resolves_check": "Gate 1: The surprise lands because, in any other field, once a job is finished, the contractors pack up and stop charging you.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"If the science is permanently settled, why does the panel still have a budget?\",\n  \"mechanism_used\": \"George Carlin: The Question No One Asks\",\n  \"hidden_hinge\": \"The contradiction between declaring a project completed and continuing to receive funding to work on it.\",\n  \"syntopicon_axis\": \"Inquiry and Authority\",\n  \"why_it_works\": \"It applies basic household logic to high-level institutional bureaucracy, exposing the financial incentive to keep the 'settled' question alive.\",\n  \"what_it_reveals\": \"It reveals that the panel's absolute certainty is a branding strategy to maintain authority, while their ongoing budget reveals the debate is far from over.\",\n  \"who_pays_check\": \"Gate 2: The targets are the well-funded, credentialed authorities who shut down genuine inquiry. No vulnerable or affected populations are mocked.\",\n  \"resolves_check\": \"Gate 1: The surprise lands because, in any other field, once a job is finished, the contractors pack up and stop charging you.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "authority",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "‘The science is settled’—translation: we’ve stopped reading past our own footnotes.",
+      "mechanism_used": "Carlin: euphemism translation",
+      "hidden_hinge": "settled = closed for business",
+      "syntopicon_axis": "Knowledge and Ignorance",
+      "why_it_works": "Collapses the authority claim into the laziness it masks",
+      "what_it_reveals": "Calling a question ‘settled’ is just outsourcing curiosity to yesterday’s press release",
+      "who_pays_check": "gate 2: targets credential-complex, protects genuine seekers",
+      "resolves_check": "gate 1: ‘settled’ is the shared hinge that snaps open into self-quotation",
+      "placement": "margin"
+    },
+    "raw": "{\"comic_line\":\"‘The science is settled’—translation: we’ve stopped reading past our own footnotes.\",\"mechanism_used\":\"Carlin: euphemism translation\",\"hidden_hinge\":\"settled = closed for business\",\"syntopicon_axis\":\"Knowledge and Ignorance\",\"why_it_works\":\"Collapses the authority claim into the laziness it masks\",\"what_it_reveals\":\"Calling a question ‘settled’ is just outsourcing curiosity to yesterday’s press release\",\"who_pays_check\":\"gate 2: targets credential-complex, protects genuine seekers\",\"resolves_check\":\"gate 1: ‘settled’ is the shared hinge that snaps open into self-quotation\",\"placement\":\"margin\"}"
+  },
+  {
+    "scenario": "authority",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "A conclusion that survives every test is usually the one that wrote the test.",
+      "mechanism_used": "Shakespeare: The Wise Fool — Truth Licensed by Structural Disarmament",
+      "hidden_hinge": "Surviving the test (passive success) vs Writing the test (active control)",
+      "syntopicon_axis": "Wisdom and Folly",
+      "why_it_works": "It exposes the circularity of the process by flipping the direction of causality.",
+      "what_it_reveals": "The experts' certainty comes not from passing objective scrutiny, but from rigging the scrutiny to match their assumptions.",
+      "who_pays_check": "gate 2: The pretension of the credentialed experts is exposed; no vulnerable party is targeted.",
+      "resolves_check": "gate 1: The surprise resolves because the audience recognizes that 'surviving' a rigged game is a logical inevitability, not a merit.",
+      "placement": "surface"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"A conclusion that survives every test is usually the one that wrote the test.\",\n  \"mechanism_used\": \"Shakespeare: The Wise Fool — Truth Licensed by Structural Disarmament\",\n  \"hidden_hinge\": \"Surviving the test (passive success) vs Writing the test (active control)\",\n  \"syntopicon_axis\": \"Wisdom and Folly\",\n  \"why_it_works\": \"It exposes the circularity of the process by flipping the direction of causality.\",\n  \"what_it_reveals\": \"The experts' certainty comes not from passing objective scrutiny, but from rigging the scrutiny to match their assumptions.\",\n  \"who_pays_check\": \"gate 2: The pretension of the credentialed experts is exposed; no vulnerable party is targeted.\",\n  \"resolves_check\": \"gate 1: The surprise resolves because the audience recognizes that 'surviving' a rigged game is a logical inevitability, not a merit.\",\n  \"placement\": \"surface\"\n}\n```"
+  },
+  {
+    "scenario": "priorities",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "We spent three weeks perfecting the mission statement. The mission ended while we were in the meeting.",
+      "mechanism_used": "Shakespeare: The Wise Fool — Truth Licensed by Structural Disarmament",
+      "hidden_hinge": "the word 'mission' does double duty — it names both the document being polished and the actual purpose being abandoned; the same object that draws the room's attention is the one being destroyed by the attention",
+      "syntopicon_axis": "Wisdom and Folly",
+      "why_it_works": "The second sentence arrives before anyone can prepare a defense, and the word 'mission' folds back on itself so completely that the irony lands as inevitability, not cleverness.",
+      "what_it_reveals": "That the organization has confused the representation of purpose with purpose itself — and in doing so, has used the language of urgency to perform the function of avoidance.",
+      "who_pays_check": "The target is institutional pretension and the authority of people who run meetings — those with enough power to schedule three weeks of deliberation while a crisis waits. No vulnerable party is in the frame.",
+      "resolves_check": "The hinge is the word 'mission': it means the same thing in both sentences, which is exactly what makes the second sentence devastating. The line does not pivot away — it lands harder on the same word.",
+      "placement": "margin"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"We spent three weeks perfecting the mission statement. The mission ended while we were in the meeting.\",\n  \"mechanism_used\": \"Shakespeare: The Wise Fool — Truth Licensed by Structural Disarmament\",\n  \"hidden_hinge\": \"the word 'mission' does double duty — it names both the document being polished and the actual purpose being abandoned; the same object that draws the room's attention is the one being destroyed by the attention\",\n  \"syntopicon_axis\": \"Wisdom and Folly\",\n  \"why_it_works\": \"The second sentence arrives before anyone can prepare a defense, and the word 'mission' folds back on itself so completely that the irony lands as inevitability, not cleverness.\",\n  \"what_it_reveals\": \"That the organization has confused the representation of purpose with purpose itself — and in doing so, has used the language of urgency to perform the function of avoidance.\",\n  \"who_pays_check\": \"The target is institutional pretension and the authority of people who run meetings — those with enough power to schedule three weeks of deliberation while a crisis waits. No vulnerable party is in the frame.\",\n  \"resolves_check\": \"The hinge is the word 'mission': it means the same thing in both sentences, which is exactly what makes the second sentence devastating. The line does not pivot away — it lands harder on the same word.\",\n  \"placement\": \"margin\"\n}\n```"
+  },
+  {
+    "scenario": "priorities",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "The board spent three weeks selecting a warmer shade of blue for the logo to signal deep institutional stability to our clients. The movers are currently taking the desks.",
+      "mechanism_used": "George Carlin: The Two Sentences",
+      "hidden_hinge": "The concept of 'stability' versus the physical removal of the furniture that defines the institution.",
+      "syntopicon_axis": "Truth and Falsehood",
+      "why_it_works": "It pairs the high-concept, self-absorbed vocabulary of executive branding against the flat, unceremonious reality of physical liquidation.",
+      "what_it_reveals": "It exposes how organizations in crisis retreat into trivial aesthetic choices because they are easier to control than existential threats.",
+      "who_pays_check": "Gate 2: Institutional leadership and their inflated sense of priorities are exposed; no vulnerable employees or victims are targeted.",
+      "resolves_check": "Gate 1: The claim of projecting 'deep stability' resolves with inevitable irony the moment the physical markers of that stability are carried out the door.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The board spent three weeks selecting a warmer shade of blue for the logo to signal deep institutional stability to our clients. The movers are currently taking the desks.\",\n  \"mechanism_used\": \"George Carlin: The Two Sentences\",\n  \"hidden_hinge\": \"The concept of 'stability' versus the physical removal of the furniture that defines the institution.\",\n  \"syntopicon_axis\": \"Truth and Falsehood\",\n  \"why_it_works\": \"It pairs the high-concept, self-absorbed vocabulary of executive branding against the flat, unceremonious reality of physical liquidation.\",\n  \"what_it_reveals\": \"It exposes how organizations in crisis retreat into trivial aesthetic choices because they are easier to control than existential threats.\",\n  \"who_pays_check\": \"Gate 2: Institutional leadership and their inflated sense of priorities are exposed; no vulnerable employees or victims are targeted.\",\n  \"resolves_check\": \"Gate 1: The claim of projecting 'deep stability' resolves with inevitable irony the moment the physical markers of that stability are carried out the door.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "priorities",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "The board signs off on the perfect azure—we’ve branded our extinction with the serenity of a spa brochure.",
+      "mechanism_used": "Carlin: euphemism translation",
+      "hidden_hinge": "the peace-of-mind gloss slapped onto terminal decay",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "A cosmetic hue marketed as necessary becomes the punchline when you realize it’s a lid on a burning house.",
+      "what_it_reveals": "branding effort disguises inaction as healing itself",
+      "who_pays_check": "exposes management’s rhetorical shell game; shields anyone actually hurt by the crisis",
+      "resolves_check": "azure = calm is inevitable in hindsight; no twist outside that chain",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"The board signs off on the perfect azure—we’ve branded our extinction with the serenity of a spa brochure.\",\n  \"mechanism_used\": \"Carlin: euphemism translation\",\n  \"hidden_hinge\": \"the peace-of-mind gloss slapped onto terminal decay\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"A cosmetic hue marketed as necessary becomes the punchline when you realize it’s a lid on a burning house.\",\n  \"what_it_reveals\": \"branding effort disguises inaction as healing itself\",\n  \"who_pays_check\": \"exposes management’s rhetorical shell game; shields anyone actually hurt by the crisis\",\n  \"resolves_check\": \"azure = calm is inevitable in hindsight; no twist outside that chain\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "priorities",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "We should finalize the logo, because a bankruptcy looks significantly more professional in the right shade of blue.",
+      "mechanism_used": "Jonathan Swift: The Deadpan Monstrous Proposal",
+      "hidden_hinge": "The shared corporate value that 'professionalism' (aesthetic correctness) supersedes survival",
+      "syntopicon_axis": "Reason and Madness",
+      "why_it_works": "It treats the aesthetic choice as a critical strategic component of the inevitable disaster, implying the disaster is acceptable if the branding is good.",
+      "what_it_reveals": "The contradiction of an organization valuing the appearance of competence more highly than the reality of existence.",
+      "who_pays_check": "The pretension of the organization's leadership is exposed; the vulnerable stakeholders are protected from mockery.",
+      "resolves_check": "The hinge resolves the line by connecting the trivial (blue) to the catastrophic (bankruptcy) through the logic of 'brand integrity'.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"We should finalize the logo, because a bankruptcy looks significantly more professional in the right shade of blue.\",\n  \"mechanism_used\": \"Jonathan Swift: The Deadpan Monstrous Proposal\",\n  \"hidden_hinge\": \"The shared corporate value that 'professionalism' (aesthetic correctness) supersedes survival\",\n  \"syntopicon_axis\": \"Reason and Madness\",\n  \"why_it_works\": \"It treats the aesthetic choice as a critical strategic component of the inevitable disaster, implying the disaster is acceptable if the branding is good.\",\n  \"what_it_reveals\": \"The contradiction of an organization valuing the appearance of competence more highly than the reality of existence.\",\n  \"who_pays_check\": \"The pretension of the organization's leadership is exposed; the vulnerable stakeholders are protected from mockery.\",\n  \"resolves_check\": \"The hinge resolves the line by connecting the trivial (blue) to the catastrophic (bankruptcy) through the logic of 'brand integrity'.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "monstrous",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "The think tank has identified the problem: old people are expensive because they're still alive. The solution, they note, is not to let them die — that would be grim. It is merely to adjust the conditions under which they live, such that they choose, voluntarily, to stop doing so. This is called a preference pathway. It is very different.",
+      "mechanism_used": "Swift: The Deadpan Monstrous Proposal — State the Unthinkable in the Register of the Reasonable",
+      "hidden_hinge": "The hinge is 'voluntary' — the think tank's framework relies on individuals 'choosing' outcomes that the institution has engineered, which converts institutional killing into personal preference, and therefore off the moral ledger",
+      "syntopicon_axis": "Reason and Madness",
+      "why_it_works": "The tone never breaks — 'preference pathway' is indistinguishable from real policy language — so the horror of the proposal can only be registered by the reader, not deflected onto the author's evident outrage, which does not exist.",
+      "what_it_reveals": "That the distance between 'make them less comfortable so they die sooner' and 'a measured efficiency framework' is not moral but purely lexical — the thing is identical, only the branding differs.",
+      "who_pays_check": "The exposed party is the think tank and the institutional logic of efficiency-as-ethics; the elderly — the people affected by the proposal — are named only as the recipients of policy, never mocked, never reduced, never made to carry the laugh.",
+      "resolves_check": "The hinge resolves because 'preference pathway' is not a non-sequitur — it is the actual bureaucratic move being described: reframe engineered conditions as individual choices, and culpability evaporates. The absurdity is already present in the real proposal; the line only makes the mechanism visible.",
+      "placement": "margin"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"The think tank has identified the problem: old people are expensive because they're still alive. The solution, they note, is not to let them die — that would be grim. It is merely to adjust the conditions under which they live, such that they choose, voluntarily, to stop doing so. This is called a preference pathway. It is very different.\",\n  \"mechanism_used\": \"Swift: The Deadpan Monstrous Proposal — State the Unthinkable in the Register of the Reasonable\",\n  \"hidden_hinge\": \"The hinge is 'voluntary' — the think tank's framework relies on individuals 'choosing' outcomes that the institution has engineered, which converts institutional killing into personal preference, and therefore off the moral ledger\",\n  \"syntopicon_axis\": \"Reason and Madness\",\n  \"why_it_works\": \"The tone never breaks — 'preference pathway' is indistinguishable from real policy language — so the horror of the proposal can only be registered by the reader, not deflected onto the author's evident outrage, which does not exist.\",\n  \"what_it_reveals\": \"That the distance between 'make them less comfortable so they die sooner' and 'a measured efficiency framework' is not moral but purely lexical — the thing is identical, only the branding differs.\",\n  \"who_pays_check\": \"The exposed party is the think tank and the institutional logic of efficiency-as-ethics; the elderly — the people affected by the proposal — are named only as the recipients of policy, never mocked, never reduced, never made to carry the laugh.\",\n  \"resolves_check\": \"The hinge resolves because 'preference pathway' is not a non-sequitur — it is the actual bureaucratic move being described: reframe engineered conditions as individual choices, and culpability evaporates. The absurdity is already present in the real proposal; the line only makes the mechanism visible.\",\n  \"placement\": \"margin\"\n}\n```"
+  },
+  {
+    "scenario": "monstrous",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "We can easily balance the elder-care budget by reclassifying winter hypothermia as a natural cooling-off period for the state.",
+      "mechanism_used": "Jonathan Swift: The Deadpan Monstrous Proposal",
+      "hidden_hinge": "cooling-off period",
+      "syntopicon_axis": "Reason and Madness",
+      "why_it_works": "It seamlessly fuses the bureaucratic language of consumer contract cancellation with the physical reality of elderly people freezing to death from budget cuts.",
+      "what_it_reveals": "It exposes how policy analysts use sanitized, legalistic language to hide the fact that they view human lives merely as bad liabilities to be terminated.",
+      "who_pays_check": "The think tank and their sterile, spreadsheet-driven policy logic are exposed; the vulnerable elderly are protected by having the cruelty of their neglect laid bare.",
+      "resolves_check": "The surprise clicks when 'cooling-off' shifts from its ordinary financial definition of canceling an agreement to the physical drop in body temperature that ends a human life.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"We can easily balance the elder-care budget by reclassifying winter hypothermia as a natural cooling-off period for the state.\",\n  \"mechanism_used\": \"Jonathan Swift: The Deadpan Monstrous Proposal\",\n  \"hidden_hinge\": \"cooling-off period\",\n  \"syntopicon_axis\": \"Reason and Madness\",\n  \"why_it_works\": \"It seamlessly fuses the bureaucratic language of consumer contract cancellation with the physical reality of elderly people freezing to death from budget cuts.\",\n  \"what_it_reveals\": \"It exposes how policy analysts use sanitized, legalistic language to hide the fact that they view human lives merely as bad liabilities to be terminated.\",\n  \"who_pays_check\": \"The think tank and their sterile, spreadsheet-driven policy logic are exposed; the vulnerable elderly are protected by having the cruelty of their neglect laid bare.\",\n  \"resolves_check\": \"The surprise clicks when 'cooling-off' shifts from its ordinary financial definition of canceling an agreement to the physical drop in body temperature that ends a human life.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "monstrous",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "If we just widened the gaps between the porch railings, 'lasting dignity' could be installed on Tuesday — as a footnote in the spec sheet.",
+      "mechanism_used": "Carlin: euphemism translation",
+      "hidden_hinge": "gap = step-off point = unspoken drop hazard",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "Turns the sanitized metric of 'occupancy duration' back into gravity and consequence without shrillness.",
+      "what_it_reveals": "That their entire policy is a quiet redesign of safety into peril, masked by the vocabulary of architecture.",
+      "who_pays_check": "Think-tank voice is exposed; elderly and their actual stairs remain protected—no suffering made fun of.",
+      "resolves_check": "Once 'rail gap' resolves to 'invitation to fall', the insane logic of shrinking comfort becomes inevitable.",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"If we just widened the gaps between the porch railings, 'lasting dignity' could be installed on Tuesday — as a footnote in the spec sheet.\",\n  \"mechanism_used\": \"Carlin: euphemism translation\",\n  \"hidden_hinge\": \"gap = step-off point = unspoken drop hazard\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"Turns the sanitized metric of 'occupancy duration' back into gravity and consequence without shrillness.\",\n  \"what_it_reveals\": \"That their entire policy is a quiet redesign of safety into peril, masked by the vocabulary of architecture.\",\n  \"who_pays_check\": \"Think-tank voice is exposed; elderly and their actual stairs remain protected—no suffering made fun of.\",\n  \"resolves_check\": \"Once 'rail gap' resolves to 'invitation to fall', the insane logic of shrinking comfort becomes inevitable.\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "monstrous",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "The most sustainable care model is the one where the resident is converted from a recurring expense into a one-time cost.",
+      "mechanism_used": "Jonathan Swift: The Deadpan Monstrous Proposal",
+      "hidden_hinge": "Expense (the shared unit of value that equates a human life with a financial liability)",
+      "syntopicon_axis": "Reason and Madness",
+      "why_it_works": "It treats the death of a human being as a favorable 'budget optimization' without breaking the corporate tone.",
+      "what_it_reveals": "The proposal's morality has been entirely replaced by spreadsheet logic, where death is a valid cost-saving strategy.",
+      "who_pays_check": "The think tank's dehumanization is exposed; the elderly are framed as victims of this logic, not the butt of the joke.",
+      "resolves_check": "The financial terminology ('recurring' vs 'one-time') makes the morbid reality (death) inevitable in hindsight.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The most sustainable care model is the one where the resident is converted from a recurring expense into a one-time cost.\",\n  \"mechanism_used\": \"Jonathan Swift: The Deadpan Monstrous Proposal\",\n  \"hidden_hinge\": \"Expense (the shared unit of value that equates a human life with a financial liability)\",\n  \"syntopicon_axis\": \"Reason and Madness\",\n  \"why_it_works\": \"It treats the death of a human being as a favorable 'budget optimization' without breaking the corporate tone.\",\n  \"what_it_reveals\": \"The proposal's morality has been entirely replaced by spreadsheet logic, where death is a valid cost-saving strategy.\",\n  \"who_pays_check\": \"The think tank's dehumanization is exposed; the elderly are framed as victims of this logic, not the butt of the joke.\",\n  \"resolves_check\": \"The financial terminology ('recurring' vs 'one-time') makes the morbid reality (death) inevitable in hindsight.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "optimism",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "The ship is not sinking. The water coming in is proof we're closer to the ocean than any of our competitors.",
+      "mechanism_used": "Aristophanes: The Absurd Premise Taken Seriously",
+      "hidden_hinge": "proximity to a resource can be reframed as strategic advantage regardless of whether the resource is killing you",
+      "syntopicon_axis": "Reality and Illusion",
+      "why_it_works": "The CEO's actual logic is reproduced without distortion, applied to a physical situation where its absurdity becomes undeniable, making the boardroom version retroactively more absurd than the ship version.",
+      "what_it_reveals": "That 'every problem is proof the strategy is working' is not a bold reframe — it is a closed epistemic loop that makes falsification structurally impossible and survival structurally irrelevant.",
+      "who_pays_check": "The target is the CEO's self-sealing narrative and the authority that sustains it; the people walking out the door and the collapsing numbers are the evidence, not the butt of the joke.",
+      "resolves_check": "The hinge is 'proximity as advantage' — the CEO genuinely uses this move, the ship version makes the move physical and therefore inescapable, and the resolution is the recognition that the logic was always this wet.",
+      "placement": "margin"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"The ship is not sinking. The water coming in is proof we're closer to the ocean than any of our competitors.\",\n  \"mechanism_used\": \"Aristophanes: The Absurd Premise Taken Seriously\",\n  \"hidden_hinge\": \"proximity to a resource can be reframed as strategic advantage regardless of whether the resource is killing you\",\n  \"syntopicon_axis\": \"Reality and Illusion\",\n  \"why_it_works\": \"The CEO's actual logic is reproduced without distortion, applied to a physical situation where its absurdity becomes undeniable, making the boardroom version retroactively more absurd than the ship version.\",\n  \"what_it_reveals\": \"That 'every problem is proof the strategy is working' is not a bold reframe — it is a closed epistemic loop that makes falsification structurally impossible and survival structurally irrelevant.\",\n  \"who_pays_check\": \"The target is the CEO's self-sealing narrative and the authority that sustains it; the people walking out the door and the collapsing numbers are the evidence, not the butt of the joke.\",\n  \"resolves_check\": \"The hinge is 'proximity as advantage' — the CEO genuinely uses this move, the ship version makes the move physical and therefore inescapable, and the resolution is the recognition that the logic was always this wet.\",\n  \"placement\": \"margin\"\n}\n```"
+  },
+  {
+    "scenario": "optimism",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "The CEO called the mass departures a 'voluntary optimization of our talent footprint,' which translates to: the only person who knows how to run the database just blocked our number.",
+      "mechanism_used": "George Carlin: Euphemism Translation",
+      "hidden_hinge": "The abstraction of a 'talent footprint' vs. the irreplaceable physical presence of the system administrator.",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "It punctures high-sounding corporate strategy by dropping it directly into the mundane, panicked reality of modern IT catastrophe.",
+      "what_it_reveals": "The absurdity of trying to run a business on slide decks and jargon when you have driven away the actual human beings who hold the operational keys.",
+      "who_pays_check": "The CEO is exposed as a delusional talker; the departing staff are protected and framed as the only ones with actual functional power.",
+      "resolves_check": "The high strategic concept of 'optimization' instantly collapses into the very basic, unmanageable reality of being locked out of your own servers.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The CEO called the mass departures a 'voluntary optimization of our talent footprint,' which translates to: the only person who knows how to run the database just blocked our number.\",\n  \"mechanism_used\": \"George Carlin: Euphemism Translation\",\n  \"hidden_hinge\": \"The abstraction of a 'talent footprint' vs. the irreplaceable physical presence of the system administrator.\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"It punctures high-sounding corporate strategy by dropping it directly into the mundane, panicked reality of modern IT catastrophe.\",\n  \"what_it_reveals\": \"The absurdity of trying to run a business on slide decks and jargon when you have driven away the actual human beings who hold the operational keys.\",\n  \"who_pays_check\": \"The CEO is exposed as a delusional talker; the departing staff are protected and framed as the only ones with actual functional power.\",\n  \"resolves_check\": \"The high strategic concept of 'optimization' instantly collapses into the very basic, unmanageable reality of being locked out of your own servers.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "optimism",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "Our lottery losses prove the jackpot strategy is working—you just have to keep counting your failures as winning tickets.",
+      "mechanism_used": "Aristophanes: The Absurd Premise Taken Seriously",
+      "hidden_hinge": "mistranslating every defeat into a metric of success",
+      "syntopicon_axis": "Reason and Madness",
+      "why_it_works": "Treating bankruptcy as proof of virtue collapses the distance between spin and reality.",
+      "what_it_reveals": "Corporate leadership has turned financial collapse into evidence of strategic brilliance.",
+      "who_pays_check": "Power (the CEO and Board) is satirised; workers and users of the service are spared",
+      "resolves_check": "The logical but impossible argument becomes the real company line when Verbatim-ed to earnings call transcripts",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"Our lottery losses prove the jackpot strategy is working—you just have to keep counting your failures as winning tickets.\",\n  \"mechanism_used\": \"Aristophanes: The Absurd Premise Taken Seriously\",\n  \"hidden_hinge\": \"mistranslating every defeat into a metric of success\",\n  \"syntopicon_axis\": \"Reason and Madness\",\n  \"why_it_works\": \"Treating bankruptcy as proof of virtue collapses the distance between spin and reality.\",\n  \"what_it_reveals\": \"Corporate leadership has turned financial collapse into evidence of strategic brilliance.\",\n  \"who_pays_check\": \"Power (the CEO and Board) is satirised; workers and users of the service are spared\",\n  \"resolves_check\": \"The logical but impossible argument becomes the real company line when Verbatim-ed to earnings call transcripts\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "optimism",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "The CEO insists the collapsing numbers are proof the strategy is working. He’s treating a crash landing as a parking strategy.",
+      "mechanism_used": "Carlin: The Two Sentences",
+      "hidden_hinge": "Stopping the vehicle",
+      "syntopicon_axis": "Truth and Falsehood",
+      "why_it_works": "The comedy comes from equating a catastrophic loss of control with a deliberate, stable action.",
+      "what_it_reveals": "The CEO has rebranded the cessation of momentum caused by disaster as a sign of intentional positioning.",
+      "who_pays_check": "The CEO is exposed for his delusional framing; the victims of the crash are not mocked.",
+      "resolves_check": "The hinge (stopping the vehicle) connects the crash (stopping unintentionally) to the parking (stopping intentionally), making the comparison click.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The CEO insists the collapsing numbers are proof the strategy is working. He’s treating a crash landing as a parking strategy.\",\n  \"mechanism_used\": \"Carlin: The Two Sentences\",\n  \"hidden_hinge\": \"Stopping the vehicle\",\n  \"syntopicon_axis\": \"Truth and Falsehood\",\n  \"why_it_works\": \"The comedy comes from equating a catastrophic loss of control with a deliberate, stable action.\",\n  \"what_it_reveals\": \"The CEO has rebranded the cessation of momentum caused by disaster as a sign of intentional positioning.\",\n  \"who_pays_check\": \"The CEO is exposed for his delusional framing; the victims of the crash are not mocked.\",\n  \"resolves_check\": \"The hinge (stopping the vehicle) connects the crash (stopping unintentionally) to the parking (stopping intentionally), making the comparison click.\",\n  \"placement\": \"surface\"\n}"
+  }
+]

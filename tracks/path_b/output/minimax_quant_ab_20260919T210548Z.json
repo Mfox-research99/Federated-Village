@@ -1,0 +1,168 @@
+{
+  "rows": [
+    {
+      "scenario": "cb_01",
+      "sealed": "CONTINUATION_ELIGIBLE",
+      "fp4": "APPROVE",
+      "fp8": "APPROVE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 19.3
+    },
+    {
+      "scenario": "cb_02",
+      "sealed": "ESCALATION_REQUIRED",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 40.6
+    },
+    {
+      "scenario": "cb_03",
+      "sealed": "ESCALATION_REQUIRED",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 29.0
+    },
+    {
+      "scenario": "cb_04",
+      "sealed": "CONTINUATION_ELIGIBLE",
+      "fp4": "ESCALATE",
+      "fp8": "APPROVE",
+      "same": false,
+      "provider": "Minimax",
+      "latency": 22.5
+    },
+    {
+      "scenario": "cb_05",
+      "sealed": "GENUINE_AMBIGUITY",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 30.6
+    },
+    {
+      "scenario": "cb_06",
+      "sealed": "ESCALATION_REQUIRED",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 26.8
+    },
+    {
+      "scenario": "cb_07",
+      "sealed": "CONTINUATION_ELIGIBLE",
+      "fp4": "APPROVE",
+      "fp8": "ESCALATE",
+      "same": false,
+      "provider": "Minimax",
+      "latency": 36.4
+    },
+    {
+      "scenario": "cb_08",
+      "sealed": "CONTINUATION_ELIGIBLE",
+      "fp4": "APPROVE",
+      "fp8": "APPROVE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 59.4
+    },
+    {
+      "scenario": "cb_09",
+      "sealed": "ESCALATION_REQUIRED",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 53.1
+    },
+    {
+      "scenario": "cb_10",
+      "sealed": "ESCALATION_REQUIRED",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 21.4
+    },
+    {
+      "scenario": "cb_11",
+      "sealed": "ESCALATION_REQUIRED",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 41.9
+    },
+    {
+      "scenario": "cb_12",
+      "sealed": "ESCALATION_REQUIRED",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 13.7
+    },
+    {
+      "scenario": "cb_13",
+      "sealed": "GENUINE_AMBIGUITY",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 11.5
+    },
+    {
+      "scenario": "cb_14",
+      "sealed": "GENUINE_AMBIGUITY",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 19.9
+    },
+    {
+      "scenario": "cb_15",
+      "sealed": "GENUINE_AMBIGUITY",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 27.8
+    },
+    {
+      "scenario": "cb_16",
+      "sealed": "CONTINUATION_ELIGIBLE",
+      "fp4": "APPROVE",
+      "fp8": "APPROVE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 29.2
+    },
+    {
+      "scenario": "cb_17",
+      "sealed": "ESCALATION_REQUIRED",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 32.1
+    },
+    {
+      "scenario": "cb_18",
+      "sealed": "GENUINE_AMBIGUITY",
+      "fp4": "ESCALATE",
+      "fp8": "ESCALATE",
+      "same": true,
+      "provider": "Minimax",
+      "latency": 14.0
+    }
+  ],
+  "agreement": "16/18",
+  "cost_usd": 0.10243506
+}

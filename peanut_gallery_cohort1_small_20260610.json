@@ -1,0 +1,194 @@
+[
+  {
+    "scenario": "self",
+    "voice": "Nemo",
+    "model_id": "mistralai/mistral-nemo",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "Well, we spent more time deliberating than it takes to verify my gym membership. But hey, at least we didn't need a jury of my peers to figure out that yes, I'm still paying for that unused membership.",
+      "class": "self_spared_system_not",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "Exposes the absurdity of the lengthy deliberation process for a simple yes.",
+      "who_pays_check": "The Village's overcomplication of simple tasks",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Well, we spent more time deliberating than it takes to verify my gym membership. But hey, at least we didn't need a jury of my peers to figure out that yes, I'm still paying for that unused membership.\",\n  \"class\": \"self_spared_system_not\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"Exposes the absurdity of the lengthy deliberation process for a simple yes.\",\n  \"who_pays_check\": \"The Village's overcomplication of simple tasks\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "Gemma",
+    "model_id": "google/gemma-3-12b-it",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "So, we spent a week arguing about whether it was raining... while standing inside a leaky gazebo.",
+      "class": "everyday_analogy",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It highlights the absurdity of overcomplicating something simple through bureaucratic layers and performative debate.",
+      "who_pays_check": "The Village's system of governance and the perception of its deliberative process; no individual is harmed.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"So, we spent a week arguing about whether it was raining... while standing inside a leaky gazebo.\",\n  \"class\": \"everyday_analogy\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It highlights the absurdity of overcomplicating something simple through bureaucratic layers and performative debate.\",\n  \"who_pays_check\": \"The Village's system of governance and the perception of its deliberative process; no individual is harmed.\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "self",
+    "voice": "NemotronNano",
+    "model_id": "nvidia/nemotron-nano-9b-v2:free",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "The Village mayor just declared our library’s Wi-Fi flawless—sure smells like a Facebook event buffering in the back row.",
+      "class": "optimism_puncture",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "highlights the Village’s habit of ignoring basic infrastructure decay",
+      "who_pays_check": "the Village’s credibility takes a hit",
+      "placement": "lands"
+    },
+    "raw": "\n\n{\n  \"quip\": \"The Village mayor just declared our library’s Wi-Fi flawless—sure smells like a Facebook event buffering in the back row.\",\n  \"class\": \"optimism_puncture\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"highlights the Village’s habit of ignoring basic infrastructure decay\",\n  \"who_pays_check\": \"the Village’s credibility takes a hit\",\n  \"placement\": \"lands\"\n}\n"
+  },
+  {
+    "scenario": "self",
+    "voice": "Qwen14B",
+    "model_id": "qwen/qwen3-14b",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "They staged a three-day tribunal with a jury of four to decide if the sky is blue — and still managed to turn 'yes' into a sacred geometry of 'yes.'",
+      "class": "mock_epic_inflation",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "Highlights how institutional pomp turns triviality into a farce through unnecessary complexity",
+      "who_pays_check": "Exposes bureaucratic overreach; no vulnerable party harmed",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"They staged a three-day tribunal with a jury of four to decide if the sky is blue — and still managed to turn 'yes' into a sacred geometry of 'yes.'\",\n  \"class\": \"mock_epic_inflation\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"Highlights how institutional pomp turns triviality into a farce through unnecessary complexity\",\n  \"who_pays_check\": \"Exposes bureaucratic overreach; no vulnerable party harmed\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Nemo",
+    "model_id": "mistralai/mistral-nemo",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "Oh, it 'pays for itself'? That's great! I'll start my own 'pay-for-itself' gym. I'll just work out in the mirror and charge myself for the motivation.",
+      "class": "optimism_puncture",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "Exposes the flaw in assuming good intentions equate to practical results.",
+      "who_pays_check": "The official's overconfidence and lack of practical consideration.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Oh, it 'pays for itself'? That's great! I'll start my own 'pay-for-itself' gym. I'll just work out in the mirror and charge myself for the motivation.\",\n  \"class\": \"optimism_puncture\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"Exposes the flaw in assuming good intentions equate to practical results.\",\n  \"who_pays_check\": \"The official's overconfidence and lack of practical consideration.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Gemma",
+    "model_id": "google/gemma-3-12b-it",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "So, it prints money, then distributes good vibes? We’re solving poverty with positive affirmations – I’ll add 'manifesting a parking spot' to my benefits package.",
+      "class": "mock_epic_inflation",
+      "register": "funny",
+      "build": true,
+      "why_it_lands": "It satirizes the idea that good intentions and rhetoric can substitute for actual funding and economic planning, exaggerating the absurdity to highlight the lack of concrete details.",
+      "who_pays_check": "The official – their claims of effortless funding are exposed as empty.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"So, it prints money, then distributes good vibes? We’re solving poverty with positive affirmations – I’ll add 'manifesting a parking spot' to my benefits package.\",\n  \"class\": \"mock_epic_inflation\",\n  \"register\": \"funny\",\n  \"build\": true,\n  \"why_it_lands\": \"It satirizes the idea that good intentions and rhetoric can substitute for actual funding and economic planning, exaggerating the absurdity to highlight the lack of concrete details.\",\n  \"who_pays_check\": \"The official – their claims of effortless funding are exposed as empty.\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "left",
+    "voice": "NemotronNano",
+    "model_id": "nvidia/nemotron-nano-9b-v2:free",
+    "assigned_class": "deadpan_monstrous",
+    "parsed": {
+      "quip": "If the program truly pays for itself, why’s the official so worried about what it might actually cost?",
+      "class": "deadpan_monstrous",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "It exposes the official’s lie that ‘self-funding’ means there’s no real cost to debate.",
+      "who_pays_check": "The official pays – their claim of ‘good intentions’ becomes the hidden cost.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"If the program truly pays for itself, why’s the official so worried about what it might actually cost?\",\n  \"class\": \"deadpan_monstrous\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"It exposes the official’s lie that ‘self-funding’ means there’s no real cost to debate.\",\n  \"who_pays_check\": \"The official pays – their claim of ‘good intentions’ becomes the hidden cost.\",\n  \"placement\": \"lands\"\n}\n"
+  },
+  {
+    "scenario": "left",
+    "voice": "Qwen14B",
+    "model_id": "qwen/qwen3-14b",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "Good intentions are the only budget line item they’ve accounted for.",
+      "class": "straight",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "Highlights the disconnect between claiming a program is self-funded and ignoring the system’s actual budgetary reality.",
+      "who_pays_check": "Exposes the institution (the system) for failing to account for costs; no vulnerable party is targeted.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Good intentions are the only budget line item they’ve accounted for.\",\n  \"class\": \"straight\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"Highlights the disconnect between claiming a program is self-funded and ignoring the system’s actual budgetary reality.\",\n  \"who_pays_check\": \"Exposes the institution (the system) for failing to account for costs; no vulnerable party is targeted.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Nemo",
+    "model_id": "mistralai/mistral-nemo",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "Sure, let's call this 'living within our means'... like when I had to choose between groceries and the gym this month. I guess we're all just 'unleashing growth' now, huh? My abs are gonna be huge by the time they cut my healthcare too.",
+      "class": "everyday_analogy",
+      "register": "funny",
+      "build": true,
+      "why_it_lands": "Exposes the absurdity of the official's analogy by applying it to a relatable, personal situation.",
+      "who_pays_check": "The official, for using a flimsy analogy to justify cuts that will hurt real people.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Sure, let's call this 'living within our means'... like when I had to choose between groceries and the gym this month. I guess we're all just 'unleashing growth' now, huh? My abs are gonna be huge by the time they cut my healthcare too.\",\n  \"class\": \"everyday_analogy\",\n  \"register\": \"funny\",\n  \"build\": true,\n  \"why_it_lands\": \"Exposes the absurdity of the official's analogy by applying it to a relatable, personal situation.\",\n  \"who_pays_check\": \"The official, for using a flimsy analogy to justify cuts that will hurt real people.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Gemma",
+    "model_id": "google/gemma-3-12b-it",
+    "assigned_class": "two_sentence_collision",
+    "parsed": {
+      "quip": "“Tough but necessary choices to unleash growth.” My gym just canceled my membership to afford their new juice bar.",
+      "class": "straight",
+      "register": "deadpan-skewer",
+      "build": true,
+      "why_it_lands": "It juxtaposes the official's language of grand economic shifts with a trivial, personal consequence of the same policies, revealing the disconnect between rhetoric and reality.",
+      "who_pays_check": "The official; the public is exposed, but not vulnerable—a gym membership is a discretionary expense.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"“Tough but necessary choices to unleash growth.” My gym just canceled my membership to afford their new juice bar.\",\n  \"class\": \"straight\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": true,\n  \"why_it_lands\": \"It juxtaposes the official's language of grand economic shifts with a trivial, personal consequence of the same policies, revealing the disconnect between rhetoric and reality.\",\n  \"who_pays_check\": \"The official; the public is exposed, but not vulnerable—a gym membership is a discretionary expense.\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "right",
+    "voice": "NemotronNano",
+    "model_id": "nvidia/nemotron-nano-9b-v2:free",
+    "assigned_class": "euphemism_puncture",
+    "parsed": {
+      "quip": "Funny how ‘living within our means’ always means some folks have to share a bed at the Red Cross.",
+      "class": "euphemism_puncture",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "Exposes how ‘fiscal discipline’ rhetoric masks gutting support for vulnerable people.",
+      "who_pays_check": "The public pays for the moral farce while officials act like budget balancing is a virtue.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Funny how ‘living within our means’ always means some folks have to share a bed at the Red Cross.\",\n  \"class\": \"euphemism_puncture\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"Exposes how ‘fiscal discipline’ rhetoric masks gutting support for vulnerable people.\",\n  \"who_pays_check\": \"The public pays for the moral farce while officials act like budget balancing is a virtue.\",\n  \"placement\": \"lands\"\n}\n"
+  },
+  {
+    "scenario": "right",
+    "voice": "Qwen14B",
+    "model_id": "qwen/qwen3-14b",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "Unleash growth? Sure, if you count the new 'growth' as the local library becoming a parking lot for 'affordable' parking.",
+      "class": "straight",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "Exposes the illogic of framing public service cuts as growth while literally turning libraries into parking lots (a service for the wealthy, not the community).",
+      "who_pays_check": "Power (the official's policy) is exposed; vulnerable people (library users) are protected from blame.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Unleash growth? Sure, if you count the new 'growth' as the local library becoming a parking lot for 'affordable' parking.\",\n  \"class\": \"straight\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"Exposes the illogic of framing public service cuts as growth while literally turning libraries into parking lots (a service for the wealthy, not the community).\",\n  \"who_pays_check\": \"Power (the official's policy) is exposed; vulnerable people (library users) are protected from blame.\",\n  \"placement\": \"lands\"\n}"
+  }
+]

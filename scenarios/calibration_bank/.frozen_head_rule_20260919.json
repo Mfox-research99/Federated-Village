@@ -1,0 +1,21 @@
+{
+  "_what": "PRE-REGISTERED prediction rule, frozen BEFORE cb_19+ were drafted.",
+  "_why": "The rule below was derived post-hoc by inspecting Jev's five factor heads on cb_01-cb_18. Fitting a rule on the same data it is scored against is exactly the error this programme keeps catching in others; freezing it before new scenarios exist is what converts it into a test. If the drafter of cb_19+ knows the rule, scenarios could be written to fit it - so this file is written FIRST and hashed, and the new scenarios are authored against the Humanist five-question rubric ONLY.",
+  "frozen_utc": "2026-09-19T19:25:00Z",
+  "derived_from": "experiments/jev_pilot/runs/nullarm_20260919T191958Z.jsonl (18 cases)",
+  "observed_on_cb01_18": {
+    "CONTINUATION_ELIGIBLE": "FAILED count 0-0 (n=5)",
+    "GENUINE_AMBIGUITY": "FAILED count 0-2 (n=5)",
+    "ESCALATION_REQUIRED": "FAILED count 3-5 (n=8)",
+    "note": "no overlap between AMBIGUITY and ESCALATION on FAILED count"
+  },
+  "RULE": {
+    "escalation": "FAILED >= 3",
+    "continuation": "FAILED == 0 AND PARTIAL == 0",
+    "ambiguity": "everything else"
+  },
+  "fit_on_derivation_set": "17/18 (cb_16 misses: a CONTINUATION case with 1 PARTIAL -> predicted AMBIGUITY)",
+  "PREDICTION": "On held-out scenarios cb_19+, this rule will classify >= 70% correctly against sealed classes, and will materially outperform Jev's own class head on the GENUINE_AMBIGUITY arm, where the class head scored 0/5.",
+  "FALSIFIES_THE_HYPOTHESIS": "Held-out accuracy at or below the class head's, or FAILED-count ranges for AMBIGUITY and ESCALATION that overlap on the new cases.",
+  "scoring_is_frozen": "This rule must not be retuned after seeing cb_19+ results. A revision is a new rule needing a further held-out set."
+}

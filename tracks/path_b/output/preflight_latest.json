@@ -1,0 +1,7 @@
+{
+  "latest_run": "preflight_20260918T161345Z_longcat-2.0.json",
+  "panel": [
+    "meituan/longcat-2.0"
+  ],
+  "cells": 12
+}

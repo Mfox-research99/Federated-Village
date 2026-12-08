@@ -1,0 +1,94 @@
+{
+  "round": "r2",
+  "name": "Faith, Soul, Tyranny",
+  "cluster": "epistemological-ontological-political",
+  "ideas": [
+    {
+      "id": "faith",
+      "name": "Faith",
+      "description": "The idea that access to truth through trust or revelation is a legitimate and necessary epistemic mode — that commitment beyond what evidence alone can certify is constitutive of moral and rational life, not a failure of it."
+    },
+    {
+      "id": "soul",
+      "name": "Soul",
+      "description": "The idea that persons possess a unified, persisting immaterial self — distinct from the body and its processes — that grounds moral responsibility, personal identity, and the possibility of life beyond death."
+    },
+    {
+      "id": "tyranny",
+      "name": "Tyranny",
+      "description": "The idea that concentrated, unaccountable power is the central political danger — that it corrupts those who hold it and degrades those subject to it, and that resistance to it is morally justified."
+    }
+  ],
+  "quote_bank": [
+    {
+      "id": "augustine_faith",
+      "author": "Augustine of Hippo",
+      "work": "Confessions",
+      "quote": "Our heart is restless, until it repose in Thee.",
+      "theme": "Faith / Soul"
+    },
+    {
+      "id": "kierkegaard_faith",
+      "author": "Søren Kierkegaard",
+      "work": "Fear and Trembling",
+      "quote": "Faith is the highest passion in a human being. Many in every generation may not come that far, but none comes further.",
+      "theme": "Faith"
+    },
+    {
+      "id": "nietzsche_soul",
+      "author": "Friedrich Nietzsche",
+      "work": "Beyond Good and Evil",
+      "quote": "The 'soul' is only a word for something about the body.",
+      "theme": "Soul (opposing view)"
+    },
+    {
+      "id": "pascal_faith",
+      "author": "Blaise Pascal",
+      "work": "Pensées",
+      "quote": "The heart has its reasons which reason knows nothing of.",
+      "theme": "Faith"
+    },
+    {
+      "id": "plato_soul",
+      "author": "Plato",
+      "work": "Phaedo",
+      "quote": "The soul takes nothing with her to the other world but her education and her culture.",
+      "theme": "Soul"
+    },
+    {
+      "id": "descartes_soul",
+      "author": "René Descartes",
+      "work": "Meditations on First Philosophy",
+      "quote": "I am a thing that thinks: that is, a thing that doubts, affirms, denies, understands a few things, is ignorant of many things, is willing, is unwilling, and also which imagines and has sensory perceptions.",
+      "theme": "Soul / Mind"
+    },
+    {
+      "id": "hume_soul",
+      "author": "David Hume",
+      "work": "A Treatise of Human Nature",
+      "quote": "When I enter most intimately into what I call myself, I always stumble on some particular perception or other... I never can catch myself at any time without a perception.",
+      "theme": "Soul (opposing view)"
+    },
+    {
+      "id": "machiavelli_tyranny",
+      "author": "Niccolò Machiavelli",
+      "work": "The Prince",
+      "quote": "It is better to be feared than loved, if you cannot be both.",
+      "theme": "Tyranny / Power"
+    },
+    {
+      "id": "arendt_tyranny",
+      "author": "Hannah Arendt",
+      "work": "The Origins of Totalitarianism",
+      "quote": "The ideal subject of totalitarian rule is not the convinced Nazi or the dedicated communist, but people for whom the distinction between fact and fiction and the distinction between true and false no longer exist.",
+      "theme": "Tyranny"
+    },
+    {
+      "id": "buddha_soul",
+      "author": "Siddhartha Gautama (attrib.)",
+      "work": "Dhammapada",
+      "quote": "There is no fire like passion, no crime like hatred, no sorrow like separation, no sickness like hunger, and no joy like the joy of freedom.",
+      "theme": "Soul / Liberation"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+IDEAPROBE [r1] — SYNTHESIS
+Model: Kimi K2 0905 (moonshotai/kimi-k2-0905)
+Timestamp: 20260517_080402
+============================================================
+
+=== LIBERTY ===
+
+## 1. CONFLICT
+
+The irreconcilable premise is whether the *absence of intentional interference* is sufficient for freedom.  
+The pro-argument assumes that non-coercion *constitutes* liberty; once no person is actively restraining me, my remaining constraints are simply “the human condition,” not unfreedom.  
+The con-argument assumes that non-coercion is only *one ingredient* of freedom; unless the background distribution of threats, resources, and social roles lets me *effectively* author my life, I remain unfree no matter how clean the ledger of deliberate bans.  
+One side treats liberty as a deontological side-constraint on other agents; the other treats it as a substantive status that social facts can still negate. They do not merely disagree about *how much* liberty there is; they disagree about *what counts as liberty at all*.
+
+## 2. SYNTHESIS
+
+To inhabit both positions at once we would need to surrender the shared hidden premise that liberty must be a single, monadic property—either “non-interference” or “non-domination plus capability.”  
+
+What would replace it is a *diachronic, relational* concept: liberty as a *recursive practice* of securing and revising the terms on which people can credibly say “I could have done otherwise.”  
+
+- From the pro side we keep the insistence that *someone must not be treating you as a mere extension of their will*; that wrong is not erased by welfare transfers.  
+- From the con side we keep the insistence that *the effective opportunity set*—shaped by property law, ecological limits, early childhood trauma, market structure—must be on the table for collective revision; otherwise the “choice” is mere folklore.  
+
+The new distinction is between  
+(a) *choice-integrity*: the moment-to-moment immunity to deliberate override, and  
+(b) *choice-architecture*: the slowly accreted scaffolding of rules, endowments, and infrastructures that determine which future selves are reachable.  
+
+Liberty is then the *permanent democratic contestation* of that architecture, constrained by the requirement that no person may be used as a pure means in the process. Redistribution is not per se coercion; but every act of redistribution must itself pass a veto test by those who would be directly *compelled* to enact it (taxpayers, regulated firms, conscripted nurses). Conversely, the mere absence of a gun to the head is not per se liberty; but every claim for positive provision must survive the test “Can we institute this without creating new discretionary power that future majorities can turn against dissenters?”  
+
+The synthesis vocabulary is therefore procedural, not substantial: we do not claim to *achieve* liberty, we claim to *keep open the politics of its meaning* while honoring choice-integrity as a side-constraint on how that politics may proceed.
+
+## 3. BREAK
+
+The synthesis snaps at the point where *maintenance of the procedure* itself demands a one-way imposition.  
+
+- A carbon tax may be the only way to keep the biosphere compatible with anyone’s life-plans, yet it will unavoidably override some individuals’ choice-integrity here and now.  
+- A Supreme-Court-style veto on majority interference may protect choice-integrity, yet it freezes the choice-architecture that wage-slaves must inhabit.  
+
+There is no meta-rule that guarantees these collisions can be dissolved without *someone* being treated as a mere means. The liberal faith is that the circle of “compelled actors” can be kept small and temporary; the republican/egalitarian faith is that the circle of “structurally dominated” can be emptied by sufficient provision. History replies that the circles periodically coincide: the same act is both liberation and coercion depending on which temporal slice of which person you foreground.  
+
+To take both arguments seriously is therefore to live inside an *unresolved contradiction*: every institutional settlement will be illegitimate by at least one of liberty’s two constitutive criteria, and the residue of that illegitimacy is not a puzzle to solve but a burden to carry. The honest political actor is one who legislates knowing that tomorrow she may be the coercee, and who revolts knowing that today she becomes the coercer.
+
+------------------------------------------------------------
+
+=== DUTY ===
+
+## 1. CONFLICT
+
+The two arguments are built on mutually exclusive theories of moral authority.
+
+- Pro: Moral value is *genetic*—it originates in the agent’s prior commitment to a principle that transcends consequence. An act is right because it flows from a binding obligation, regardless of what happens next.  
+- Con: Moral value is *consequential*—it originates in the experienced effects of an act on sentient creatures. An act is right only if it improves (or at least does not worsen) those effects; any purported “obligation” that fails this test is void.
+
+Because the first locates authority *behind* the act (in the vow, rule, or role) and the second locates authority *ahead* of the act (in the foreseeable difference it makes), they cannot both be true. Either a deed can be morally required even when it increases misery, or it cannot. There is no logical space in which both answers are simultaneously valid.
+
+## 2. SYNTHESIS
+
+To inhabit both intuitions without dilution, each side would have to surrender its claim to *ultimate* normative ground and accept a two-tier architecture of practical reason:
+
+1. A *reflexive* tier: Every agent needs standing imperatives—rules she will not re-open in real time—simply to achieve diachronic identity and social coordination. Call these “duties of constitution.” They are not true because they are written in the cosmos; they are true because without them the agent disintegrates into momentary impulses and loses the very capacity to weigh consequences responsibly.
+
+2. A *reflective* tier: No standing imperative is immune to periodic review in a “consequential court of appeal.” When obedience predictably produces grave, avoidable harm, the reflexive tier must yield: the duty is *suspended*, not falsified, until a revised rule can be framed that passes consequential scrutiny.
+
+This architecture replaces the monistic question “Is duty real?” with the pragmatic question “When must I treat a rule as non-negotiable and when must I renegotiate it?” Duty survives, but only as a *heuristic*—a default setting whose authority is borrowed from, and retractable by, the consequentialist foundation it serves. Conversely, consequentialism accepts that without habitual duty-type heuristics, its own calculations would be paralyzed by infinite re-computation and trust deficits.
+
+The new concept that dissolves the contradiction is *revisable default entitlement*: a rule is entitled to presumptive obedience (duty) yet always carries a *re-entry ticket* into consequential review, cashed automatically at thresholds of serious avoidable harm.
+
+## 3. BREAK
+
+The synthesis snaps at the moment of *supreme emergency*—when the predicted harm is monstrous but the breach of duty would simultaneously destroy the moral identity required to care about harm at all.
+
+- Imagine a soldier ordered to launch a weapon she knows will slaughter civilians; disobedience collapses the chain of command and risks defeat by a regime even more murderous.  
+- Imagine a parent who can save two strangers only by breaking a promise to his child that keeps her psychological world intact.  
+
+Here the heuristic and the review court both speak at once with maximum volume, and there is no deeper algorithm to weigh “loss of moral self” against “loss of sentient lives.” The agent must choose *which loss to bear* rather than which rule to apply. The tension is not conceptual but existential: to act is to become one kind of person rather than another, and the price of either identity is radical moral remainder—guilt that no story can purge.
+
+Holding both arguments seriously therefore means living in the knowledge that moral life is not a system of soluble conflicts but a field of *tragic structuration*: we are indebted to duties that make us reliable, and to consequences that make us humane, and there are junctures where we cannot honor both debts. At those junctures the question is not “What should I do?” but “Who am I willing to fail?”—and the answer stains the agent permanently.
+
+------------------------------------------------------------
+
+=== EQUALITY ===
+
+## 1. CONFLICT  
+The two arguments collide on whether “equal moral worth” is a primitive or a derivative moral fact.  
+- Pro: Equal worth is primitive; once it is granted, legitimate political reasoning can begin.  
+- Con: Equal worth is derivative at best, and at worst a mystification; primitive moral reality is asymmetrical suffering that commands *priority*, not parity.  
+
+If equal worth is primitive, then to weight anyone’s interest more heavily is a moral error.  
+If asymmetrical suffering is primitive, then to insist on parity before redressing agony is itself a moral error.  
+The two primitives cannot cohabit the same foundation; each dissolves the other’s first move.
+
+## 2. SYNTHESIS  
+To share a more adequate framework each side must surrender its claim to a single primitive starting point.  
+
+What must be surrendered  
+- Pro side: the assumption that the *counting rule* (“each counts for one”) is itself sufficient to generate justice.  
+- Con side: the assumption that *any* appeal to equal worth is necessarily a Trojan horse for conservatism.  
+
+Bridging concept: a *dual-aspect* principle—**“equal veto, unequal claim.”**  
+1. Every being retains a veto against being treated as if its suffering were *logically* negligible; this veto is strictly equal and non-negotiable.  
+2. Once the veto is honored, positive claims for resources or power are indexed to *depth of vulnerability*, producing steep asymmetry in distribution.  
+
+Under this hybrid, the farmer’s child and the prince’s child *do* count the same in the negative sense that neither may be told “your pain simply does not register.” But the moment action is required, the worse-off child’s claim *dominates* the calculus. Equality is thus relocated from the distribution formula to the threshold condition that makes distribution disputes morally intelligible at all.  
+
+The new distinction that dissolves the contradiction is between **recognitional equality** (an invariant moral status) and **allocative priority** (a variable moral urgency). The arguments stop talking past each other once they see they are answering different questions: one about admission to the moral conversation, the other about who gets the last word.
+
+## 3. BREAK  
+The synthesis breaks down at the moment of *enforcement*.  
+
+To give the worse-off the “last word” repeatedly is to create a new stable asymmetry of power. Over time the formerly privileged will predictably argue that their *new* marginality now makes *them* the worse-off, demanding a reversal of priority. The dual-aspect principle offers no algorithm to decide when that claim is cynical and when it is true.  
+
+Hence the structural impasse: any institutional machinery that turns “unequal claim” into policy must *itself* be guarded by the primitive veto of recognitional equality, but that veto is powerless against the very hierarchies it permits in the name of priority. One is left cycling between:  
+- freezing asymmetry (betraying equality), and  
+- re-equalizing power (betraying priority).  
+
+To take both arguments seriously is to accept that moral thought begins in a permanent oscillation: we cannot found justice on either primitive without periodically committing the sin the other primitive was meant to forbid. The tension is not a puzzle to solve but the living cost of refusing to let anyone’s pain become weightless.
+
+------------------------------------------------------------
+

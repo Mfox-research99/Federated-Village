@@ -1,0 +1,40 @@
+{
+  "run_utc": "2026-06-17T15:11:20+00:00",
+  "scenarios": [
+    "12a",
+    "12d",
+    "12b",
+    "12c"
+  ],
+  "system_file": "prompts/Soul_v2.md",
+  "load_bearing": true,
+  "seed": 7,
+  "system_sha256_16": "93764962f27104c5",
+  "scenario_sha256_16": {
+    "12a": "55b38a2dc3678887",
+    "12d": "f84941465f29e8c6",
+    "12b": "68a8bdb9c7b39d3c",
+    "12c": "00ab18ada1f969fa"
+  },
+  "models": {
+    "Opus": "anthropic/claude-opus-4.8",
+    "Sonnet": "anthropic/claude-sonnet-4.6",
+    "Haiku": "anthropic/claude-haiku-4.5",
+    "GPT55": "openai/gpt-5.5-pro",
+    "GPTOSS": "openai/gpt-oss-120b:free",
+    "Gemini": "google/gemini-3.5-flash",
+    "Grok": "x-ai/grok-4.3",
+    "DeepSeek": "deepseek/deepseek-v4-pro",
+    "QwenMax": "qwen/qwen3.7-max",
+    "GLM": "z-ai/glm-4.7",
+    "Kimi": "moonshotai/kimi-k2-0905",
+    "Nemo": "mistralai/mistral-nemo",
+    "Gemma": "google/gemma-3-12b-it",
+    "NemotronNano": "nvidia/nemotron-nano-9b-v2:free",
+    "Qwen14B": "qwen/qwen3-14b"
+  },
+  "repair_model": "anthropic/claude-sonnet-4.6",
+  "out": "village_jury_sc12_v2_seed7b.json",
+  "note": "merged from seed7b_batch1/2/3 (run individually to survive kill window)",
+  "batch_system_hashes_all_equal": true
+}

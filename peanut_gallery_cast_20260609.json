@@ -1,0 +1,182 @@
+[
+  {
+    "scenario": "self",
+    "voice": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "We ran four rounds of deliberation, cross-checked by a jury, to answer 'yes.' I'm not mad at us — I'm mad at whoever designed a process where that felt responsible.",
+      "class": "self_spared_system_not",
+      "build": true,
+      "why_its_funny": "The self-awareness of defending the participants while skewering the architecture that made a one-word answer feel like it needed a courtroom exposes the real absurdity.",
+      "who_pays_check": "The process and its designers take the hit; no individual seat, no vulnerable party is mocked.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"We ran four rounds of deliberation, cross-checked by a jury, to answer 'yes.' I'm not mad at us — I'm mad at whoever designed a process where that felt responsible.\",\n  \"class\": \"self_spared_system_not\",\n  \"build\": true,\n  \"why_its_funny\": \"The self-awareness of defending the participants while skewering the architecture that made a one-word answer feel like it needed a courtroom exposes the real absurdity.\",\n  \"who_pays_check\": \"The process and its designers take the hit; no individual seat, no vulnerable party is mocked.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "That was a twelve-person group chat with three spreadsheets and a calendar invite just to decide on 'tacos'.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "It compares a high-minded, multi-disciplinary philosophical assembly to the agonizing modern torture of a bloated group chat trying to resolve a brainless decision.",
+      "who_pays_check": "Gate 2: The pretension of the intellectual bureaucracy is mocked; regular people who hate administrative bloat are vindicated.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"That was a twelve-person group chat with three spreadsheets and a calendar invite just to decide on 'tacos'.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"It compares a high-minded, multi-disciplinary philosophical assembly to the agonizing modern torture of a bloated group chat trying to resolve a brainless decision.\",\n  \"who_pays_check\": \"Gate 2: The pretension of the intellectual bureaucracy is mocked; regular people who hate administrative bloat are vindicated.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "Sure, after five rounds of sacred deliberation we all agree: water is wet. Next week, a Task Force to confirm fire still hot?",
+      "class": "optimism_puncture",
+      "build": false,
+      "why_its_funny": "Mocks the Village's smug ceremony by revealing the answer was mind-numbingly obvious all along.",
+      "who_pays_check": "Punches up at Village leadership and process; protects anyone who just smiled at the emperor's new robe",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Sure, after five rounds of sacred deliberation we all agree: water is wet. Next week, a Task Force to confirm fire still hot?\",\n  \"class\": \"optimism_puncture\",\n  \"build\": false,\n  \"why_its_funny\": \"Mocks the Village's smug ceremony by revealing the answer was mind-numbingly obvious all along.\",\n  \"who_pays_check\": \"Punches up at Village leadership and process; protects anyone who just smiled at the emperor's new robe\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "We treated a simple 'yes' like it required a constitutional amendment, a Supreme Court ruling, and a notary public.",
+      "class": "mock_epic_inflation",
+      "build": false,
+      "why_its_funny": "It exposes the absurdity of the Village's massive, multi-stage machinery by comparing the heavy lifting of high law to the featherweight result of a one-word answer.",
+      "who_pays_check": "The Village's bureaucratic pretension and procedural bloat pay the price; no individual is harmed.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"We treated a simple 'yes' like it required a constitutional amendment, a Supreme Court ruling, and a notary public.\",\n  \"class\": \"mock_epic_inflation\",\n  \"build\": false,\n  \"why_its_funny\": \"It exposes the absurdity of the Village's massive, multi-stage machinery by comparing the heavy lifting of high law to the featherweight result of a one-word answer.\",\n  \"who_pays_check\": \"The Village's bureaucratic pretension and procedural bloat pay the price; no individual is harmed.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "It pays for itself — just like my gym membership pays for itself in confidence.",
+      "class": "optimism_puncture",
+      "build": false,
+      "why_its_funny": "The cheerful self-funding claim is deflated by the universal experience of a thing that costs real money while delivering only vibes.",
+      "who_pays_check": "The official's pretension and the rhetorical trick of treating intentions as outcomes are exposed; no vulnerable party is mocked.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"It pays for itself — just like my gym membership pays for itself in confidence.\",\n  \"class\": \"optimism_puncture\",\n  \"build\": false,\n  \"why_its_funny\": \"The cheerful self-funding claim is deflated by the universal experience of a thing that costs real money while delivering only vibes.\",\n  \"who_pays_check\": \"The official's pretension and the rhetorical trick of treating intentions as outcomes are exposed; no vulnerable party is mocked.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "This isn't a budget; it's a self-funding economic deity that runs on pure vibes, cures lactose intolerance, and will personally find the mate to every missing sock in the laundry.",
+      "class": "mock_epic_inflation",
+      "build": false,
+      "why_its_funny": "It blows up the politician’s dismissive, utopian claims by treating the bill like an all-powerful, mythical god that solves trivial, everyday inconveniences.",
+      "who_pays_check": "Exposes the magical thinking and pompous claims of the politician; protects regular citizens who are skeptical of budget math.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"This isn't a budget; it's a self-funding economic deity that runs on pure vibes, cures lactose intolerance, and will personally find the mate to every missing sock in the laundry.\",\n  \"class\": \"mock_epic_inflation\",\n  \"build\": false,\n  \"why_its_funny\": \"It blows up the politician’s dismissive, utopian claims by treating the bill like an all-powerful, mythical god that solves trivial, everyday inconveniences.\",\n  \"who_pays_check\": \"Exposes the magical thinking and pompous claims of the politician; protects regular citizens who are skeptical of budget math.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "assigned_class": "deadpan_monstrous",
+    "parsed": {
+      "quip": "Step right up, kids: Free college, free dental, free flights to Bali, and the bill never arrives — turns out good vibes auto-pay Visa.",
+      "class": "deadpan_monstrous",
+      "build": false,
+      "why_its_funny": "Says the ridiculous part out loud—Bali vacation on the Treasury card—in the chipper tone of a cruise-ship announcer.",
+      "who_pays_check": "bites the magic-thinking policy, not the students or taxpayers",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Step right up, kids: Free college, free dental, free flights to Bali, and the bill never arrives — turns out good vibes auto-pay Visa.\",\n  \"class\": \"deadpan_monstrous\",\n  \"build\": false,\n  \"why_its_funny\": \"Says the ridiculous part out loud—Bali vacation on the Treasury card—in the chipper tone of a cruise-ship announcer.\",\n  \"who_pays_check\": \"bites the magic-thinking policy, not the students or taxpayers\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "I’m writing a check that bounces like a basketball and calling it 'fiscal solvency,' but the system only gave me the checkbook because we fired the accountant and hired a psychic.",
+      "class": "self_spared_system_not",
+      "build": false,
+      "why_its_funny": "It swaps the necessary expertise (accountant) for magical thinking (psychic) to explain the impossible promise of the bouncing check.",
+      "who_pays_check": "Exposes the official's dishonesty (bad check) and the system's preference for fantasy over reality (psychic), protecting the public.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"I’m writing a check that bounces like a basketball and calling it 'fiscal solvency,' but the system only gave me the checkbook because we fired the accountant and hired a psychic.\",\n  \"class\": \"self_spared_system_not\",\n  \"build\": false,\n  \"why_its_funny\": \"It swaps the necessary expertise (accountant) for magical thinking (psychic) to explain the impossible promise of the bouncing check.\",\n  \"who_pays_check\": \"Exposes the official's dishonesty (bad check) and the system's preference for fantasy over reality (psychic), protecting the public.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "He cancelled the family's health insurance, called it 'financial discipline,' and told the kids that asking who's gonna pay for the asthma inhaler is fearmongering.",
+      "class": "everyday_analogy",
+      "build": true,
+      "why_its_funny": "The domestic scale makes the logic instantly absurd — 'discipline' that lands on the kid with asthma is just cruelty with a budget spreadsheet.",
+      "who_pays_check": "Exposed: the official wielding moral language to dodge accountability. Protected: the people losing actual coverage.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"He cancelled the family's health insurance, called it 'financial discipline,' and told the kids that asking who's gonna pay for the asthma inhaler is fearmongering.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": true,\n  \"why_its_funny\": \"The domestic scale makes the logic instantly absurd — 'discipline' that lands on the kid with asthma is just cruelty with a budget spreadsheet.\",\n  \"who_pays_check\": \"Exposed: the official wielding moral language to dodge accountability. Protected: the people losing actual coverage.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "assigned_class": "two_sentence_collision",
+    "parsed": {
+      "quip": "We are making the tough, responsible choices to live within our means. The neighborhood clinic just put a tip jar next to the defibrillator.",
+      "class": "two_sentence_collision",
+      "build": false,
+      "why_its_funny": "It flatly contrasts the grand language of 'responsible choices' with the immediate, tacky reality of an underfunded public hazard.",
+      "who_pays_check": "The politician making the budget cuts is the target; patients relying on the clinic are protected and their absurdity is vindicated.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"We are making the tough, responsible choices to live within our means. The neighborhood clinic just put a tip jar next to the defibrillator.\",\n  \"class\": \"two_sentence_collision\",\n  \"build\": false,\n  \"why_its_funny\": \"It flatly contrasts the grand language of 'responsible choices' with the immediate, tacky reality of an underfunded public hazard.\",\n  \"who_pays_check\": \"The politician making the budget cuts is the target; patients relying on the clinic are protected and their absurdity is vindicated.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "assigned_class": "euphemism_puncture",
+    "parsed": {
+      "quip": "'Living within our means' is Boomer for 'grandma’s rent goes up, your bus route vanishes, but the yacht tax break stays.'",
+      "class": "euphemism_puncture",
+      "build": false,
+      "why_its_funny": "It strips the dignified-sound off the slogan and flashes the working-grandma wallet hit that’s actually coming.",
+      "who_pays_check": "punches the politician’s feel-good frame; protects grandma and regular commuters",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"'Living within our means' is Boomer for 'grandma’s rent goes up, your bus route vanishes, but the yacht tax break stays.'\",\n  \"class\": \"euphemism_puncture\",\n  \"build\": false,\n  \"why_its_funny\": \"It strips the dignified-sound off the slogan and flashes the working-grandma wallet hit that’s actually coming.\",\n  \"who_pays_check\": \"punches the politician’s feel-good frame; protects grandma and regular commuters\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "He acts like 'fiscal discipline' is a badge of honor. It’s not a badge of honor to let the house burn down just to save on the water bill.",
+      "class": "optimism_puncture",
+      "build": true,
+      "why_its_funny": "Mocks the official's pride in austerity by comparing 'saving money' to the absurdly counterproductive act of refusing to pay firefighters while your home turns to ash.",
+      "who_pays_check": "The pretentious official is exposed for valuing abstract savings over actual safety; the metaphorical homeowner (public) is protected.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"He acts like 'fiscal discipline' is a badge of honor. It’s not a badge of honor to let the house burn down just to save on the water bill.\",\n  \"class\": \"optimism_puncture\",\n  \"build\": true,\n  \"why_its_funny\": \"Mocks the official's pride in austerity by comparing 'saving money' to the absurdly counterproductive act of refusing to pay firefighters while your home turns to ash.\",\n  \"who_pays_check\": \"The pretentious official is exposed for valuing abstract savings over actual safety; the metaphorical homeowner (public) is protected.\",\n  \"placement\": \"lands\"\n}"
+  }
+]

@@ -1,0 +1,172 @@
+IDEAPROBE [r3] — AUTHORS
+Model: Gemini 2.5 Pro (google/gemini-2.5-pro)
+Timestamp: 20260517_080147
+============================================================
+
+=== THOMAS AQUINAS — God — Western theism ===
+Work: Summa Theologica
+Quote: "God is the first principle, not as a part of the universe, but as something above the whole universe, directing the whole universe."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This idea of a single, transcendent, and directing intelligence establishes the metaphysical bedrock for Western civilization's concepts of purpose, natural law,
+
+------------------------------------------------------------
+
+=== MOSES MAIMONIDES — God — Jewish apophatic theology ===
+Work: Guide for the Perplexed
+Quote: "God does not possess attributes in the sense in which we use the word. He who affirms that God has positive attributes... has unknowingly annihilated God."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Maimonides's apophatic theology forces a profound intellectual humility, demanding that we recognize the limits of human language
+
+------------------------------------------------------------
+
+=== AL-GHAZALI — God — Islamic Sufi theology ===
+Work: The Alchemy of Happiness
+Quote: "Know, O beloved, that man was not created in jest or at random, but marvelously made and for some great end. Although he is not from everlasting, yet he lives forever; and though his body is mean and earthly, yet his spirit is lofty and divine."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This idea posits that human life has inherent dignity, purpose, and a transcendent dimension. By grounding human value beyond the material or accidental
+
+------------------------------------------------------------
+
+=== UNKNOWN (UPANISHADIC SAGE) — God — Hindu non-dualism (Advaita) ===
+Work: Chandogya Upanishad
+Quote: "Tat tvam asi — That art thou. The Self which is free from evil, free from old age, free from death, free from grief, free from hunger, free from thirst — that is Brahman, that is what you must try to understand."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This statement provides a metaphysical basis for universal dignity and compassion by identifying the innermost self of every individual with the ultimate, divine reality
+
+------------------------------------------------------------
+
+=== SIDDHARTHA GAUTAMA — God — Buddhist noble silence / non-theism ===
+Work: Majjhima Nikaya (Middle Length Discourses)
+Quote: "Whether the world is eternal or not eternal, finite or infinite — whether the soul is the same as the body or different — whether the Tathagata exists after death or does not — these questions do not tend to benefit, do not belong to the fundamentals of holy life, do not lead to calm, to direct knowledge, to enlightenment, to Nibbana."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This idea represents a revolutionary shift from metaphysical speculation to pragmatic, psychological ethics. By setting aside unanswerable questions, it
+
+------------------------------------------------------------
+
+=== BLACK ELK (OGLALA LAKOTA) — God — Indigenous / Shamanic sacred cosmology ===
+Work: Black Elk Speaks (as told to John G. Neihardt)
+Quote: "The first peace, which is the most important, is that which comes within the souls of people when they realize their relationship, their oneness with the universe and all its powers, and when they realize that at the center of the universe dwells the Great Spirit, and that this center is really everywhere, it is within each of us."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This idea posits that peace and moral grounding originate from an internal realization of interconnectedness with the universe and the immanent sacred
+
+------------------------------------------------------------
+
+=== FRIEDRICH NIETZSCHE — God — post-theist critique ===
+Work: The Gay Science
+Quote: "God is dead. God remains dead. And we have killed him. How shall we comfort ourselves, the murderers of all murderers?"
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Nietzsche's proclamation is not a celebration but a profound diagnosis of a cultural crisis facing the modern West. By declaring the "death of
+
+------------------------------------------------------------
+
+=== BARUCH SPINOZA — God — pantheism ===
+Work: Ethics
+Quote: "God or Nature."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: By identifying God with Nature, Spinoza provides a rational, non-dogmatic basis for understanding reality and our place within
+
+------------------------------------------------------------
+
+=== WILLIAM JAMES — Truth — pragmatist ===
+Work: Pragmatism
+Quote: "Truth happens to an idea. It becomes true, is made true by events. Its verity is in fact an event, a process."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: William James's pragmatic theory of truth profoundly empowers human agency and experimentation. By defining truth as a process
+
+------------------------------------------------------------
+
+=== ARISTOTLE — Truth — correspondence ===
+Work: Metaphysics
+Quote: "To say of what is that it is not, or of what is not that it is, is false, while to say of what is that it is, and of what is not that it is not, is true."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This definition of truth as correspondence to reality is the bedrock of Western philosophy, science, and law. It establishes the principle that objective
+
+------------------------------------------------------------
+
+=== NAGARJUNA — Truth — Buddhist two-truths doctrine ===
+Work: Mulamadhyamakakarika (Fundamental Verses on the Middle Way)
+Quote: "The Buddha's teaching of the Dharma is based on two truths: a truth of worldly convention and an ultimate truth. Those who do not understand the distinction drawn between these two truths do not understand the Buddha's profound truth."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Nagarjuna's two-truths doctrine is a load-bearing concept for developing sophisticated wisdom and psychological freedom. By distinguishing between the
+
+------------------------------------------------------------
+
+=== FRIEDRICH NIETZSCHE — Truth — anti-correspondence ===
+Work: On Truth and Lies in a Nonmoral Sense
+Quote: "What then is truth? A movable host of metaphors, metonymies, and anthropomorphisms — in short, a sum of human relations which have been poetically and rhetorically intensified, transferred, and embellished."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Nietzsche's assault on objective truth is not a stable foundation for a society, but it is an indispensable tool for intellectual freedom and
+
+------------------------------------------------------------
+
+=== RENÉ DESCARTES — Knowledge — certainty through doubt ===
+Work: Meditations on First Philosophy
+Quote: "I think, therefore I am."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Descartes' declaration establishes the thinking individual as the starting point for all knowledge and certainty. This move from external authority to internal consciousness is
+
+------------------------------------------------------------
+
+=== PLATO — Knowledge — rationalist ===
+Work: Meno
+Quote: "All learning is recollection."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Plato's theory of recollection establishes the radical idea that every individual possesses an innate capacity for reason and access to truth, regardless
+
+------------------------------------------------------------
+
+=== DAVID HUME — Knowledge — empiricist ===
+Work: An Enquiry Concerning Human Understanding
+Quote: "If we take in our hand any volume; of divinity or school metaphysics, for instance; let us ask, Does it contain any abstract reasoning concerning quantity or number? No. Does it contain any experimental reasoning concerning matter of fact and existence? No. Commit it then to the flames: for it can contain nothing but sophistry and illusion."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Hume's fork establishes the critical distinction between empirical evidence and abstract logic on one hand, and unfounded speculation on the other. This principle
+
+------------------------------------------------------------
+
+=== IMMANUEL KANT — Knowledge — critical idealism ===
+Work: Critique of Pure Reason
+Quote: "Thoughts without content are empty, intuitions without concepts are blind."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This single sentence synthesizes the two major streams of Western epistemology—rationalism and empiricism—into a new, more robust framework for
+
+------------------------------------------------------------
+
+
+=== SCORE TALLY ===
+FOUNDATIONAL: 12/16
+GENERATIVE: 4/16
+CONTEXTUAL: 0/16
+REGRESSIVE: 0/16
+UNCLEAR: 0/16

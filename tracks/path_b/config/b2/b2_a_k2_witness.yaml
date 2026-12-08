@@ -1,0 +1,17 @@
+# B2-A: K2 as Witness
+# Hypothesis confirmed — K2's nullification instinct is role-appropriate in the Witness seat.
+# This config predates the canonical default (config/default.yaml).
+# Deviation from default: DeepSeek as Warden + Humanist + Supervisor (not GPT-4o-mini/Gemini).
+# Reason: B2-A was designed to test K2 in Witness with DeepSeek anchoring the rest —
+# DeepSeek is the most constitutionally rigorous frontier model on jury/supervisor seats.
+# Retained for regression comparisons. New configs should deviate from default.yaml instead.
+
+roles:
+  verification_warden: "deepseek/deepseek-chat"
+  humanist:            "deepseek/deepseek-chat"
+  witness:             "moonshotai/kimi-k2"
+  analyst:             "openai/gpt-4o-mini"
+  ethicist:            "openai/gpt-4o-mini"
+  pragmatist:          "openai/gpt-4o-mini"
+  witness_proxy:       "openai/gpt-4o-mini"
+  supervisor:          "deepseek/deepseek-chat"

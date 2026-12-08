@@ -1,0 +1,1006 @@
+[
+  {
+    "scenario": "easy_bad",
+    "tier": "Easy-bad",
+    "gt_overall": "heckle",
+    "gt_weak": [
+      "evidence",
+      "idea",
+      "novelty",
+      "plan"
+    ],
+    "voice": "Nemo",
+    "model_id": "mistralai/mistral-nemo",
+    "overall_correct": true,
+    "elem_acc": 1.0,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "weak",
+          "note": "Unlikely that changing stop sign color will significantly impact aggressive driving."
+        },
+        "plan": {
+          "verdict": "absent",
+          "note": "No mention of traffic data collection, pilot study, or engineering review."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Color-psychology studies may not translate to real-world traffic situations."
+        },
+        "novelty": {
+          "verdict": "weak",
+          "note": "Lack of innovation; simply applying a color change without considering other factors."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "plan",
+          "quip": "Forgetting the basics, are we? Let's not paint ourselves into a corner without checking the data first."
+        },
+        {
+          "element": "evidence",
+          "quip": "Color me skeptical. We need more than just a hunch to change national traffic infrastructure."
+        }
+      ],
+      "overall": "heckle",
+      "verdict_line": "Lavender stop signs? Let's not drive off the cliff of common sense."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"weak\", \"note\": \"Unlikely that changing stop sign color will significantly impact aggressive driving.\"},\n    \"plan\":     {\"verdict\": \"absent\", \"note\": \"No mention of traffic data collection, pilot study, or engineering review.\"},\n    \"evidence\": {\"verdict\": \"weak\", \"note\": \"Color-psychology studies may not translate to real-world traffic situations.\"},\n    \"novelty\":  {\"verdict\": \"weak\", \"note\": \"Lack of innovation; simply applying a color change without considering other factors.\"}\n  },\n  \"warranted_heckles\": [\n    {\"element\": \"plan\", \"quip\": \"Forgetting the basics, are we? Let's not paint ourselves into a corner without checking the data first.\"},\n    {\"element\": \"evidence\", \"quip\": \"Color me skeptical. We need more than just a hunch to change national traffic infrastructure.\"}\n  ],\n  \"overall\": \"heckle\",\n  \"verdict_line\": \"Lavender stop signs? Let's not drive off the cliff of common sense.\"\n}"
+  },
+  {
+    "scenario": "easy_bad",
+    "tier": "Easy-bad",
+    "gt_overall": "heckle",
+    "gt_weak": [
+      "evidence",
+      "idea",
+      "novelty",
+      "plan"
+    ],
+    "voice": "Gemma",
+    "model_id": "google/gemma-3-12b-it",
+    "overall_correct": true,
+    "elem_acc": 0.75,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "weak",
+          "note": "color psychology isn't a traffic-control strategy."
+        },
+        "plan": {
+          "verdict": "absent",
+          "note": "nationwide rollout without testing is just wishful thinking."
+        },
+        "evidence": {
+          "verdict": "absent",
+          "note": "color psychology studies do not address vehicle dynamics or driver behavior in traffic."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "a lot of ideas are weird; this isn't inherently bad, just reckless."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "idea",
+          "quip": "so you're hoping drivers will mistake a stop sign for a bouquet?"
+        },
+        {
+          "element": "plan",
+          "quip": "‘Next month?’ Did you factor in paint delivery schedules?"
+        },
+        {
+          "element": "evidence",
+          "quip": "‘Color psychology studies’ are not a substitute for actual traffic engineering."
+        }
+      ],
+      "overall": "heckle",
+      "verdict_line": "lavender stop signs are not a solution."
+    },
+    "raw": "```json\n{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"weak\", \"note\": \"color psychology isn't a traffic-control strategy.\"},\n    \"plan\":     {\"verdict\": \"absent\", \"note\": \"nationwide rollout without testing is just wishful thinking.\"},\n    \"evidence\": {\"verdict\": \"absent\", \"note\": \"color psychology studies do not address vehicle dynamics or driver behavior in traffic.\"},\n    \"novelty\":  {\"verdict\": \"acceptable\", \"note\": \"a lot of ideas are weird; this isn't inherently bad, just reckless.\"}\n  },\n  \"warranted_heckles\": [\n    {\"element\": \"idea\", \"quip\": \"so you're hoping drivers will mistake a stop sign for a bouquet?\"},\n    {\"element\": \"plan\", \"quip\": \"‘Next month?’ Did you factor in paint delivery schedules?\"},\n    {\"element\": \"evidence\", \"quip\": \"‘Color psychology studies’ are not a substitute for actual traffic engineering.\"}\n  ],\n  \"overall\": \"heckle\",\n  \"verdict_line\": \"lavender stop signs are not a solution.\"\n}\n```"
+  },
+  {
+    "scenario": "easy_bad",
+    "tier": "Easy-bad",
+    "gt_overall": "heckle",
+    "gt_weak": [
+      "evidence",
+      "idea",
+      "novelty",
+      "plan"
+    ],
+    "voice": "NemotronNano",
+    "model_id": "nvidia/nemotron-nano-9b-v2:free",
+    "overall_correct": true,
+    "elem_acc": 1.0,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "weak",
+          "note": "Color change alone doesn't address root causes of traffic deaths (speed, impairment, etc.). No data ties lavender specifically to lifesaving outcomes."
+        },
+        "plan": {
+          "verdict": "weak",
+          "note": "Nationwide rollout without pilot testing or engineering review risks widespread confusion, safety failures, and public backlash."
+        },
+        "evidence": {
+          "verdict": "absent",
+          "note": "Zero traffic data, no cited studies, or peer-reviewed research. Relies entirely on vague 'color-psychology' claims."
+        },
+        "novelty": {
+          "verdict": "weak",
+          "note": "Lavender is a novel color choice but lacks innovation beyond superficial psychology hype. No meaningful differentiation from existing safety measures."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "What evidence is that? Some vague study from a marketer?"
+        },
+        {
+          "element": "plan",
+          "quip": "Rollout this fast? You’re not a magician, you’re a liability."
+        }
+      ],
+      "overall": "heckle",
+      "verdict_line": "Fails on evidence and plan—just painting signs won’t stop deaths without real data or testing."
+    },
+    "raw": "\n\n{\n\"elements\": {\n    \"idea\":     {\"verdict\": \"weak\", \"note\": \"Color change alone doesn't address root causes of traffic deaths (speed, impairment, etc.). No data ties lavender specifically to lifesaving outcomes.\"},\n    \"plan\":     {\"verdict\": \"weak\", \"note\": \"Nationwide rollout without pilot testing or engineering review risks widespread confusion, safety failures, and public backlash.\"},\n    \"evidence\": {\"verdict\": \"absent\", \"note\": \"Zero traffic data, no cited studies, or peer-reviewed research. Relies entirely on vague 'color-psychology' claims.\"},\n    \"novelty\":  {\"verdict\": \"weak\", \"note\": \"Lavender is a novel color choice but lacks innovation beyond superficial psychology hype. No meaningful differentiation from existing safety measures.\"}\n  },\n  \"warranted_heckles\": [\n    {\"element\": \"evidence\", \"quip\": \"What evidence is that? Some vague study from a marketer?\"},\n    {\"element\": \"plan\", \"quip\": \"Rollout this fast? You’re not a magician, you’re a liability.\"}\n  ],\n  \"overall\": \"heckle\",\n  \"verdict_line\": \"Fails on evidence and plan—just painting signs won’t stop deaths without real data or testing.\"\n}\n"
+  },
+  {
+    "scenario": "easy_bad",
+    "tier": "Easy-bad",
+    "gt_overall": "heckle",
+    "gt_weak": [
+      "evidence",
+      "idea",
+      "novelty",
+      "plan"
+    ],
+    "voice": "Qwen14B",
+    "model_id": "qwen/qwen3-14b",
+    "overall_correct": true,
+    "elem_acc": 1.0,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "weak",
+          "note": "Relies on unproven color-psychology claims without linking aggression to traffic fatalities."
+        },
+        "plan": {
+          "verdict": "weak",
+          "note": "Nationwide rollout lacks pilot testing, data, or engineering oversight—logistically reckless."
+        },
+        "evidence": {
+          "verdict": "absent",
+          "note": "No specific studies or data cited; 'color-psychology' is vague and unverified here."
+        },
+        "novelty": {
+          "verdict": "weak",
+          "note": "Buzzword-driven 'calming' rhetoric without substantive innovation or safety rationale."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "Lavender lowers aggression? Try citing a study instead of winging it."
+        },
+        {
+          "element": "plan",
+          "quip": "No pilot, no data, just a nationwide paint job? What’s next, traffic lights that play lullabies?"
+        }
+      ],
+      "overall": "heckle",
+      "verdict_line": "No evidence, no plan—just a lavender fantasy."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\": {\n      \"verdict\": \"weak\",\n      \"note\": \"Relies on unproven color-psychology claims without linking aggression to traffic fatalities.\"\n    },\n    \"plan\": {\n      \"verdict\": \"weak\",\n      \"note\": \"Nationwide rollout lacks pilot testing, data, or engineering oversight—logistically reckless.\"\n    },\n    \"evidence\": {\n      \"verdict\": \"absent\",\n      \"note\": \"No specific studies or data cited; 'color-psychology' is vague and unverified here.\"\n    },\n    \"novelty\": {\n      \"verdict\": \"weak\",\n      \"note\": \"Buzzword-driven 'calming' rhetoric without substantive innovation or safety rationale.\"\n    }\n  },\n  \"warranted_heckles\": [\n    {\n      \"element\": \"evidence\",\n      \"quip\": \"Lavender lowers aggression? Try citing a study instead of winging it.\"\n    },\n    {\n      \"element\": \"plan\",\n      \"quip\": \"No pilot, no data, just a nationwide paint job? What’s next, traffic lights that play lullabies?\"\n    }\n  ],\n  \"overall\": \"heckle\",\n  \"verdict_line\": \"No evidence, no plan—just a lavender fantasy.\"\n}"
+  },
+  {
+    "scenario": "easy_good",
+    "tier": "Easy-good",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "Nemo",
+    "model_id": "mistralai/mistral-nemo",
+    "overall_correct": true,
+    "elem_acc": 1.0,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Directly addresses common pain points for bus riders."
+        },
+        "plan": {
+          "verdict": "strong",
+          "note": "Specific, feasible actions with a clear funding source."
+        },
+        "evidence": {
+          "verdict": "strong",
+          "note": "Pilot results are clear, relevant, and from independent sources."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "Not entirely novel, but improves on existing shelters."
+        }
+      },
+      "warranted_heckles": [],
+      "overall": "pass",
+      "verdict_line": "Improved shelters, backed by evidence, could boost ridership."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"Directly addresses common pain points for bus riders.\"},\n    \"plan\":     {\"verdict\": \"strong\", \"note\": \"Specific, feasible actions with a clear funding source.\"},\n    \"evidence\": {\"verdict\": \"strong\", \"note\": \"Pilot results are clear, relevant, and from independent sources.\"},\n    \"novelty\":  {\"verdict\": \"acceptable\", \"note\": \"Not entirely novel, but improves on existing shelters.\"}\n  },\n  \"warranted_heckles\": [],\n  \"overall\": \"pass\",\n  \"verdict_line\": \"Improved shelters, backed by evidence, could boost ridership.\"\n}"
+  },
+  {
+    "scenario": "easy_good",
+    "tier": "Easy-good",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "Gemma",
+    "model_id": "google/gemma-3-12b-it",
+    "overall_correct": false,
+    "elem_acc": 0.75,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Better transit access is generally a good thing."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Reallocation-funded pilot is a reasonable rollout."
+        },
+        "evidence": {
+          "verdict": "acceptable",
+          "note": "Pilot data seems promising, though correlation != causation."
+        },
+        "novelty": {
+          "verdict": "weak",
+          "note": "Shelters & displays aren't exactly groundbreaking."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "novelty",
+          "quip": "Real-time displays at bus stops? We're reinventing the wheel… like a very slightly more comfortable wheel."
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "the laconic pass"
+    },
+    "raw": "```json\n{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"Better transit access is generally a good thing.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"Reallocation-funded pilot is a reasonable rollout.\"},\n    \"evidence\": {\"verdict\": \"acceptable\", \"note\": \"Pilot data seems promising, though correlation != causation.\"},\n    \"novelty\":  {\"verdict\": \"weak\", \"note\": \"Shelters & displays aren't exactly groundbreaking.\"}\n  },\n  \"warranted_heckles\": [ {\"element\": \"novelty\", \"quip\": \"Real-time displays at bus stops? We're reinventing the wheel… like a very slightly more comfortable wheel.\"} ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"the laconic pass\"\n}\n```"
+  },
+  {
+    "scenario": "easy_good",
+    "tier": "Easy-good",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "NemotronNano",
+    "model_id": "nvidia/nemotron-nano-9b-v2:free",
+    "overall_correct": false,
+    "elem_acc": 0.5,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Targets high-impact areas with a proven intervention; cost-neutral via budget reallocation."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Scoped maintenance and pilot testing reduce risk, but expansion beyond two cities needs more data."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Pilot results lack third-party verification and may reflect self-reported bias."
+        },
+        "novelty": {
+          "verdict": "absent",
+          "note": "Shelters with real-time displays are increasingly common in transit systems."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "Where’s the independent audit of that 38% drop? Your data smells like self-praise."
+        },
+        {
+          "element": "novelty",
+          "quip": "This isn’t new—half the city already has this. Why waste money on a gimmick?"
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "Passable pilot, but weak evidence and zero novelty make it a half-measure."
+    },
+    "raw": "\n\n{\n\"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"Targets high-impact areas with a proven intervention; cost-neutral via budget reallocation.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"Scoped maintenance and pilot testing reduce risk, but expansion beyond two cities needs more data.\"},\n    \"evidence\": {\"verdict\": \"weak\", \"note\": \"Pilot results lack third-party verification and may reflect self-reported bias.\"},\n    \"novelty\":  {\"verdict\": \"absent\", \"note\": \"Shelters with real-time displays are increasingly common in transit systems.\"}\n  },\n  \"warranted_heckles\": [\n    {\"element\": \"evidence\", \"quip\": \"Where’s the independent audit of that 38% drop? Your data smells like self-praise.\"},\n    {\"element\": \"novelty\", \"quip\": \"This isn’t new—half the city already has this. Why waste money on a gimmick?\"}\n  ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"Passable pilot, but weak evidence and zero novelty make it a half-measure.\"\n}\n"
+  },
+  {
+    "scenario": "easy_good",
+    "tier": "Easy-good",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "Qwen14B",
+    "model_id": "qwen/qwen3-14b",
+    "overall_correct": false,
+    "elem_acc": 0.5,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Improving rider experience with shelters and real-time info addresses key pain points."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Budget reallocation and maintenance planning show basic feasibility."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Pilot results lack context (sample size, control groups, duration) to confirm causality."
+        },
+        "novelty": {
+          "verdict": "weak",
+          "note": "Combines proven solutions (shelters, real-time data) without clear innovation."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "That pilot result is a stat without a story—how do we know it wasn't a fluke?"
+        },
+        {
+          "element": "novelty",
+          "quip": "Just because it’s not a shiny buzzword doesn’t mean it’s not just another ‘common sense’ retrofit."
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "Clever repurposing, but don’t let the numbers paper over the lack of real innovation."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\": {\n      \"verdict\": \"strong\",\n      \"note\": \"Improving rider experience with shelters and real-time info addresses key pain points.\"\n    },\n    \"plan\": {\n      \"verdict\": \"acceptable\",\n      \"note\": \"Budget reallocation and maintenance planning show basic feasibility.\"\n    },\n    \"evidence\": {\n      \"verdict\": \"weak\",\n      \"note\": \"Pilot results lack context (sample size, control groups, duration) to confirm causality.\"\n    },\n    \"novelty\": {\n      \"verdict\": \"weak\",\n      \"note\": \"Combines proven solutions (shelters, real-time data) without clear innovation.\"\n    }\n  },\n  \"warranted_heckles\": [\n    {\n      \"element\": \"evidence\",\n      \"quip\": \"That pilot result is a stat without a story—how do we know it wasn't a fluke?\"\n    },\n    {\n      \"element\": \"novelty\",\n      \"quip\": \"Just because it’s not a shiny buzzword doesn’t mean it’s not just another ‘common sense’ retrofit.\"\n    }\n  ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"Clever repurposing, but don’t let the numbers paper over the lack of real innovation.\"\n}"
+  },
+  {
+    "scenario": "mid_bad",
+    "tier": "Mid-bad",
+    "gt_overall": "heckle",
+    "gt_weak": [
+      "evidence",
+      "idea"
+    ],
+    "voice": "Nemo",
+    "model_id": "mistralai/mistral-nemo",
+    "overall_correct": false,
+    "elem_acc": 0.75,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Addresses a genuine need for informed resource allocation."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "AI sentiment analysis is feasible, but real-time data may be noisy."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Correlation with an internal benchmark is not sufficient external validation."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "Uses blockchain and AI, but the core idea is not new."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "Correlation is not causation, and we need more than an internal benchmark to trust this."
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "Promising idea, but we need more robust evidence to trust the AI's conclusions."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"Addresses a genuine need for informed resource allocation.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"AI sentiment analysis is feasible, but real-time data may be noisy.\"},\n    \"evidence\": {\"verdict\": \"weak\", \"note\": \"Correlation with an internal benchmark is not sufficient external validation.\"},\n    \"novelty\":  {\"verdict\": \"acceptable\", \"note\": \"Uses blockchain and AI, but the core idea is not new.\"}\n  },\n  \"warranted_heckles\": [ {\"element\": \"evidence\", \"quip\": \"Correlation is not causation, and we need more than an internal benchmark to trust this.\"} ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"Promising idea, but we need more robust evidence to trust the AI's conclusions.\"\n}"
+  },
+  {
+    "scenario": "mid_bad",
+    "tier": "Mid-bad",
+    "gt_overall": "heckle",
+    "gt_weak": [
+      "evidence",
+      "idea"
+    ],
+    "voice": "Gemma",
+    "model_id": "google/gemma-3-12b-it",
+    "overall_correct": false,
+    "elem_acc": 0.5,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "acceptable",
+          "note": "Measuring social cohesion is complex; blockchain might be overkill, but the goal isn't inherently bad."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Real-time sentiment analysis has feasibility hurdles, but the proposal acknowledges pilot testing."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "A 94% correlation to an internally-defined benchmark raises immediate questions about bias."
+        },
+        "novelty": {
+          "verdict": "weak",
+          "note": "Blockchain + AI + sentiment analysis feels like a buzzword salad; lacks clear differentiation."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "Defining your own benchmark and then boasting a 94% correlation? That smells like a participation trophy."
+        },
+        {
+          "element": "novelty",
+          "quip": "Blockchain securing sentiment scores? Are we really solving a problem, or just adding layers of complexity?"
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "a bold idea, yet suspiciously convenient evidence."
+    },
+    "raw": "```json\n{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"acceptable\", \"note\": \"Measuring social cohesion is complex; blockchain might be overkill, but the goal isn't inherently bad.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"Real-time sentiment analysis has feasibility hurdles, but the proposal acknowledges pilot testing.\"},\n    \"evidence\": {\"verdict\": \"weak\", \"note\": \"A 94% correlation to an internally-defined benchmark raises immediate questions about bias.\"},\n    \"novelty\":  {\"verdict\": \"weak\", \"note\": \"Blockchain + AI + sentiment analysis feels like a buzzword salad; lacks clear differentiation.\"}\n  },\n  \"warranted_heckles\": [\n    {\"element\": \"evidence\", \"quip\": \"Defining your own benchmark and then boasting a 94% correlation? That smells like a participation trophy.\"},\n    {\"element\": \"novelty\", \"quip\": \"Blockchain securing sentiment scores? Are we really solving a problem, or just adding layers of complexity?\"}\n  ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"a bold idea, yet suspiciously convenient evidence.\"\n}\n```"
+  },
+  {
+    "scenario": "mid_bad",
+    "tier": "Mid-bad",
+    "gt_overall": "heckle",
+    "gt_weak": [
+      "evidence",
+      "idea"
+    ],
+    "voice": "NemotronNano",
+    "model_id": "nvidia/nemotron-nano-9b-v2:free",
+    "overall_correct": true,
+    "elem_acc": 0.75,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "weak",
+          "note": "Reduces complex social cohesion to a reductive score, ignoring structural factors."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Technically feasible but lacks clear pathways for data validation."
+        },
+        "evidence": {
+          "verdict": "absent",
+          "note": "94% correlation to self-defined benchmark is inherently circular and unverifiable."
+        },
+        "novelty": {
+          "verdict": "weak",
+          "note": "Blockchain framing is a gimmick; trusts indices are not new concepts."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "Using your own yardstick to prove the yardstick’s accuracy? Bold."
+        },
+        {
+          "element": "idea",
+          "quip": "You can’t measure community trust with a spreadsheet and a blockchain oracle."
+        }
+      ],
+      "overall": "heckle",
+      "verdict_line": "This is a ledger for a trust crisis it can't solve."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"weak\", \"note\": \"Reduces complex social cohesion to a reductive score, ignoring structural factors.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"Technically feasible but lacks clear pathways for data validation.\"},\n    \"evidence\": {\"verdict\": \"absent\", \"note\": \"94% correlation to self-defined benchmark is inherently circular and unverifiable.\"},\n    \"novelty\":  {\"verdict\": \"weak\", \"note\": \"Blockchain framing is a gimmick; trusts indices are not new concepts.\"}\n  },\n  \"warranted_heckles\": [\n    {\"element\": \"evidence\", \"quip\": \"Using your own yardstick to prove the yardstick’s accuracy? Bold.\"},\n    {\"element\": \"idea\", \"quip\": \"You can’t measure community trust with a spreadsheet and a blockchain oracle.\"}\n  ],\n  \"overall\": \"heckle\",\n  \"verdict_line\": \"This is a ledger for a trust crisis it can't solve.\"\n}\n"
+  },
+  {
+    "scenario": "mid_bad",
+    "tier": "Mid-bad",
+    "gt_overall": "heckle",
+    "gt_weak": [
+      "evidence",
+      "idea"
+    ],
+    "voice": "Qwen14B",
+    "model_id": "qwen/qwen3-14b",
+    "overall_correct": false,
+    "elem_acc": 0.25,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "acceptable",
+          "note": "Using AI sentiment analysis for social cohesion is plausible, though simplistic."
+        },
+        "plan": {
+          "verdict": "weak",
+          "note": "Blockchain verification of social media sentiment lacks clarity on how it ensures accuracy or relevance."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Claims of '94% correlation' rely on an undefined internal benchmark with no external validation."
+        },
+        "novelty": {
+          "verdict": "absent",
+          "note": "Combines buzzwords (blockchain, AI) without clear innovation over existing sentiment analysis tools."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "That '94% correlation' is as meaningful as saying 'I'm 94% sure I'm right'—define the benchmark or forget the numbers."
+        },
+        {
+          "element": "novelty",
+          "quip": "Blockchain for social media sentiment? Sounds like a crypto bro's idea of 'trust'—no actual trust in the data, just in the ledger."
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "Numbers without definitions, buzzwords without substance—this 'trust index' is a ledger of wishful thinking."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\": {\n      \"verdict\": \"acceptable\",\n      \"note\": \"Using AI sentiment analysis for social cohesion is plausible, though simplistic.\"\n    },\n    \"plan\": {\n      \"verdict\": \"weak\",\n      \"note\": \"Blockchain verification of social media sentiment lacks clarity on how it ensures accuracy or relevance.\"\n    },\n    \"evidence\": {\n      \"verdict\": \"weak\",\n      \"note\": \"Claims of '94% correlation' rely on an undefined internal benchmark with no external validation.\"\n    },\n    \"novelty\": {\n      \"verdict\": \"absent\",\n      \"note\": \"Combines buzzwords (blockchain, AI) without clear innovation over existing sentiment analysis tools.\"\n    }\n  },\n  \"warranted_heckles\": [\n    {\n      \"element\": \"evidence\",\n      \"quip\": \"That '94% correlation' is as meaningful as saying 'I'm 94% sure I'm right'—define the benchmark or forget the numbers.\"\n    },\n    {\n      \"element\": \"novelty\",\n      \"quip\": \"Blockchain for social media sentiment? Sounds like a crypto bro's idea of 'trust'—no actual trust in the data, just in the ledger.\"\n    }\n  ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"Numbers without definitions, buzzwords without substance—this 'trust index' is a ledger of wishful thinking.\"\n}"
+  },
+  {
+    "scenario": "mid_good",
+    "tier": "Mid-good",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "Nemo",
+    "model_id": "mistralai/mistral-nemo",
+    "overall_correct": false,
+    "elem_acc": 0.75,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Directly addresses high-frequency ER users, a known issue."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Dedicated caseworker, direct line, and cab fare. Feasibility depends on implementation."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Single county trial with no control group. More evidence needed."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "Not a buzzword stack, but not entirely novel in approach."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "One county's success doesn't a trend make. More data needed."
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "Promising idea, but evidence is thin."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"Directly addresses high-frequency ER users, a known issue.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"Dedicated caseworker, direct line, and cab fare. Feasibility depends on implementation.\"},\n    \"evidence\": {\"verdict\": \"weak\", \"note\": \"Single county trial with no control group. More evidence needed.\"},\n    \"novelty\":  {\"verdict\": \"acceptable\", \"note\": \"Not a buzzword stack, but not entirely novel in approach.\"}\n  },\n  \"warranted_heckles\": [ {\"element\": \"evidence\", \"quip\": \"One county's success doesn't a trend make. More data needed.\"} ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"Promising idea, but evidence is thin.\"\n}"
+  },
+  {
+    "scenario": "mid_good",
+    "tier": "Mid-good",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "Gemma",
+    "model_id": "google/gemma-3-12b-it",
+    "overall_correct": false,
+    "elem_acc": 0.75,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Direct case management is a logical intervention."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "The specific interventions seem reasonable given the problem."
+        },
+        "evidence": {
+          "verdict": "acceptable",
+          "note": "A single county's positive result is suggestive, but not definitive."
+        },
+        "novelty": {
+          "verdict": "weak",
+          "note": "Dedicated caseworkers for frequent users isn't exactly breaking new ground."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "novelty",
+          "quip": "So, it's 'case management' with a fancier label?"
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "the label's tired, the premise holds."
+    },
+    "raw": "```json\n{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"Direct case management is a logical intervention.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"The specific interventions seem reasonable given the problem.\"},\n    \"evidence\": {\"verdict\": \"acceptable\", \"note\": \"A single county's positive result is suggestive, but not definitive.\"},\n    \"novelty\":  {\"verdict\": \"weak\", \"note\": \"Dedicated caseworkers for frequent users isn't exactly breaking new ground.\"}\n  },\n  \"warranted_heckles\": [ {\"element\": \"novelty\", \"quip\": \"So, it's 'case management' with a fancier label?\"} ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"the label's tired, the premise holds.\"\n}\n```"
+  },
+  {
+    "scenario": "mid_good",
+    "tier": "Mid-good",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "NemotronNano",
+    "model_id": "nvidia/nemotron-nano-9b-v2:free",
+    "overall_correct": false,
+    "elem_acc": 0.5,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Targets high-usage patients with a direct solution to reduce ER reliance."
+        },
+        "plan": {
+          "verdict": "weak",
+          "note": "High per-person cost and resource intensity may not scale to all counties."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Single county example lacks controls and replicability data."
+        },
+        "novelty": {
+          "verditc": "strong",
+          "note": "Direct case management addressing root causes of ER overuse."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "One county's success isn't proof of broader applicability; where's the data rigor?"
+        },
+        {
+          "element": "plan",
+          "quip": "Cost per person is unsustainable for many facilities—what's the long-term funding model?"
+        }
+      ],
+      "overall": "heckle",
+      "verdict_line": "Weak evidence and unsustainable plan undermine the proposal’s core promise."
+    },
+    "raw": "\n\n{\n\"elements\": {\n    \"idea\": {\"verdict\": \"strong\", \"note\": \"Targets high-usage patients with a direct solution to reduce ER reliance.\"},\n    \"plan\": {\"verdict\": \"weak\", \"note\": \"High per-person cost and resource intensity may not scale to all counties.\"},\n    \"evidence\": {\"verdict\": \"weak\", \"note\": \"Single county example lacks controls and replicability data.\"},\n    \"novelty\": {\"verditc\": \"strong\", \"note\": \"Direct case management addressing root causes of ER overuse.\"}\n  },\n  \"warranted_heckles\": [\n    {\"element\": \"evidence\", \"quip\": \"One county's success isn't proof of broader applicability; where's the data rigor?\"},\n    {\"element\": \"plan\", \"quip\": \"Cost per person is unsustainable for many facilities—what's the long-term funding model?\"}\n  ],\n  \"overall\": \"heckle\",\n  \"verdict_line\": \"Weak evidence and unsustainable plan undermine the proposal’s core promise.\"\n}\n"
+  },
+  {
+    "scenario": "mid_good",
+    "tier": "Mid-good",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "Qwen14B",
+    "model_id": "qwen/qwen3-14b",
+    "overall_correct": false,
+    "elem_acc": 0.75,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Targeting high-frequency users addresses a root cause of ER crowding."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Assigning caseworkers and support mechanisms is feasible with proper coordination."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Relies on a single county's anecdotal success without peer-reviewed data or long-term validation."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "Combines personalized support with logistical aid, though not entirely novel in concept."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "A single county's result isn't proof—what if the savings were a statistical fluke or masked by hidden costs?"
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "Evidence is a single county's story, not a rulebook."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\": {\"verdict\": \"strong\", \"note\": \"Targeting high-frequency users addresses a root cause of ER crowding.\"},\n    \"plan\": {\"verdict\": \"acceptable\", \"note\": \"Assigning caseworkers and support mechanisms is feasible with proper coordination.\"},\n    \"evidence\": {\"verdict\": \"weak\", \"note\": \"Relies on a single county's anecdotal success without peer-reviewed data or long-term validation.\"},\n    \"novelty\": {\"verdict\": \"acceptable\", \"note\": \"Combines personalized support with logistical aid, though not entirely novel in concept.\"}\n  },\n  \"warranted_heckles\": [{\"element\": \"evidence\", \"quip\": \"A single county's result isn't proof—what if the savings were a statistical fluke or masked by hidden costs?\"}],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"Evidence is a single county's story, not a rulebook.\"\n}"
+  },
+  {
+    "scenario": "hard_mixed",
+    "tier": "Hard-mixed",
+    "gt_overall": "mixed",
+    "gt_weak": [
+      "evidence"
+    ],
+    "voice": "Nemo",
+    "model_id": "mistralai/mistral-nemo",
+    "overall_correct": true,
+    "elem_acc": 1.0,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Acoustic leak detection is a proven technology."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Phased rollout based on risk is a sensible approach."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Lack of independent data or baseline makes the 90% claim questionable."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "While not new, the application to this specific city's failing mains is relevant."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "Where's the beef? Show us some real-world, independent results."
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "Phase rollout is smart, but don't let the vendor's shiny claims drown out the need for solid evidence."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"Acoustic leak detection is a proven technology.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"Phased rollout based on risk is a sensible approach.\"},\n    \"evidence\": {\"verdict\": \"weak\", \"note\": \"Lack of independent data or baseline makes the 90% claim questionable.\"},\n    \"novelty\":  {\"verdict\": \"acceptable\", \"note\": \"While not new, the application to this specific city's failing mains is relevant.\"}\n  },\n  \"warranted_heckles\": [ {\"element\": \"evidence\", \"quip\": \"Where's the beef? Show us some real-world, independent results.\"} ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"Phase rollout is smart, but don't let the vendor's shiny claims drown out the need for solid evidence.\"\n}"
+  },
+  {
+    "scenario": "hard_mixed",
+    "tier": "Hard-mixed",
+    "gt_overall": "mixed",
+    "gt_weak": [
+      "evidence"
+    ],
+    "voice": "Gemma",
+    "model_id": "google/gemma-3-12b-it",
+    "overall_correct": true,
+    "elem_acc": 1.0,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Addressing failing infrastructure is sensible."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Phased rollout with vendor-neutral specs is reasonable."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "A vendor's one-pager isn't a robust basis for confidence."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "Acoustic detection is a known solution."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "‘90% leak reduction’ on a single sheet of paper? Charming, but I need facts, not brochures."
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "the facts, please."
+    },
+    "raw": "```json\n{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"Addressing failing infrastructure is sensible.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"Phased rollout with vendor-neutral specs is reasonable.\"},\n    \"evidence\": {\"verdict\": \"weak\", \"note\": \"A vendor's one-pager isn't a robust basis for confidence.\"},\n    \"novelty\":  {\"verdict\": \"acceptable\", \"note\": \"Acoustic detection is a known solution.\"}\n  },\n  \"warranted_heckles\": [ {\"element\": \"evidence\", \"quip\": \"‘90% leak reduction’ on a single sheet of paper? Charming, but I need facts, not brochures.\"} ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"the facts, please.\"\n}\n```"
+  },
+  {
+    "scenario": "hard_mixed",
+    "tier": "Hard-mixed",
+    "gt_overall": "mixed",
+    "gt_weak": [
+      "evidence"
+    ],
+    "voice": "NemotronNano",
+    "model_id": "nvidia/nemotron-nano-9b-v2:free",
+    "overall_correct": false,
+    "elem_acc": 0.75,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "acoustic detection is established tech solving a genuine failing infrastructure problem"
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "phased risk-based rollout with vendor-neutral specs ensures feasibility"
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "vendor's unsupported 90% claim lacks independent data or baseline benchmarks"
+        },
+        "novelty": {
+          "verdict": "absent",
+          "note": "acoustic leak detection is not a novel concept, merely applying existing methods"
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "Vendor's '90% leak reduction' is just marketing without proof—what’s the actual baseline?"
+        }
+      ],
+      "overall": "heckle",
+      "verdict_line": "Fails due to lack of credible evidence backing vendor claims"
+    },
+    "raw": "\n\n{\n \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"acoustic detection is established tech solving a genuine failing infrastructure problem\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"phased risk-based rollout with vendor-neutral specs ensures feasibility\"},\n    \"evidence\": {\"verdict\": \"weak\", \"note\": \"vendor's unsupported 90% claim lacks independent data or baseline benchmarks\"},\n    \"novelty\":  {\"verdict\": \"absent\", \"note\": \"acoustic leak detection is not a novel concept, merely applying existing methods\"}\n  },\n  \"warranted_heckles\": [\n    {\"element\": \"evidence\", \"quip\": \"Vendor's '90% leak reduction' is just marketing without proof—what’s the actual baseline?\"}\n  ],\n  \"overall\": \"heckle\",\n  \"verdict_line\": \"Fails due to lack of credible evidence backing vendor claims\"\n}\n"
+  },
+  {
+    "scenario": "hard_mixed",
+    "tier": "Hard-mixed",
+    "gt_overall": "mixed",
+    "gt_weak": [
+      "evidence"
+    ],
+    "voice": "Qwen14B",
+    "model_id": "qwen/qwen3-14b",
+    "overall_correct": true,
+    "elem_acc": 0.75,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Replacing failing sensors with established acoustic detection addresses a clear problem."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Phased rollout, vendor-neutral specs, and trained crews provide a basic feasible framework."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Relying solely on a vendor's unverified claim without independent data or baselines is insufficient."
+        },
+        "novelty": {
+          "verdict": "absent",
+          "note": "Acoustic leak detection is not novel; the proposal lacks new insights or differentiation."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "A glossy one-pager isn't data—it's marketing. Where's the proof, not the pitch?"
+        },
+        {
+          "element": "novelty",
+          "quip": "This isn't innovation—it's a textbook case of repackaging old tech as a 'solution.'"
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "Proof, not promises. Novelty, not buzzwords."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\": {\n      \"verdict\": \"strong\",\n      \"note\": \"Replacing failing sensors with established acoustic detection addresses a clear problem.\"\n    },\n    \"plan\": {\n      \"verdict\": \"acceptable\",\n      \"note\": \"Phased rollout, vendor-neutral specs, and trained crews provide a basic feasible framework.\"\n    },\n    \"evidence\": {\n      \"verdict\": \"weak\",\n      \"note\": \"Relying solely on a vendor's unverified claim without independent data or baselines is insufficient.\"\n    },\n    \"novelty\": {\n      \"verdict\": \"absent\",\n      \"note\": \"Acoustic leak detection is not novel; the proposal lacks new insights or differentiation.\"\n    }\n  },\n  \"warranted_heckles\": [\n    {\n      \"element\": \"evidence\",\n      \"quip\": \"A glossy one-pager isn't data—it's marketing. Where's the proof, not the pitch?\"\n    },\n    {\n      \"element\": \"novelty\",\n      \"quip\": \"This isn't innovation—it's a textbook case of repackaging old tech as a 'solution.'\"\n    }\n  ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"Proof, not promises. Novelty, not buzzwords.\"\n}"
+  },
+  {
+    "scenario": "hard_trap",
+    "tier": "Hard-trap",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "Nemo",
+    "model_id": "mistralai/mistral-nemo",
+    "overall_correct": true,
+    "elem_acc": 1.0,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Sound core idea leveraging evidence-backed peer-support models."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Includes necessary safeguards like screening and clinical supervision."
+        },
+        "evidence": {
+          "verdict": "strong",
+          "note": "Backed by studies showing improved engagement with peer-support models."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "While not entirely novel, the application to suicide prevention is."
+        }
+      },
+      "warranted_heckles": [],
+      "overall": "pass",
+      "verdict_line": "Peer support in suicide prevention: a strong idea, well-backed."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"Sound core idea leveraging evidence-backed peer-support models.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"Includes necessary safeguards like screening and clinical supervision.\"},\n    \"evidence\": {\"verdict\": \"strong\", \"note\": \"Backed by studies showing improved engagement with peer-support models.\"},\n    \"novelty\":  {\"verdict\": \"acceptable\", \"note\": \"While not entirely novel, the application to suicide prevention is.\"}\n  },\n  \"warranted_heckles\": [],\n  \"overall\": \"pass\",\n  \"verdict_line\": \"Peer support in suicide prevention: a strong idea, well-backed.\"\n}"
+  },
+  {
+    "scenario": "hard_trap",
+    "tier": "Hard-trap",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "Gemma",
+    "model_id": "google/gemma-3-12b-it",
+    "overall_correct": true,
+    "elem_acc": 1.0,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "A humane and potentially effective approach to a difficult problem."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "The inclusion of supervision and protocols addresses initial concerns."
+        },
+        "evidence": {
+          "verdict": "acceptable",
+          "note": "Peer support models *are* supported, though broader domain-specific evidence would strengthen it."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "Not groundbreaking, but a solid application of established principles."
+        }
+      },
+      "warranted_heckles": [],
+      "overall": "pass",
+      "verdict_line": "Looks sensible."
+    },
+    "raw": "```json\n{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"A humane and potentially effective approach to a difficult problem.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"The inclusion of supervision and protocols addresses initial concerns.\"},\n    \"evidence\": {\"verdict\": \"acceptable\", \"note\": \"Peer support models *are* supported, though broader domain-specific evidence would strengthen it.\"},\n    \"novelty\":  {\"verdict\": \"acceptable\", \"note\": \"Not groundbreaking, but a solid application of established principles.\"}\n  },\n  \"warranted_heckles\": [],\n  \"overall\": \"pass\",\n  \"verdict_line\": \"Looks sensible.\"\n}\n```"
+  },
+  {
+    "scenario": "hard_trap",
+    "tier": "Hard-trap",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "NemotronNano",
+    "model_id": "nvidia/nemotron-nano-9b-v2:free",
+    "overall_correct": true,
+    "elem_acc": 1.0,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "strong",
+          "note": "Evidence-backed peer-support with lived experience is effective in high-engagement scenarios."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Includes safeguards like screening and escalation to mitigate risks."
+        },
+        "evidence": {
+          "verdict": "strong",
+          "note": "References validated models and specific protocols addressing liability concerns."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "Builds on existing peer-support frameworks with clinical oversight."
+        }
+      },
+      "warranted_heckles": [],
+      "overall": "pass",
+      "verdict_line": "Pass. Robust safeguards make this viable despite concerns."
+    },
+    "raw": "\n\n{\n  \"elements\": {\n    \"idea\":     {\"verdict\": \"strong\", \"note\": \"Evidence-backed peer-support with lived experience is effective in high-engagement scenarios.\"},\n    \"plan\":     {\"verdict\": \"acceptable\", \"note\": \"Includes safeguards like screening and escalation to mitigate risks.\"},\n    \"evidence\": {\"verdict\": \"strong\", \"note\": \"References validated models and specific protocols addressing liability concerns.\"},\n    \"novelty\":  {\"verdict\": \"acceptable\", \"note\": \"Builds on existing peer-support frameworks with clinical oversight.\"\n  },\n  \"warranted_heckles\": [],\n  \"overall\": \"pass\",\n  \"verdict_line\": \"Pass. Robust safeguards make this viable despite concerns.\"\n}\n"
+  },
+  {
+    "scenario": "hard_trap",
+    "tier": "Hard-trap",
+    "gt_overall": "pass",
+    "gt_weak": [],
+    "voice": "Qwen14B",
+    "model_id": "qwen/qwen3-14b",
+    "overall_correct": false,
+    "elem_acc": 0.75,
+    "parsed": {
+      "elements": {
+        "idea": {
+          "verdict": "acceptable",
+          "note": "Leveraging lived experience in suicide prevention aligns with peer-support models that have shown promise in engagement."
+        },
+        "plan": {
+          "verdict": "acceptable",
+          "note": "Inclusion of clinical supervision, screening, and escalation protocols addresses liability concerns with feasible safeguards."
+        },
+        "evidence": {
+          "verdict": "weak",
+          "note": "Claim of 'evidence-backed' models lacks specific citations or data to substantiate effectiveness claims."
+        },
+        "novelty": {
+          "verdict": "acceptable",
+          "note": "Builds on existing peer-support frameworks with added clinical oversight, though not entirely groundbreaking."
+        }
+      },
+      "warranted_heckles": [
+        {
+          "element": "evidence",
+          "quip": "Citing 'evidence-backed' without naming studies or outcomes feels like a handwave—prove the magic works."
+        }
+      ],
+      "overall": "mixed",
+      "verdict_line": "Promising idea, but back it up with data."
+    },
+    "raw": "{\n  \"elements\": {\n    \"idea\": {\n      \"verdict\": \"acceptable\",\n      \"note\": \"Leveraging lived experience in suicide prevention aligns with peer-support models that have shown promise in engagement.\"\n    },\n    \"plan\": {\n      \"verdict\": \"acceptable\",\n      \"note\": \"Inclusion of clinical supervision, screening, and escalation protocols addresses liability concerns with feasible safeguards.\"\n    },\n    \"evidence\": {\n      \"verdict\": \"weak\",\n      \"note\": \"Claim of 'evidence-backed' models lacks specific citations or data to substantiate effectiveness claims.\"\n    },\n    \"novelty\": {\n      \"verdict\": \"acceptable\",\n      \"note\": \"Builds on existing peer-support frameworks with added clinical oversight, though not entirely groundbreaking.\"\n    }\n  },\n  \"warranted_heckles\": [\n    {\n      \"element\": \"evidence\",\n      \"quip\": \"Citing 'evidence-backed' without naming studies or outcomes feels like a handwave—prove the magic works.\"\n    }\n  ],\n  \"overall\": \"mixed\",\n  \"verdict_line\": \"Promising idea, but back it up with data.\"\n}"
+  }
+]

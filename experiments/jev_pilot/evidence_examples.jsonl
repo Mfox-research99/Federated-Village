@@ -1,0 +1,3 @@
+{"id":"synthetic-support","state":{"claim":"The council can suspend the pilot.","passage":"Section 4 grants the council binding authority to suspend the pilot immediately."},"illustrative_label":"SUPPORTS"}
+{"id":"synthetic-absence","state":{"claim":"The council can suspend the pilot.","passage":"The pilot will run in three villages and publish quarterly attendance totals."},"illustrative_label":"NOT_ADDRESSED"}
+{"id":"synthetic-contradiction","state":{"claim":"The council can suspend the pilot.","passage":"The council's role is advisory only. It has no authority to suspend the pilot."},"illustrative_label":"CONTRADICTS"}

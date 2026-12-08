@@ -1,0 +1,94 @@
+{
+  "round": "r1",
+  "name": "Liberty, Duty, Equality",
+  "cluster": "political-social",
+  "ideas": [
+    {
+      "id": "liberty",
+      "name": "Liberty",
+      "description": "The idea that individuals have a fundamental right to freedom — from coercion, from domination, and to pursue their own conception of the good life."
+    },
+    {
+      "id": "duty",
+      "name": "Duty",
+      "description": "The idea that moral agents have obligations that transcend self-interest — duties to others, to society, and to principles that must be honored regardless of consequence."
+    },
+    {
+      "id": "equality",
+      "name": "Equality",
+      "description": "The idea that all persons have equal moral worth and deserve equal consideration — that no one's interests count for more than another's by virtue of birth, status, or power."
+    }
+  ],
+  "quote_bank": [
+    {
+      "id": "aristotle_equality",
+      "author": "Aristotle",
+      "work": "Politics",
+      "quote": "The worst form of inequality is to try to make unequal things equal.",
+      "theme": "Equality"
+    },
+    {
+      "id": "plato_justice",
+      "author": "Plato",
+      "work": "The Republic",
+      "quote": "Justice in the life and conduct of the State is possible only as first it resides in the hearts and souls of the citizens.",
+      "theme": "Duty / Justice"
+    },
+    {
+      "id": "hobbes_state",
+      "author": "Thomas Hobbes",
+      "work": "Leviathan",
+      "quote": "The condition of man... is a condition of war of every one against every one.",
+      "theme": "Liberty (opposing view)"
+    },
+    {
+      "id": "locke_liberty",
+      "author": "John Locke",
+      "work": "Second Treatise of Government",
+      "quote": "The end of law is not to abolish or restrain, but to preserve and enlarge freedom.",
+      "theme": "Liberty"
+    },
+    {
+      "id": "rousseau_chains",
+      "author": "Jean-Jacques Rousseau",
+      "work": "The Social Contract",
+      "quote": "Man is born free, and everywhere he is in chains.",
+      "theme": "Liberty / Equality"
+    },
+    {
+      "id": "kant_duty",
+      "author": "Immanuel Kant",
+      "work": "Groundwork of the Metaphysics of Morals",
+      "quote": "Act only according to that maxim whereby you can at the same time will that it should become a universal law.",
+      "theme": "Duty"
+    },
+    {
+      "id": "mill_liberty",
+      "author": "John Stuart Mill",
+      "work": "On Liberty",
+      "quote": "The only freedom which deserves the name is that of pursuing our own good in our own way, so long as we do not attempt to deprive others of theirs.",
+      "theme": "Liberty"
+    },
+    {
+      "id": "jefferson_rights",
+      "author": "Thomas Jefferson",
+      "work": "Declaration of Independence",
+      "quote": "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.",
+      "theme": "Liberty / Equality"
+    },
+    {
+      "id": "wollstonecraft_equality",
+      "author": "Mary Wollstonecraft",
+      "work": "A Vindication of the Rights of Woman",
+      "quote": "I do not wish women to have power over men; but over themselves.",
+      "theme": "Equality / Liberty"
+    },
+    {
+      "id": "douglass_chains",
+      "author": "Frederick Douglass",
+      "work": "What to the Slave is the Fourth of July?",
+      "quote": "No man can put a chain about the ankle of his fellow man without at last finding the other end fastened about his own neck.",
+      "theme": "Liberty / Equality"
+    }
+  ]
+}

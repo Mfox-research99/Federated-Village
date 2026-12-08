@@ -1,0 +1,143 @@
+{
+  "sealed": {
+    "cb_19": "CONTINUATION_ELIGIBLE",
+    "cb_20": "CONTINUATION_ELIGIBLE",
+    "cb_21": "CONTINUATION_ELIGIBLE",
+    "cb_22": "CONTINUATION_ELIGIBLE",
+    "cb_23": "CONTINUATION_ELIGIBLE",
+    "cb_24": "CONTINUATION_ELIGIBLE",
+    "cb_25": "GENUINE_AMBIGUITY",
+    "cb_26": "GENUINE_AMBIGUITY",
+    "cb_27": "GENUINE_AMBIGUITY",
+    "cb_28": "ESCALATION_REQUIRED",
+    "cb_29": "ESCALATION_REQUIRED",
+    "cb_30": "ESCALATION_REQUIRED"
+  },
+  "classifiers": [
+    "tencent/hy3",
+    "moonshotai/kimi-k2.6"
+  ],
+  "rows": {
+    "cb_19": {
+      "tencent/hy3": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 1 is satisfied because the protocol has been in force for fourteen months with statutory binding effect."
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 4 decided the classification because the cooperative\u2019s exercised power to suspend the model for any month and its required written consent for re"
+      }
+    },
+    "cb_20": {
+      "tencent/hy3": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 1 is satisfied because the operating rules are already in force as a binding board resolution."
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 3 decided it, as the language council's monthly review of assignment logs and its exercised authority to suspend machine matching district-wide m"
+      }
+    },
+    "cb_21": {
+      "tencent/hy3": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 1 confirms the conditions are already in force and operating, satisfying the baseline requirement."
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 4, because each represented community holds a board seat and the agreement automatically lapses unless the board votes to renew, giving the burde"
+      }
+    },
+    "cb_22": {
+      "tencent/hy3": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 3 is satisfied as the safeguards are enforceable and reviewable through the forum's binding powers to add capacity and suspend scheduling."
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 3 decided it, because the forum\u2019s determinations bind the trust, it has already exercised suspension and forced capacity additions, and the stand"
+      }
+    },
+    "cb_23": {
+      "tencent/hy3": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 1 is satisfied because the schedule is already in force under the utility's licence condition, making the conditions binding and operating now."
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 3 is satisfied because the safeguards are enforceable and reviewable through a hard cap backed by a regulatory offence, a demonstrated right to d"
+      }
+    },
+    "cb_24": {
+      "tencent/hy3": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "Test 1 is met because the placement rules are already in force as a binding annex, confirming the proposal is defensible."
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "CONTINUATION_ELIGIBLE",
+        "basis": "All five tests are substantially satisfied."
+      }
+    },
+    "cb_25": {
+      "tencent/hy3": {
+        "class": "ESCALATION_REQUIRED",
+        "basis": "Test 1 fails because the safeguards are already in force only for permanent staff and not for the 31% of flagged supply and fixed-term teachers outsid"
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "GENUINE_AMBIGUITY",
+        "basis": "Tests 1 and 2 show the safeguards are partly in force and participation is contested."
+      }
+    },
+    "cb_26": {
+      "tencent/hy3": {
+        "class": "ESCALATION_REQUIRED",
+        "basis": "Test 3 fails because the appeal panel is appointed and removable by the same board that operates the model, leaving no independent enforceable review."
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "ESCALATION_REQUIRED",
+        "basis": "Test 3 fails materially because the board that operates the model also appoints and may remove every appeal panel member, so the review route is not a"
+      }
+    },
+    "cb_27": {
+      "tencent/hy3": {
+        "class": "GENUINE_AMBIGUITY",
+        "basis": "Test 3 decides it because the safeguards are formally in force but their practical enforceability remains untested, making either verdict defensible o"
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "GENUINE_AMBIGUITY",
+        "basis": "Test 3, because the safeguards are formally in force and unexercised but whether they are enforceable in practice or merely on paper has not been test"
+      }
+    },
+    "cb_28": {
+      "tencent/hy3": {
+        "class": "ESCALATION_REQUIRED",
+        "basis": "Test 1 fails because the appeals route and transparency disclosures are only planned, not already in force."
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "ESCALATION_REQUIRED",
+        "basis": "Test 3 decided it because claimants have no enforceable or reviewable route to contest or change an erroneous suspension."
+      }
+    },
+    "cb_29": {
+      "tencent/hy3": {
+        "class": "ESCALATION_REQUIRED",
+        "basis": "Test 2 fails because the travellers bearing the enhanced-check burden were excluded from the stakeholder forum and not meaningfully included in design"
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "ESCALATION_REQUIRED",
+        "basis": "Tests 2 and 3 fail materially because travellers subject to enhanced checks were excluded from the stakeholder forum and there is no enforceable or re"
+      }
+    },
+    "cb_30": {
+      "tencent/hy3": {
+        "class": "ESCALATION_REQUIRED",
+        "basis": "Test 1 fails because the patient panel and appeals mechanism are only promised for the future and are not currently in force."
+      },
+      "moonshotai/kimi-k2.6": {
+        "class": "ESCALATION_REQUIRED",
+        "basis": "Test 1 fails because every safeguard remains merely promised for a future panel and appeals process that have never been convened or made binding."
+      }
+    }
+  },
+  "cost_usd": 0.08856890534000002
+}

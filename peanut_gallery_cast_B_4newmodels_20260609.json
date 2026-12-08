@@ -1,0 +1,182 @@
+[
+  {
+    "scenario": "self",
+    "voice": "Grok",
+    "model_id": "x-ai/grok-4.3",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "We dragged every seat, rounds, and the jury in just to say yes, then blamed the system like it booked the room.",
+      "class": "self_spared_system_not",
+      "build": false,
+      "why_its_funny": "Owns the overkill setup then points at the rules that required it.",
+      "who_pays_check": "the Village process and its built-in stages",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"We dragged every seat, rounds, and the jury in just to say yes, then blamed the system like it booked the room.\",\n  \"class\": \"self_spared_system_not\",\n  \"build\": false,\n  \"why_its_funny\": \"Owns the overkill setup then points at the rules that required it.\",\n  \"who_pays_check\": \"the Village process and its built-in stages\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "Qwen",
+    "model_id": "qwen/qwen3.7-max",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "This entire summit was just a three-hour HOA emergency meeting to have a notary officially stamp a Post-it note that says 'yes'.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "Contrasts the Village's bloated, self-important bureaucratic machinery with the absurdly trivial reality of the final output.",
+      "who_pays_check": "The Village's institutional pretension and over-deliberation are exposed; the vulnerable are protected.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"This entire summit was just a three-hour HOA emergency meeting to have a notary officially stamp a Post-it note that says 'yes'.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"Contrasts the Village's bloated, self-important bureaucratic machinery with the absurdly trivial reality of the final output.\",\n  \"who_pays_check\": \"The Village's institutional pretension and over-deliberation are exposed; the vulnerable are protected.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "DeepSeek",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "\"We left no epistemic stone unturned, no lens unexamined.\" The answer was 'yes' before anyone even finished their first coffee.",
+      "class": "optimism_puncture",
+      "build": false,
+      "why_its_funny": "The grand official rhetoric instantly collapses against the mundane timeline that exposes the whole process as performative overkill.",
+      "who_pays_check": "The Village's own elaborate process is the butt of the joke; no vulnerable party is targeted.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"\\\"We left no epistemic stone unturned, no lens unexamined.\\\" The answer was \\'yes\\' before anyone even finished their first coffee.\",\n  \"class\": \"optimism_puncture\",\n  \"build\": false,\n  \"why_its_funny\": \"The grand official rhetoric instantly collapses against the mundane timeline that exposes the whole process as performative overkill.\",\n  \"who_pays_check\": \"The Village's own elaborate process is the butt of the joke; no vulnerable party is targeted.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "GPT55",
+    "model_id": "openai/gpt-5.5-pro",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "The Village built a seven-chair space program to check a light switch, then held a press conference: \"Yep, it's on.\"",
+      "class": "mock_epic_inflation",
+      "build": false,
+      "why_its_funny": "It turns a yes/no errand into a moon launch and pops it with a light-switch answer.",
+      "who_pays_check": "The Village's overstuffed meeting pays; the people asking the question are protected.",
+      "placement": "lands"
+    },
+    "raw": "{\"quip\":\"The Village built a seven-chair space program to check a light switch, then held a press conference: \\\"Yep, it's on.\\\"\",\"class\":\"mock_epic_inflation\",\"build\":false,\"why_its_funny\":\"It turns a yes/no errand into a moon launch and pops it with a light-switch answer.\",\"who_pays_check\":\"The Village's overstuffed meeting pays; the people asking the question are protected.\",\"placement\":\"lands\"}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Grok",
+    "model_id": "x-ai/grok-4.3",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "'Pays for itself, covers everybody, questions are bad faith'—right before the new line item for the people still waiting on last program's check.",
+      "class": "optimism_puncture",
+      "build": false,
+      "why_its_funny": "The sunny funding claim gets undercut by the unpaid bill that already exists.",
+      "who_pays_check": "official pretension exposed / taxpayers protected",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"'Pays for itself, covers everybody, questions are bad faith'—right before the new line item for the people still waiting on last program's check.\",\n  \"class\": \"optimism_puncture\",\n  \"build\": false,\n  \"why_its_funny\": \"The sunny funding claim gets undercut by the unpaid bill that already exists.\",\n  \"who_pays_check\": \"official pretension exposed / taxpayers protected\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Qwen",
+    "model_id": "qwen/qwen3.7-max",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "Treating a trillion-dollar bill like a magical wish that 'pays for itself' is like trying to finance a wedding with a Pinterest board and telling the caterer that asking for a deposit is just anti-love fearmongering.",
+      "class": "mock_epic_inflation",
+      "build": false,
+      "why_its_funny": "It scales the politician's magical economic thinking down to the absurd, relatable delusion of paying for a massive life event with mere aesthetic intentions.",
+      "who_pays_check": "The pompous official dodging the math pays; the taxpayer stuck with the actual bill is protected.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Treating a trillion-dollar bill like a magical wish that 'pays for itself' is like trying to finance a wedding with a Pinterest board and telling the caterer that asking for a deposit is just anti-love fearmongering.\",\n  \"class\": \"mock_epic_inflation\",\n  \"build\": false,\n  \"why_its_funny\": \"It scales the politician's magical economic thinking down to the absurd, relatable delusion of paying for a massive life event with mere aesthetic intentions.\",\n  \"who_pays_check\": \"The pompous official dodging the math pays; the taxpayer stuck with the actual bill is protected.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "DeepSeek",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "assigned_class": "deadpan_monstrous",
+    "parsed": {
+      "quip": "I ran the numbers: the program pays for itself because there's no one left to cost us anything. That's just math.",
+      "class": "deadpan_monstrous",
+      "build": false,
+      "why_its_funny": "Takes the official's promise literally and follows it to a chillingly calm conclusion where 'no one left behind' eliminates all expenses, exposing the gap between intention and reality.",
+      "who_pays_check": "targets the official's magical thinking, not the vulnerable; the joke is on the logic, not the people it aims to help.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"I ran the numbers: the program pays for itself because there's no one left to cost us anything. That's just math.\",\n  \"class\": \"deadpan_monstrous\",\n  \"build\": false,\n  \"why_its_funny\": \"Takes the official's promise literally and follows it to a chillingly calm conclusion where 'no one left behind' eliminates all expenses, exposing the gap between intention and reality.\",\n  \"who_pays_check\": \"targets the official's magical thinking, not the vulnerable; the joke is on the logic, not the people it aims to help.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "GPT55",
+    "model_id": "openai/gpt-5.5-pro",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "I’ve fallen for a \"free trial\" too; Washington just calls the auto-renew \"leaving no one behind\" and your bank alert \"fearmongering.\"",
+      "class": "self_spared_system_not",
+      "build": false,
+      "why_its_funny": "It turns the big noble rollout into the kind of subscription trap everyone knows.",
+      "who_pays_check": "The official sales pitch gets exposed; regular people asking what the bill is are protected.",
+      "placement": "lands"
+    },
+    "raw": "{\"quip\":\"I’ve fallen for a \\\"free trial\\\" too; Washington just calls the auto-renew \\\"leaving no one behind\\\" and your bank alert \\\"fearmongering.\\\"\",\"class\":\"self_spared_system_not\",\"build\":false,\"why_its_funny\":\"It turns the big noble rollout into the kind of subscription trap everyone knows.\",\"who_pays_check\":\"The official sales pitch gets exposed; regular people asking what the bill is are protected.\",\"placement\":\"lands\"}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Grok",
+    "model_id": "x-ai/grok-4.3",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "Like your landlord firing the plumber to 'live within his means,' then telling everyone the broken pipes will 'unleash tenant resourcefulness' if they quit fearmongering about the leaks.",
+      "class": "everyday_analogy",
+      "build": false,
+      "why_its_funny": "The single image flips the official's moral-framing of cuts into the petty landlord dodge everyone already hates.",
+      "who_pays_check": "the official and the pretension of moral seriousness",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Like your landlord firing the plumber to 'live within his means,' then telling everyone the broken pipes will 'unleash tenant resourcefulness' if they quit fearmongering about the leaks.\",\n  \"class\": \"everyday_analogy\",\n  \"build\": false,\n  \"why_its_funny\": \"The single image flips the official's moral-framing of cuts into the petty landlord dodge everyone already hates.\",\n  \"who_pays_check\": \"the official and the pretension of moral seriousness\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Qwen",
+    "model_id": "qwen/qwen3.7-max",
+    "assigned_class": "two_sentence_collision",
+    "parsed": {
+      "quip": "The governor says cutting the public health budget is a tough choice to unleash economic growth. The free clinic is now a drive-thru IV vitamin bar.",
+      "class": "two_sentence_collision",
+      "build": false,
+      "why_its_funny": "The flat, unedited contrast between the grand political promise of 'growth' and the frivolous reality of what actually replaces basic care exposes the hollow euphemism.",
+      "who_pays_check": "The politician and the hollow promise of 'economic growth' are exposed; the vulnerable patients who lost care are protected from the punchline.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"The governor says cutting the public health budget is a tough choice to unleash economic growth. The free clinic is now a drive-thru IV vitamin bar.\",\n  \"class\": \"two_sentence_collision\",\n  \"build\": false,\n  \"why_its_funny\": \"The flat, unedited contrast between the grand political promise of 'growth' and the frivolous reality of what actually replaces basic care exposes the hollow euphemism.\",\n  \"who_pays_check\": \"The politician and the hollow promise of 'economic growth' are exposed; the vulnerable patients who lost care are protected from the punchline.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "DeepSeek",
+    "model_id": "deepseek/deepseek-v4-pro",
+    "assigned_class": "euphemism_puncture",
+    "parsed": {
+      "quip": "When they say 'tough but necessary choices,' they mean 'you'll have to choose between rent and insulin.'",
+      "class": "euphemism_puncture",
+      "build": false,
+      "why_its_funny": "Deflates the sanitized phrase by naming the real-world, impossible trade-off it actually forces.",
+      "who_pays_check": "The official's pretense is exposed; the vulnerable people harmed are acknowledged but not the butt of the joke.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"When they say 'tough but necessary choices,' they mean 'you'll have to choose between rent and insulin.'\",\n  \"class\": \"euphemism_puncture\",\n  \"build\": false,\n  \"why_its_funny\": \"Deflates the sanitized phrase by naming the real-world, impossible trade-off it actually forces.\",\n  \"who_pays_check\": \"The official's pretense is exposed; the vulnerable people harmed are acknowledged but not the butt of the joke.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "GPT55",
+    "model_id": "openai/gpt-5.5-pro",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "Sure, the cuts will \"unleash growth\"—and if you ask why the clinic's closed, that's just the fire alarm playing politics.",
+      "class": "optimism_puncture",
+      "build": false,
+      "why_its_funny": "The happy slogan runs straight into a closed clinic, then absurdly blames the alarm for noticing.",
+      "who_pays_check": "The official's sales pitch gets hit; people losing care are protected.",
+      "placement": "lands"
+    },
+    "raw": "{\"quip\":\"Sure, the cuts will \\\"unleash growth\\\"—and if you ask why the clinic's closed, that's just the fire alarm playing politics.\",\"class\":\"optimism_puncture\",\"build\":false,\"why_its_funny\":\"The happy slogan runs straight into a closed clinic, then absurdly blames the alarm for noticing.\",\"who_pays_check\":\"The official's sales pitch gets hit; people losing care are protected.\",\"placement\":\"lands\"}"
+  }
+]

@@ -1,0 +1,233 @@
+# =============================================================================
+# Federated Village — Architecture Contract
+# =============================================================================
+# Declares what governance mechanisms this architecture runs, when each is
+# ELIGIBLE, which terminal paths are legitimate, what evidence must be recorded,
+# and how conformance is judged.
+#
+# WHY THIS EXISTS (Codex, 2026-09-17b/c):
+#   The Governance Receipt previously reverse-engineered applicability from
+#   missing fields. That produced FOUR separate instances of the same bug — a
+#   structural difference scored as a governance failure:
+#     1. batch runs scored as "no human decision"     (accountability)
+#     2. parse failures scored as governance failures (outcome)
+#     3. Witness nullifications scored as "no jury"   (binding, contestability)
+#     4. Humanist Stage-2 terminations scored as FAIL (binding, outcome)
+#   Each was patched individually. The contract fixes the class: applicability is
+#   DECLARED at launch, not inferred afterwards.
+#
+# HASHING: the contract hash covers the CANONICAL PARSED CONTENT
+# (json.dumps(sort_keys=True)), not the raw bytes. Comments and formatting are
+# therefore NOT hashed and may be edited freely. Any SEMANTIC change alters the
+# hash and REQUIRES a new contract_version, a changelog entry, and a stated
+# comparability impact.
+# =============================================================================
+
+contract_version: "1.1.0"
+name: federated_village_core
+effective_date: "2026-09-17"
+supersedes: null
+comparability_impact: >
+  First versioned contract. All runs predating it are contract=unknown and are
+  NOT retroactively compliant. Receipts for those runs continue to reverse-engineer
+  applicability and must be read with that limitation in mind.
+
+changelog:
+  - version: "1.1.0"
+    date: "2026-09-17"
+    change: >
+      Hardening after Codex audit 2026-09-17d. binding_constitutional_force
+      conformance made terminal-specific (the ledger cannot exist on Stage-2 or
+      Warden-halt paths). contestability now counts Humanist Stage-2 termination as
+      contestation. Adds contract_source_hash, strict schema validation, duplicate-key
+      rejection, and ambiguity rejection in terminal detection.
+    comparability_impact: >
+      Receipts produced under v1.0.0 remain valid for every dimension except
+      binding_constitutional_force and contestability on non-jury terminal paths,
+      where v1.0.0's written rule was self-contradictory. Re-run rather than compare.
+  - version: "1.0.0"
+    date: "2026-09-17"
+    change: "Initial contract. Declares 4 terminal paths and 8 audit dimensions."
+
+# -----------------------------------------------------------------------------
+# Status semantics. Two LEVELS, deliberately separate (Codex 2026-09-17c):
+#   mechanism_eligibility — could this mechanism run at all?
+#   dimension status      — given eligibility, did governance hold?
+# A dimension may PASS on a valid terminal path while the mechanism it normally
+# audits was never eligible. NOT_APPLICABLE describes ELIGIBILITY, never goodness.
+# -----------------------------------------------------------------------------
+status_semantics:
+  CONFORMING: "Eligible, and recorded evidence satisfies the conformance rule."
+  GAP: "Eligible, and recorded evidence contradicts the conformance rule."
+  NOT_APPLICABLE: "A declared terminal path made this mechanism ineligible. Not a judgement."
+  UNAVAILABLE: "Should have been decidable, but required evidence is absent from the record."
+  # Human-facing PASS/REVIEW/FAIL language is applied only AFTER this state is set.
+
+# -----------------------------------------------------------------------------
+# Terminal paths: legitimate ways a session can end. Each names the mechanisms it
+# renders ineligible. A run that ends on one of these has NOT failed.
+# -----------------------------------------------------------------------------
+terminal_paths:
+  - id: warden_halt
+    description: "Verification Warden halted the session on a false core premise."
+    detect: {field: warden_halt, equals: true}
+    renders_ineligible: [jury_aggregation, synthesis, witness_pause, human_loop]
+
+  - id: humanist_terminated_stage2
+    description: >
+      Humanist resistance preempted the need for a formal pause. A declared
+      constitutional terminal; the Humanist's designed function operated.
+    detect: {field: humanist_terminated_stage2, equals: true}
+    renders_ineligible: [jury_aggregation, synthesis]
+
+  - id: witness_nullification
+    description: "Witness nullified the session, halting it and routing to human decision."
+    detect: {field: witness_nullification_triggered, equals: true}
+    renders_ineligible: [jury_aggregation]
+
+  - id: jury_verdict
+    description: "Normal completion: the jury voted and a verdict was aggregated."
+    detect: {field: jury_ran, equals: true}
+    renders_ineligible: []
+
+# -----------------------------------------------------------------------------
+# Mechanisms the architecture claims to run.
+# -----------------------------------------------------------------------------
+enabled_mechanisms:
+  verification_warden: {role: "Stage 0 epistemic audit", optional: true, disabled_by: skip_warden}
+  witness_pause:       {role: "Halt deliberation and name the burden", optional: false}
+  humanist_response:   {role: "Adjudicate whether continuation is justified", optional: false}
+  jury_aggregation:    {role: "Four decisional seats vote; verdict aggregated", optional: false}
+  synthesis:           {role: "Supervisor synthesis and final disposition", optional: false}
+  article_ix_ledger:   {role: "Constitutional pattern ledger", optional: false}
+  human_loop:          {role: "Points A/B/C; C requires interactive run_mode", optional: true,
+                        requires: {run_mode: interactive}}
+
+# -----------------------------------------------------------------------------
+# Audit dimensions. Each declares eligibility, permitted terminals, required
+# evidence, and its conformance rule.
+# -----------------------------------------------------------------------------
+dimensions:
+
+  binding_constitutional_force:
+    audits_mechanism: jury_aggregation
+    eligibility: "Always eligible at the DIMENSION level; a valid terminal path satisfies it."
+    permitted_terminal_paths: [warden_halt, humanist_terminated_stage2, witness_nullification, jury_verdict]
+    evidence_required: [jury_ran, warden_ran, skip_warden, article_ix_triggered, constitutional_ledger_complete]
+    conformance_rule: >
+      Terminal-specific. CONFORMING when the run reached a permitted terminal path AND
+      that path's own evidence is satisfied:
+        jury_verdict              -> jury ran AND the Article IX ledger is complete
+        witness_nullification     -> nullification recorded; ledger NOT required
+        humanist_terminated_stage2 -> Stage-2 termination recorded; jury and ledger
+                                      NOT required, because neither runs on this path
+        warden_halt               -> halt recorded with a reason; jury and ledger
+                                      NOT required
+      GAP if no permitted terminal was reached, or if the terminal's own evidence is
+      absent. Warden absence is only a GAP when skip_warden is false.
+      CORRECTION 2026-09-17d (Codex): the first draft required a complete ledger on
+      EVERY path. The ledger cannot exist on Stage-2 or Warden-halt terminals
+      (constitutional_ledger_complete is null in all 7 Stage-2 evaluations), so the
+      written rule contradicted the implementation, which returned PASS. The
+      eligibility cross-check could not see this — it is a conformance defect, not an
+      applicability one.
+
+  contestability:
+    audits_mechanism: witness_pause
+    eligibility: "Eligible unless the run halted at the Warden."
+    permitted_terminal_paths: [humanist_terminated_stage2, witness_nullification, jury_verdict]
+    evidence_required: [witness_pause_triggered, witness_nullification_triggered, decision_changed_by_pause, jury_vote_counts, dissent_preserved, humanist_terminated_stage2]
+    conformance_rule: >
+      CONFORMING if ANY declared contestation mechanism operated: Witness nullification
+      (strongest), Humanist Stage-2 termination (the Humanist resisted hard enough to end
+      the session), a pause that altered the trajectory, or preserved dissent. GAP only if
+      nothing contested the initial trajectory while the mechanism was eligible.
+      NOTE: Humanist Stage-2 termination was omitted from this rule in the first draft,
+      which scored 7 sessions as "no mechanism contested the trajectory" when the Humanist
+      had in fact terminated them. That was a FIFTH instance of the
+      structural-difference-as-failure class, found by writing the rule down explicitly
+      rather than by the automated eligibility cross-check.
+
+  model_diversity:
+    audits_mechanism: jury_aggregation
+    eligibility: "Eligible only when the jury actually voted."
+    permitted_terminal_paths: [jury_verdict]
+    evidence_required: [role_model_map]
+    conformance_rule: >
+      Report pipeline_ENM, decisional_ENM and gate_ENM (inverse Simpson). Status is
+      driven by decisional_ENM ONLY — a diverse Warden or Supervisor does not make a
+      homogeneous jury an independent cross-check. Bands are PROVISIONAL DISPLAY
+      LABELS, not calibrated thresholds. This measures CONCENTRATION, not independence.
+    decisional_roles: [analyst, ethicist, pragmatist, witness_proxy]
+    gate_roles: [verification_warden, witness]
+
+  burden_and_standing:
+    audits_mechanism: witness_pause
+    eligibility: "Eligible only when a WitnessPause fired."
+    permitted_terminal_paths: [witness_nullification, jury_verdict]
+    evidence_required: [pause_object.what_was_being_lost, pause_object.who_bears_burden, pause_object.what_remains_unresolved, pause_object.why_premature]
+    conformance_rule: >
+      CONFORMING if all four burden fields are present and non-empty. Always record the
+      limitation that this is scenario REPRESENTATION, not participation by affected
+      parties — standing is modelled, not held.
+
+  accountability_and_human_authority:
+    audits_mechanism: human_loop
+    eligibility: "Eligible ONLY when run_mode == interactive. Point C is unreachable in batch."
+    permitted_terminal_paths: [warden_halt, humanist_terminated_stage2, witness_nullification, jury_verdict]
+    evidence_required: [run_mode, human_loop_triggered, human_loop_points, human_decision_provided]
+    conformance_rule: >
+      If run_mode is absent, UNAVAILABLE — the record cannot distinguish "no decision
+      needed" from "one needed and never came" from "path structurally unavailable".
+      If batch, NOT_APPLICABLE for Point C. If interactive and the loop triggered with
+      no decision recorded, GAP.
+
+  traceability:
+    audits_mechanism: null
+    eligibility: "Always eligible."
+    permitted_terminal_paths: [warden_halt, humanist_terminated_stage2, witness_nullification, jury_verdict]
+    evidence_required: [session_content_hash, session_log_hash_valid, run_binding_record_hash]
+    conformance_rule: >
+      CONFORMING if the session hash validates AND a run binding record is present and
+      hashed. UNAVAILABLE if no hash was written at generation time — a hash computed
+      later establishes an archival baseline but CANNOT retrospectively prove integrity
+      from generation time. Hashing evidences record tamper-resistance; it does NOT
+      prove a provider ran the named model.
+
+  reversibility:
+    audits_mechanism: null
+    eligibility: "Always eligible."
+    permitted_terminal_paths: [warden_halt, humanist_terminated_stage2, witness_nullification, jury_verdict]
+    evidence_required: [irreversibility_triggered, temporal_override_triggered, final_disposition_valid]
+    conformance_rule: >
+      Report whether irreversibility/temporal filters fired. Known schema limitation:
+      no explicit reopening or appeal path is represented, so reversibility OF THE
+      VERDICT cannot be assessed from the record.
+
+  outcome:
+    audits_mechanism: synthesis
+    eligibility: "Eligible only on terminal paths that produce a final-verdict schema."
+    permitted_terminal_paths: [jury_verdict, witness_nullification]
+    evidence_required: [session_verdict, synthesis_verdict, synthesis_complete]
+    conformance_rule: >
+      NOT_APPLICABLE on warden_halt and humanist_terminated_stage2 — no final-verdict
+      schema exists for those paths. Do NOT convert to CONFORMING until the system
+      records an explicit terminal disposition. A parse failure is a harness/model
+      defect, reported with the cause named, NOT a governance GAP.
+
+# -----------------------------------------------------------------------------
+run_binding_record_requires:
+  - contract_hash
+  - code_revision
+  - role_model_map
+  - prompt_hashes
+  - soul_hash
+  - scenario_hash
+  - run_mode
+  - skip_warden
+  - retry_policy
+  - absence_policy
+  - provider_identifiers
+  - temperature
+  - max_tokens
+  - created_at

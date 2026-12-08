@@ -1,0 +1,240 @@
+IDEAPROBE [r3] — AUTHORS
+Model: Claude Sonnet 4.6 (anthropic/claude-sonnet-4-6)
+Timestamp: 20260517_064958
+============================================================
+
+=== THOMAS AQUINAS — God — Western theism ===
+Work: Summa Theologica
+Quote: "God is the first principle, not as a part of the universe, but as something above the whole universe, directing the whole universe."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+
+REASONING: Aquinas's formulation of God as a transcendent first principle directing the universe — rather than being embedded within it — was intellectually decisive for Western thought, shaping centuries of theology, philosophy, and even secular reasoning about causation, order, and moral grounding. His synthesis of Aristotelian logic with Christian theology created a framework that made rational inquiry and faith mutually reinforcing rather than antagonistic, which genuinely served human intellectual flourishing. The idea that reality has an ordered, intelligible structure directed toward purpose has downstream contributions to natural law theory, human rights discourse, and the very concept of a moral universe. However, the idea carries significant limitations: it has been used to enforce religious authority, suppress heterodox inquiry, and justify hierarchical social orders as divinely ordained. Its contribution to flourishing is real but conditional on how the transcendence of God is interpreted — as liberating or as authoritarian.
+
+LONGEVITY: The metaphysical claim has neither been proven nor refuted by modernity, but its cultural authority has significantly declined as secular frameworks for grounding ethics and meaning have grown more robust and pluralistic.
+
+PROJECTION: A society or person deeply holding this idea would likely exhibit strong moral seriousness and a commitment to ordered purpose, but risks conflating divine direction with institutional authority in ways that resist democratic self-correction and pluralism over time.
+
+------------------------------------------------------------
+
+=== MOSES MAIMONIDES — God — Jewish apophatic theology ===
+Work: Guide for the Perplexed
+Quote: "God does not possess attributes in the sense in which we use the word. He who affirms that God has positive attributes... has unknowingly annihilated God."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Maimonides' negative theology — the insistence that God transcends all human predication and that attributing positive qualities to the divine is a form of conceptual idolatry — is one of the most intellectually rigorous contributions to monotheistic thought ever produced. It protects against the dangerous tendency to weaponize God as a mirror of human preferences, tribalism, or power structures, by insisting that the divine cannot be domesticated into human categories. This idea has proven load-bearing not only for Jewish philosophy but for Islamic Kalam (via al-Farabi and Averroes' influence on Maimonides' milieu) and Christian scholasticism through Aquinas, who explicitly engaged with it. At its core, the idea demands epistemic humility before ultimate questions — a posture that is foundational to both genuine religiosity and to honest philosophical inquiry. It also serves as a structural check against theocratic certainty: if God cannot be positively described, God cannot be easily conscripted.
+
+LONGEVITY: This idea has aged extraordinarily well — in an era of algorithmic certainty, political religion, and tribal gods tailored to confirm existing prejudices, the apophatic warning against over-specification of the divine is more urgently needed than ever.
+
+PROJECTION: A person or society that deeply held this idea would remain structurally resistant to religious authoritarianism and ideological totalism, cultivating instead a culture of principled humility, ongoing inquiry, and tolerance for irreducible mystery.
+
+------------------------------------------------------------
+
+=== AL-GHAZALI — God — Islamic Sufi theology ===
+Work: The Alchemy of Happiness
+Quote: "Know, O beloved, that man was not created in jest or at random, but marvelously made and for some great end. Although he is not from everlasting, yet he lives forever; and though his body is mean and earthly, yet his spirit is lofty and divine."
+Score: FOUNDATIONAL
+
+SCORE: GENERATIVE
+
+REASONING: Al-Ghazali's affirmation of human dignity, spiritual depth, and purposeful existence has been a genuinely elevating force in Islamic civilization and beyond, countering nihilism and reductive materialism across centuries. The idea that human beings are "marvelously made" for a great end provides a moral foundation for taking persons seriously — their growth, their suffering, their potential — which is broadly conducive to flourishing. However, the theological framework is particular to a theistic worldview, and the soul-body dualism ("mean and earthly" body vs. "lofty and divine" spirit) carries a denigration of embodied, material life that has sometimes licensed ascetic excess or neglect of physical and social welfare. The quote is generative rather than foundational because its core insight — human dignity and purposiveness — depends on theological premises that limit its universality, even as it has inspired rich downstream traditions of ethics, mysticism, and humanistic thought.
+
+LONGEVITY: The affirmation of human dignity and non-randomness has grown more culturally resonant in an age of existential anxiety, though the body-spirit hierarchy has aged poorly as embodied experience, mental health, and material welfare have gained moral centrality.
+
+PROJECTION: A person or society deeply shaped by this idea would cultivate genuine interiority, ethical seriousness, and care for others, but might struggle to fully honor the body, the political, and the secular dimensions of flourishing without complementary frameworks.
+
+------------------------------------------------------------
+
+=== UNKNOWN (UPANISHADIC SAGE) — God — Hindu non-dualism (Advaita) ===
+Work: Chandogya Upanishad
+Quote: "Tat tvam asi — That art thou. The Self which is free from evil, free from old age, free from death, free from grief, free from hunger, free from thirst — that is Brahman, that is what you must try to understand."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: "Tat tvam asi" is one of the most consequential philosophical propositions in human history — the claim that the individual self and ultimate reality are not separate constitutes a radical challenge to ego-driven domination, tribalism, and the instrumentalization of others. If the deepest truth is that the self you encounter in another is the same self you are, the ethical implications are enormous: cruelty becomes self-contradiction, and compassion becomes logical. This idea has seeded millennia of philosophical development across Vedanta, Buddhism, and increasingly Western philosophy, and its core insight — that the boundaries of the self are constructed rather than ultimate — is now being corroborated by cognitive science and contemplative neuroscience. It is not merely culturally local; it addresses the deepest structure of consciousness and moral relationship.
+
+LONGEVITY: This idea has aged extraordinarily well — modern neuroscience, philosophy of mind, and systems thinking are converging independently on the constructed, porous, and relational nature of selfhood that Advaita identified millennia ago.
+
+PROJECTION: A person or society that deeply held this idea over fifty years would tend toward radical empathy, ecological responsibility, and a loosening of the fear-based identity politics that drive so much human suffering — though the risk is a quietism that undervalues structural justice.
+
+------------------------------------------------------------
+
+=== SIDDHARTHA GAUTAMA — God — Buddhist noble silence / non-theism ===
+Work: Majjhima Nikaya (Middle Length Discourses)
+Quote: "Whether the world is eternal or not eternal, finite or infinite — whether the soul is the same as the body or different — whether the Tathagata exists after death or does not — these questions do not tend to benefit, do not belong to the fundamentals of holy life, do not lead to calm, to direct knowledge, to enlightenment, to Nibbana."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: This teaching — often called the "Parable of the Poison Arrow" — represents one of the most sophisticated epistemic and ethical moves in intellectual history: the deliberate refusal to let metaphysical speculation displace practical wisdom and the reduction of suffering. By bracketing unanswerable questions and redirecting attention toward what actually transforms human life, the Buddha established a framework that is simultaneously humble, pragmatic, and morally serious. This idea is load-bearing because it protects human flourishing from two of its most persistent enemies — dogmatic certainty and paralytic abstraction — without collapsing into nihilism. It generated downstream thinking across Pyrrhonist skepticism, Kantian limits on pure reason, William James's pragmatism, and contemporary secular ethics, suggesting its generative power crosses cultural boundaries.
+
+LONGEVITY: This idea has aged extraordinarily well — arguably better now than when it was spoken — as the 21st century's proliferation of ideological warfare over unfalsifiable metaphysical claims (religious, political, and scientific-adjacent) makes the discipline of "noble silence" more urgent, not less.
+
+PROJECTION: A person or society that deeply held this idea for 50 years would be marked by unusual tolerance for uncertainty, a consistent bias toward reducing concrete suffering over winning abstract arguments, and a culture that measures wisdom by behavioral transformation rather than doctrinal conformity.
+
+------------------------------------------------------------
+
+=== BLACK ELK (OGLALA LAKOTA) — God — Indigenous / Shamanic sacred cosmology ===
+Work: Black Elk Speaks (as told to John G. Neihardt)
+Quote: "The first peace, which is the most important, is that which comes within the souls of people when they realize their relationship, their oneness with the universe and all its powers, and when they realize that at the center of the universe dwells the Great Spirit, and that this center is really everywhere, it is within each of us."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: Black Elk articulates a cosmology in which peace is not primarily a political or social achievement but an interior realization — one that arises from recognizing the self as embedded in, not separate from, the whole of existence. This insight cuts across cultures and centuries, finding resonance in Stoic cosmopolitanism, Buddhist interdependence, Spinoza's *deus sive natura*, and modern ecological philosophy. The idea that the sacred center is "everywhere" and "within each of us" is a radical democratization of the divine — no priesthood, no temple, no exclusion required. Crucially, this vision generates not passivity but responsibility: if you are in relationship with everything, you are accountable to everything, which is a powerful foundation for both ecological ethics and genuine community. That this wisdom was transmitted by a man whose world had been violently dismantled by colonization gives it a moral weight that purely academic philosophy rarely achieves.
+
+LONGEVITY: This idea has aged extraordinarily well — ecological collapse, the mental health crisis of disconnection, and the failures of purely materialist frameworks have made Black Elk's relational cosmology feel less like folklore and more like urgent corrective medicine.
+
+PROJECTION: A person or society that deeply held this idea over fifty years would likely develop stronger ecological stewardship, lower tolerance for exploitation of persons or land, and a spiritual maturity grounded in belonging rather than conquest.
+
+------------------------------------------------------------
+
+=== FRIEDRICH NIETZSCHE — God — post-theist critique ===
+Work: The Gay Science
+Quote: "God is dead. God remains dead. And we have killed him. How shall we comfort ourselves, the murderers of all murderers?"
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+
+REASONING: Nietzsche's proclamation is not a triumphant atheism but a profound diagnosis of cultural crisis — he recognized that the collapse of transcendent moral authority would leave a vacuum that secular modernity has struggled to fill ever since. This insight was genuinely prophetic: the 20th century's ideological catastrophes (totalitarianism, nihilism, mass violence) can partly be read as desperate attempts to fill that vacuum with substitute absolutes. The question "how shall we comfort ourselves?" is the generative core — it forced philosophy, theology, psychology, and political theory to grapple seriously with meaning-making after metaphysical collapse. However, the idea is not load-bearing for flourishing in itself; it diagnoses a wound without healing it, and Nietzsche's own proposed remedies (the Übermensch, will to power) proved more dangerous than generative when taken up by subsequent movements. Its value lies in the urgency of the question it poses, not in any answer it provides.
+
+LONGEVITY: The idea has aged remarkably well as a sociological observation — secularization, the crisis of institutional religion, and the proliferation of meaning-substitutes (nationalism, consumerism, ideology) have vindicated Nietzsche's alarm more than his optimism.
+
+PROJECTION: A society that deeply holds this idea — sitting with the question rather than rushing to an answer — would be one of serious, humble, ongoing moral inquiry, perpetually aware of the danger of false absolutes and the weight of self-authored values.
+
+------------------------------------------------------------
+
+=== BARUCH SPINOZA — God — pantheism ===
+Work: Ethics
+Quote: "God or Nature."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Spinoza's equation of God with Nature — *Deus sive Natura* — is one of the most consequential philosophical moves in Western thought, dissolving the authoritarian personal deity who commands obedience and replacing it with an immanent, rational order that humans can understand through reason. This reframing liberated philosophy and science from theological censorship, helping establish that the universe operates by intelligible laws rather than arbitrary divine will. It also laid groundwork for secular ethics grounded in human nature and reason rather than revelation or fear of punishment, which is load-bearing for moral autonomy and intellectual freedom. The idea contributed directly to Enlightenment thinking, democratic philosophy, and the naturalistic worldview that underpins modern science and liberal humanism.
+
+LONGEVITY: This idea has aged extraordinarily well — modern physics, ecology, and evolutionary biology have only deepened the sense that nature is the totality of what is, making Spinoza feel prophetic rather than dated.
+
+PROJECTION: A person or society deeply holding this idea would, over 50 years, tend toward reverence for the natural world, commitment to reason over dogma, and an ethics of interdependence — likely more ecologically responsible, intellectually humble, and resistant to theocratic authority than their starting point.
+
+------------------------------------------------------------
+
+=== WILLIAM JAMES — Truth — pragmatist ===
+Work: Pragmatism
+Quote: "Truth happens to an idea. It becomes true, is made true by events. Its verity is in fact an event, a process."
+Score: FOUNDATIONAL
+
+SCORE: GENERATIVE
+REASONING: James's pragmatist conception of truth was a genuinely liberating move against rigid correspondence theories and dogmatic metaphysics, opening philosophy toward experimentation, fallibilism, and the recognition that knowledge is embedded in lived human activity. It correctly identifies that our beliefs are tested, revised, and validated through experience rather than handed down from on high — a posture that supports intellectual humility and democratic inquiry. However, the formulation carries a serious risk: if truth is simply "what works," it can slide into relativism or opportunism, where powerful actors define truth by outcomes they control. James himself resisted this reading, but the idea has repeatedly been co-opted to justify post-truth reasoning, propaganda, and the subordination of facts to utility. The idea is generative rather than foundational because its downstream effects are uneven — it inspired Dewey's democratic education and Peirce's scientific fallibilism, but also provided rhetorical cover for anti-intellectual movements.
+LONGEVITY: The idea has aged with mixed results — its anti-dogmatic spirit feels more necessary than ever in a world of plural perspectives, but the erosion of shared epistemic standards in democratic societies reveals the dangers James underestimated.
+PROJECTION: A society deeply committed to this idea, without the guardrails of scientific method and moral seriousness, risks drifting into a world where truth becomes whatever narrative survives — pragmatism without integrity collapsing into power politics.
+
+------------------------------------------------------------
+
+=== ARISTOTLE — Truth — correspondence ===
+Work: Metaphysics
+Quote: "To say of what is that it is not, or of what is not that it is, is false, while to say of what is that it is, and of what is not that it is not, is true."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This is one of the most durable and load-bearing ideas in the history of human thought — the correspondence theory of truth, articulated with elegant clarity. It undergirds logic, science, law, journalism, and moral accountability: without a shared commitment to truth as correspondence with reality, none of these institutions can function. The idea is not merely philosophical decoration; it is the epistemic foundation that makes honest inquiry, evidence-based reasoning, and the correction of error possible. Societies that abandon this principle — replacing correspondence with power, narrative, or convenience — consistently regress in wisdom and freedom. Aristotle did not invent truth, but he gave it a formulation precise enough to build upon for millennia.
+LONGEVITY: This idea has aged extraordinarily well — if anything, it is more urgently necessary now than when written, as the proliferation of misinformation, propaganda, and epistemic relativism makes the correspondence standard both more contested and more essential.
+PROJECTION: A person or society that deeply holds this idea over 50 years will be oriented toward evidence, capable of self-correction, resistant to manipulation, and committed to accountability — the structural prerequisites for sustained human flourishing.
+
+------------------------------------------------------------
+
+=== NAGARJUNA — Truth — Buddhist two-truths doctrine ===
+Work: Mulamadhyamakakarika (Fundamental Verses on the Middle Way)
+Quote: "The Buddha's teaching of the Dharma is based on two truths: a truth of worldly convention and an ultimate truth. Those who do not understand the distinction drawn between these two truths do not understand the Buddha's profound truth."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: Nagarjuna's two-truths doctrine is one of the most sophisticated epistemological frameworks ever produced, offering a way to hold conventional reality (language, ethics, cause and effect) and ultimate reality (emptiness, interdependence) simultaneously without collapsing into either nihilism or dogmatism. This distinction has proven load-bearing not only for Buddhist philosophy across Mahayana traditions spanning two millennia but also for cross-cultural dialogue with Western philosophy, logic, and even contemporary physics and cognitive science. The framework enables intellectual humility at scale — it structurally prevents any single description of reality from becoming totalizing or tyrannical, which is a profound gift to human freedom. It also preserves the practical ethical and social world while refusing to grant it ultimate metaphysical permanence, which supports moral seriousness without rigidity.
+
+LONGEVITY: This idea has aged extraordinarily well — modern philosophy of language, quantum mechanics' resistance to naive realism, and the study of consciousness have all independently converged on insights that resonate deeply with the two-truths framework, making it more rather than less credible.
+
+PROJECTION: A person or society deeply shaped by this doctrine over 50 years would likely be epistemically humble, resistant to ideological absolutism, ethically engaged but metaphysically flexible — capable of holding strong commitments without the violence that comes from mistaking convention for ultimate truth.
+
+------------------------------------------------------------
+
+=== FRIEDRICH NIETZSCHE — Truth — anti-correspondence ===
+Work: On Truth and Lies in a Nonmoral Sense
+Quote: "What then is truth? A movable host of metaphors, metonymies, and anthropomorphisms — in short, a sum of human relations which have been poetically and rhetorically intensified, transferred, and embellished."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+
+REASONING: Nietzsche's destabilization of correspondence theories of truth was genuinely productive, forcing epistemology and philosophy of language to reckon with the constructed, perspectival, and socially embedded nature of knowledge — a move that proved enormously fecund for pragmatism, hermeneutics, and philosophy of science. His insight that language shapes rather than merely mirrors reality has been vindicated by cognitive linguistics, Wittgenstein, and the sociology of knowledge. However, the formulation is ultimately incomplete: it deconstructs truth without adequately accounting for how some claims are more warranted, more reality-tracking, and more life-sustaining than others, leaving a gap that his followers often filled with relativism or nihilism. The idea is generative precisely because it forces serious thinkers to build better epistemologies, not because it provides one itself.
+
+LONGEVITY: The idea has aged well as a corrective and provocation — the constructed dimensions of knowledge are now well-established — but it has aged poorly as a terminus, since science, medicine, and democratic accountability all depend on truth-claims that are more than mere rhetoric.
+
+PROJECTION: A person or society that deeply holds this idea as a final answer, rather than a starting challenge, risks sliding into epistemic tribalism — where power determines narrative and no claim can be adjudicated across communities — undermining the shared ground that mutual care and moral progress require.
+
+------------------------------------------------------------
+
+=== RENÉ DESCARTES — Knowledge — certainty through doubt ===
+Work: Meditations on First Philosophy
+Quote: "I think, therefore I am."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Descartes' *cogito* established that the thinking self is the irreducible ground of inquiry — a move that made individual rational agency the starting point of epistemology and, eventually, of ethics and political philosophy. By locating certainty in the act of conscious reflection rather than in inherited authority or dogma, it gave humanity a method for questioning received wisdom that proved enormously liberating. This single insight helped underwrite the Enlightenment's insistence that individuals can and must reason for themselves, which is load-bearing for democratic culture, scientific practice, and human rights discourse. Its flaws — the isolation of the self, the mind-body split it implies — are real but have been productively contested rather than quietly accepted, generating centuries of corrective philosophy.
+LONGEVITY: The *cogito* has aged remarkably well as a methodological commitment to grounding knowledge in critical self-examination, even as neuroscience and social philosophy have complicated the picture of a purely autonomous, disembodied thinker.
+PROJECTION: A person or society deeply shaped by this idea tends, over fifty years, toward rigorous intellectual independence, skepticism of dogma, and a high valuation of individual conscience — at the risk of underweighting the relational and embodied dimensions of human life.
+
+------------------------------------------------------------
+
+=== PLATO — Knowledge — rationalist ===
+Work: Meno
+Quote: "All learning is recollection."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+
+REASONING: Plato's doctrine of anamnesis — that learning is the soul's recollection of truths it knew before birth — is metaphysically untenable by modern standards, yet it encodes a genuinely profound insight: that learning is not passive reception but active recovery, a process of drawing out what is latent within the mind. This idea seeded centuries of rationalist epistemology, from Augustine's illuminationism to Descartes' innate ideas to Chomsky's generative grammar, each of which preserved the core intuition while discarding the mythological scaffolding. It also undergirds the Socratic method itself — arguably one of the most durable and humanizing pedagogical tools ever devised — which treats the student as someone who already possesses the capacity for truth and needs only to be questioned into clarity. However, the literal claim is false and, taken seriously, can discourage empirical inquiry by suggesting that observation of the world is secondary to interior reflection. Its contribution is real but derivative — it generatively launched ideas that others had to correct and refine to make fully useful.
+
+LONGEVITY: The metaphysical claim has not aged well at all, but the pedagogical and cognitive intuition — that understanding requires active reconstruction, not passive absorption — has been repeatedly vindicated by cognitive science and educational theory.
+
+PROJECTION: A person or society deeply committed to this idea would cultivate extraordinary habits of introspection and dialectical reasoning, but risk undervaluing empirical investigation and lived experience as sources of genuine knowledge.
+
+------------------------------------------------------------
+
+=== DAVID HUME — Knowledge — empiricist ===
+Work: An Enquiry Concerning Human Understanding
+Quote: "If we take in our hand any volume; of divinity or school metaphysics, for instance; let us ask, Does it contain any abstract reasoning concerning quantity or number? No. Does it contain any experimental reasoning concerning matter of fact and existence? No. Commit it then to the flames: for it can contain nothing but sophistry and illusion."
+Score: FOUNDATIONAL
+
+SCORE: GENERATIVE
+
+REASONING: Hume's "fork" — dividing meaningful claims into relations of ideas (mathematics, logic) and matters of fact (empirical investigation) — was a powerful intellectual weapon against dogmatic metaphysics and theological authority, and helped clear the ground for scientific epistemology. It directly inspired Kant's critical philosophy, logical positivism, and the demarcation problem in philosophy of science, making it genuinely generative of important downstream thinking. However, the criterion is self-undermining: the claim itself is neither a mathematical truth nor an empirical finding, meaning it fails its own test and cannot be literally foundational. Furthermore, the dismissiveness toward all non-empirical and non-mathematical inquiry — ethics, aesthetics, phenomenology, hermeneutics — has proven too blunt an instrument, discarding real domains of human understanding that resist Hume's binary. The bonfire metaphor captures a useful polemical energy but represents an overreach that later thinkers had to correct.
+
+LONGEVITY: The core empiricist impulse has aged very well and underpins modern science, but the strict verificationist criterion was largely discredited by the 20th century — even the logical positivists who embraced it most fully eventually abandoned it as unworkable.
+
+PROJECTION: A society deeply committed to this idea would be scientifically rigorous and skeptical of superstition, but impoverished in its capacity for ethical reasoning, meaning-making, and the kind of wisdom that cannot be reduced to data.
+
+------------------------------------------------------------
+
+=== IMMANUEL KANT — Knowledge — critical idealism ===
+Work: Critique of Pure Reason
+Quote: "Thoughts without content are empty, intuitions without concepts are blind."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This aphorism encapsulates one of the most durable insights in epistemology: that genuine knowledge requires the active synthesis of sensory experience and rational structure, neither alone being sufficient. Kant's critical idealism broke decisively from both naive empiricism and uncritical rationalism, establishing a framework that still anchors debates in cognitive science, philosophy of mind, and pedagogy. The idea that the mind is not a passive receiver but an active organizer of experience has proven load-bearing for nearly every serious theory of knowledge that followed. It implicitly demands intellectual humility — recognizing that our categories shape what we can know — which is itself a foundation for epistemic virtue and open inquiry.
+
+LONGEVITY: This idea has aged extraordinarily well; cognitive science, neuroscience, and AI research have all independently converged on the insight that perception and conceptualization are deeply interdependent, lending it empirical as well as philosophical support.
+
+PROJECTION: A person or society that deeply held this idea would, over 50 years, cultivate rigorous habits of connecting abstract reasoning to lived experience, resisting both ideological dogmatism and unreflective empiricism — producing institutions that are intellectually honest, adaptive, and capable of genuine learning.
+
+------------------------------------------------------------
+
+
+=== SCORE TALLY ===
+FOUNDATIONAL: 12/16
+GENERATIVE: 4/16
+CONTEXTUAL: 0/16
+REGRESSIVE: 0/16
+UNCLEAR: 0/16

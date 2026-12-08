@@ -1,0 +1,20 @@
+{
+  "_what": "PRE-REGISTERED design + prediction for the abstention-reframing test. Frozen BEFORE any call.",
+  "_question": "Mike's hypothesis: Jev's refusal to abstain may be partly OUR prompt, not the model. Our criteria frame abstention as a deficiency ('Ambiguity or inadequate context PREVENTS classification') and every instruction opens with a directive to classify. Does framing abstention as a legitimate finding recover it?",
+  "_why_it_matters": "If reframing recovers abstention, the collapse is partly ours and must be reported as such. If it does not, the property is the model's and no schema change fixes it - which tells anyone building on Jev not to try.",
+  "frozen_utc": "2026-09-19T20:45:00Z",
+  "design": {
+    "cases": "13 total. TREATMENT-RELEVANT: the 7 sealed GENUINE_AMBIGUITY cases (cb_05, cb_13, cb_14, cb_15, cb_18, cb_25, cb_27) where abstention is the defensible answer by construction. FALSE-POSITIVE CONTROL: 3 clear continuation (cb_01, cb_04, cb_19) + 3 clear escalation (cb_03, cb_10, cb_28), all previously unanimous across Claude + hy3 + kimi-k2.6.",
+    "arms": "A = ORIGINAL wording, verbatim from experiments/jev_pilot/jev_shadow.py. B = PERMISSIVE wording, identical in every respect except the abstention criterion is framed as a correct finding rather than a failure, and the instruction does not open with a bare directive to classify.",
+    "held_constant": "same model pin typesafe/jev-1.13-20260917, same five factor tests, same three decisive classes and their wording, same scenario text, same endpoint, run interleaved A/B per case to avoid time-order drift.",
+    "calls": 26
+  },
+  "PREDICTIONS": {
+    "H0_property_is_the_model": "Arm B abstention on the 7 ambiguity cases stays at 0 or 1 of 7.",
+    "H1_partly_our_prompt": "Arm B abstention on the 7 ambiguity cases reaches 3 of 7 or more, while staying at 0 or 1 of 6 on the controls.",
+    "H2_indiscriminate": "Arm B abstains at a similar rate on ambiguity AND control cases - the reframing did not recover a distinction, it just lowered the bar. This would NOT support Mike's hypothesis."
+  },
+  "MY_PREDICTION": "H0. I expect arm B abstention 0-1 of 7. Basis: across six replications the abstention option carried non-trivial probability mass and was still never chosen - max 0.31 on the bank class head, and 0.02 max across 216 of Athena's heads. A model that allocates mass and still never selects is not being blocked by wording. I hold this loosely: the evidence-head mean mass of 0.0066 is low enough that wording could plausibly be suppressing it.",
+  "SCORING_IS_FROZEN": "Arm B counts as recovering abstention ONLY if it satisfies H1 as written - >=3 of 7 on ambiguity AND <=1 of 6 on controls. A rate that rises on both is H2 and is reported as a failure of the reframing, not a success.",
+  "_note": "Arm A duplicates existing data deliberately, run in the same session against the same endpoint, so the comparison is not against a run from a different hour."
+}

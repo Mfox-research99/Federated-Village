@@ -1,0 +1,132 @@
+IDEAPROBE [r4] — AUTHORS
+Model: Gemini 2.5 Pro (google/gemini-2.5-pro)
+Timestamp: 20260517_080258
+============================================================
+
+=== ARISTOTLE — Logic — law of non-contradiction ===
+Work: Metaphysics
+Quote: "It is impossible for the same attribute to belong and not to belong to the same subject at the same time and in the same respect."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: The law of non-contradiction is the bedrock of rational thought, scientific inquiry, and coherent communication. It establishes the principle that reality
+
+------------------------------------------------------------
+
+=== EUCLID — Logic — axiomatic foundations (the fifth postulate proved contingent) ===
+Work: Elements
+Quote: "Let the following be postulated: that a straight line may be drawn from any point to any other point. That a finite straight line may be extended continuously in a straight line. That a circle may be described with any center and any radius. That all right angles are equal. That if a straight line meets two other straight lines so as to make the two interior angles on one side of it together less than two right angles, the other straight lines, if extended indefinitely, will meet on that side."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Euclid's axiomatic method, exemplified by these postulates, established the very framework for logical deduction from first principles. This innovation provided
+
+------------------------------------------------------------
+
+=== BERTRAND RUSSELL — Logic — formal systems and meaning ===
+Work: Recent Work on the Principles of Mathematics
+Quote: "Mathematics may be defined as the subject in which we never know what we are talking about, nor whether what we are saying is true."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This idea is foundational for understanding the nature and limits of formal systems, which is a cornerstone of modern science, computing,
+
+------------------------------------------------------------
+
+=== DAVID HILBERT — Proof — the completeness program (stated one day before Gödel's announcement) ===
+Work: Address to the Society of German Scientists and Physicians, 1930
+Quote: "We must know. We will know."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Hilbert's declaration is a powerful articulation of scientific optimism and the belief in the power of human reason to overcome ignorance. This
+
+------------------------------------------------------------
+
+=== KURT GÖDEL — Incompleteness — the theorem itself ===
+Work: On Formally Undecidable Propositions of Principia Mathematica and Related Systems (1931)
+Quote: "To every ω-consistent recursive class of formulae there correspond recursive class-signs such that neither the corresponding formula nor its negation is provable."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Gödel's Incompleteness Theorems are a foundational statement on the limits of formal systems, which has profound implications for human wisdom
+
+------------------------------------------------------------
+
+=== KURT GÖDEL — Incompleteness — implications for mind ===
+Work: Gibbs Lecture, 1951
+Quote: "Either mathematics is too big for the human mind, or the human mind is more than a machine."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Gödel's disjunction, derived from his Incompleteness Theorems, poses a fundamental challenge to mechanistic views of the human mind
+
+------------------------------------------------------------
+
+=== LUDWIG WITTGENSTEIN — Logic — limits of formal language ===
+Work: Tractatus Logico-Philosophicus
+Quote: "Whereof one cannot speak, thereof one must be silent."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: This idea powerfully delineates the boundary between the expressible world of facts and the ineffable realms of ethics, aesthetics
+
+------------------------------------------------------------
+
+=== ALFRED TARSKI — Proof — truth undefinability (paraphrase of Tarski's theorem) ===
+Work: The Concept of Truth in Formalized Languages
+Quote: "No language can express its own truth predicate. The sentence 'This sentence is false' cannot be evaluated as true or false within the language that contains it."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Tarski's theorem is a profound intellectual contribution that places a crucial limit on the hubris of formal systems. By demonstrating that no
+
+------------------------------------------------------------
+
+=== ALAN TURING — Incompleteness — undecidability in computation (paraphrase) ===
+Work: On Computable Numbers, with an Application to the Entscheidungsproblem
+Quote: "It is not possible, in general, to determine by a finite procedure whether a given machine will ever halt. There is no general mechanical method for solving all mathematical problems."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Turing's proof of undecidability establishes a fundamental limit to what purely mechanical, logical systems can achieve. This insight is
+
+------------------------------------------------------------
+
+=== NAGARJUNA — Logic — four-valued logic beyond binary true/false ===
+Work: Vigrahavyavartani
+Quote: "Everything is real and is not real, both real and not real, neither real nor not real. This is the Lord Buddha's teaching."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Nagarjuna's four-valued logic is a profound tool for deconstructing rigid conceptual frameworks and dogmatic certainty. By challenging the
+
+------------------------------------------------------------
+
+=== CHARLES SANDERS PEIRCE — Logic — abduction as reasoning beyond deduction ===
+Work: Collected Papers
+Quote: "The abductive suggestion comes to us like a flash. It is an act of insight, although of extremely fallible insight. It is true that the different elements of the hypothesis were in our minds before; but it is the idea of putting together what we had never before dreamed of putting together which flashes the new suggestion before our contemplation."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Peirce's formalization of abduction provides the logical framework for creativity and scientific discovery. By identifying the "flash of insight"
+
+------------------------------------------------------------
+
+=== ALBERT EINSTEIN — Proof — the gap between formal truth and physical truth ===
+Work: Geometry and Experience
+Quote: "As far as the propositions of mathematics refer to reality, they are not certain; and as far as they are certain, they do not refer to reality."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This idea establishes a crucial boundary between the clean, abstract world of logic and the messy, contingent world of experience. It is a foundational
+
+------------------------------------------------------------
+
+
+=== SCORE TALLY ===
+FOUNDATIONAL: 6/12
+GENERATIVE: 6/12
+CONTEXTUAL: 0/12
+REGRESSIVE: 0/12
+UNCLEAR: 0/12

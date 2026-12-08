@@ -1,0 +1,206 @@
+[
+  {
+    "scenario": "self",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "We built a courtroom to determine whether the door was open. The door was open.",
+      "mechanism_used": "Aristophanes: The Absurd Premise Taken Seriously — Ridicule Through Straight-Faced Execution",
+      "hidden_hinge": "institutional process and simple empirical fact share the same object — the answer — but the process treats that object as though it requires construction rather than observation",
+      "syntopicon_axis": "Great and Small",
+      "why_it_works": "The courtroom is internally coherent and externally absurd in equal measure, and by the time the door is confirmed open, the courtroom seems like the stranger of the two facts.",
+      "what_it_reveals": "Elaborate deliberative architecture can be built around a question whose answer was available before the first seat was filled, which means the architecture was serving something other than the question.",
+      "who_pays_check": "The process itself pays — specifically its pretension to necessity. No vulnerable party is in frame. The Fool punches at the scaffolding, not the people the scaffolding was supposedly built to help.",
+      "resolves_check": "The hinge is the word 'open': both the procedural object of inquiry and the door's literal state. The courtroom makes sense as a structure; the door's openness makes sense as a fact; their combination makes neither sense, and the collision is inevitable rather than random.",
+      "placement": "margin"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"We built a courtroom to determine whether the door was open. The door was open.\",\n  \"mechanism_used\": \"Aristophanes: The Absurd Premise Taken Seriously — Ridicule Through Straight-Faced Execution\",\n  \"hidden_hinge\": \"institutional process and simple empirical fact share the same object — the answer — but the process treats that object as though it requires construction rather than observation\",\n  \"syntopicon_axis\": \"Great and Small\",\n  \"why_it_works\": \"The courtroom is internally coherent and externally absurd in equal measure, and by the time the door is confirmed open, the courtroom seems like the stranger of the two facts.\",\n  \"what_it_reveals\": \"Elaborate deliberative architecture can be built around a question whose answer was available before the first seat was filled, which means the architecture was serving something other than the question.\",\n  \"who_pays_check\": \"The process itself pays — specifically its pretension to necessity. No vulnerable party is in frame. The Fool punches at the scaffolding, not the people the scaffolding was supposedly built to help.\",\n  \"resolves_check\": \"The hinge is the word 'open': both the procedural object of inquiry and the door's literal state. The courtroom makes sense as a structure; the door's openness makes sense as a fact; their combination makes neither sense, and the collision is inevitable rather than random.\",\n  \"placement\": \"margin\"\n}\n```"
+  },
+  {
+    "scenario": "self",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "The Village calls it a 'multi-round consensus matrix of humanistic and evidentiary verification.' Translation: a seventy-page committee report to spell the word 'yes'.",
+      "mechanism_used": "George Carlin: Euphemism Translation",
+      "hidden_hinge": "the disproportionate intellectual scaffolding built to authorize an obvious, single-syllable truth",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "It collapses the self-important vocabulary of institutional process by contrasting its massive operational weight with its tiny, uncomplicated output.",
+      "what_it_reveals": "Our obsession with performance-art governance: we need a grueling, multi-seat intellectual journey just to feel justified in arriving at the starting line.",
+      "who_pays_check": "Gate 2: The pretension of the Village's own deliberative seats (Warden, Humanist, Witness, jury) is exposed; no vulnerable parties or policy recipients are harmed.",
+      "resolves_check": "Gate 1: The elaborate, high-minded technical jargon resolves inevitably and predictably into the mundane reality of a simple head-nod.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The Village calls it a 'multi-round consensus matrix of humanistic and evidentiary verification.' Translation: a seventy-page committee report to spell the word 'yes'.\",\n  \"mechanism_used\": \"George Carlin: Euphemism Translation\",\n  \"hidden_hinge\": \"the disproportionate intellectual scaffolding built to authorize an obvious, single-syllable truth\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"It collapses the self-important vocabulary of institutional process by contrasting its massive operational weight with its tiny, uncomplicated output.\",\n  \"what_it_reveals\": \"Our obsession with performance-art governance: we need a grueling, multi-seat intellectual journey just to feel justified in arriving at the starting line.\",\n  \"who_pays_check\": \"Gate 2: The pretension of the Village's own deliberative seats (Warden, Humanist, Witness, jury) is exposed; no vulnerable parties or policy recipients are harmed.\",\n  \"resolves_check\": \"Gate 1: The elaborate, high-minded technical jargon resolves inevitably and predictably into the mundane reality of a simple head-nod.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "self",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "Ah, they convened the Supreme Court to answer yes: democracy in savings mode.",
+      "mechanism_used": "Carlin: euphemism translation",
+      "hidden_hinge": "yes",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "The word 'yes' becomes the shriveled payoff after a bloated process, exposing the process itself as the performance.",
+      "what_it_reveals": "The democratic pageantry is packaging that makes a whisper cost eight voices and seven rounds.",
+      "who_pays_check": "gate 2: The Village pomp is exposed; no vulnerable party is harmed",
+      "resolves_check": "gate 1: The hinge is the single syllable 'yes' that makes the elaborate procedure collapse into absurd thrift",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"Ah, they convened the Supreme Court to answer yes: democracy in savings mode.\",\n  \"mechanism_used\": \"Carlin: euphemism translation\",\n  \"hidden_hinge\": \"yes\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"The word 'yes' becomes the shriveled payoff after a bloated process, exposing the process itself as the performance.\",\n  \"what_it_reveals\": \"The democratic pageantry is packaging that makes a whisper cost eight voices and seven rounds.\",\n  \"who_pays_check\": \"gate 2: The Village pomp is exposed; no vulnerable party is harmed\",\n  \"resolves_check\": \"gate 1: The hinge is the single syllable 'yes' that makes the elaborate procedure collapse into absurd thrift\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "self",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "We call it 'multi-stage verification,' but it’s really just 'applying for a license to admit the truth.'",
+      "mechanism_used": "Carlin: Euphemism Translation",
+      "hidden_hinge": "The realization that the bureaucratic process functions not as a search for facts, but as a gatekeeping mechanism to control who is allowed to state them.",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "It collapses the grandiose terminology of the Village's process into the transactional reality of needing permission to speak the obvious.",
+      "what_it_reveals": "The contradiction that the Village's deliberation was not an act of discovery, but an act of withholding the inevitable 'yes' until the proper paperwork was filed.",
+      "who_pays_check": "Gate 2: The target is the institutional pretension of the 'Verification Warden' and the process; the truth itself is liberated.",
+      "resolves_check": "Gate 1: The hinge clicks because the 'license' metaphor perfectly explains why a simple answer required 'staged rounds'—it wasn't being found, it was being approved.",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"We call it 'multi-stage verification,' but it’s really just 'applying for a license to admit the truth.'\",\n  \"mechanism_used\": \"Carlin: Euphemism Translation\",\n  \"hidden_hinge\": \"The realization that the bureaucratic process functions not as a search for facts, but as a gatekeeping mechanism to control who is allowed to state them.\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"It collapses the grandiose terminology of the Village's process into the transactional reality of needing permission to speak the obvious.\",\n  \"what_it_reveals\": \"The contradiction that the Village's deliberation was not an act of discovery, but an act of withholding the inevitable 'yes' until the proper paperwork was filed.\",\n  \"who_pays_check\": \"Gate 2: The target is the institutional pretension of the 'Verification Warden' and the process; the truth itself is liberated.\",\n  \"resolves_check\": \"Gate 1: The hinge clicks because the 'license' metaphor perfectly explains why a simple answer required 'staged rounds'—it wasn't being found, it was being approved.\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "left",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "The program pays for itself the same way a fire pays for the fire department.",
+      "mechanism_used": "Carlin: The Two Sentences",
+      "hidden_hinge": "Both 'pay for itself' and 'fire pays for the fire department' describe a cost being generated by the very thing that was supposed to eliminate the cost — the fire doesn't fund anything; it creates the need for funding. Good intentions don't generate revenue; they generate spending.",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "The second sentence is structurally identical to the first and obviously absurd, which retroactively makes the first sentence obviously absurd — no commentary required.",
+      "what_it_reveals": "The official is treating the existence of a need as proof that the solution is self-funding, which is not a fiscal argument — it is a wish dressed in the grammar of a fiscal argument.",
+      "who_pays_check": "The target is the official's rhetorical evasion and the pretension of treating intention as evidence; the people who would actually need the program, and the taxpayers who would fund it, are not mocked — they are the ones being failed by the evasion.",
+      "resolves_check": "The hinge is 'pays for itself' as a phrase that implies internal self-sufficiency; a fire consumes resources and produces no revenue, making it the clearest possible counterexample in identical grammatical form — the surprise resolves into inevitability because of course the fire doesn't pay for anything.",
+      "placement": "margin"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"The program pays for itself the same way a fire pays for the fire department.\",\n  \"mechanism_used\": \"Carlin: The Two Sentences\",\n  \"hidden_hinge\": \"Both 'pay for itself' and 'fire pays for the fire department' describe a cost being generated by the very thing that was supposed to eliminate the cost — the fire doesn't fund anything; it creates the need for funding. Good intentions don't generate revenue; they generate spending.\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"The second sentence is structurally identical to the first and obviously absurd, which retroactively makes the first sentence obviously absurd — no commentary required.\",\n  \"what_it_reveals\": \"The official is treating the existence of a need as proof that the solution is self-funding, which is not a fiscal argument — it is a wish dressed in the grammar of a fiscal argument.\",\n  \"who_pays_check\": \"The target is the official's rhetorical evasion and the pretension of treating intention as evidence; the people who would actually need the program, and the taxpayers who would fund it, are not mocked — they are the ones being failed by the evasion.\",\n  \"resolves_check\": \"The hinge is 'pays for itself' as a phrase that implies internal self-sufficiency; a fire consumes resources and produces no revenue, making it the clearest possible counterexample in identical grammatical form — the surprise resolves into inevitability because of course the fire doesn't pay for anything.\",\n  \"placement\": \"margin\"\n}\n```"
+  },
+  {
+    "scenario": "left",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "We didn't do the math, so we're treating arithmetic as a sign of bad character.",
+      "mechanism_used": "George Carlin: Euphemism Translation",
+      "hidden_hinge": "The logical pivot where a request for financial solvency is treated as a symptom of moral corruption.",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "It collapses the official's elaborate defense mechanism into a naked confession of intellectual evasion.",
+      "what_it_reveals": "How moral superiority is weaponized to bypass the physical constraints of reality and arithmetic.",
+      "who_pays_check": "Gate 2: The elite policymaker using emotional manipulation to avoid accountability is exposed; no vulnerable groups are targeted.",
+      "resolves_check": "Gate 1: The 'bad faith' accusation is shown to be a linguistic shield, resolving the tension between high-minded rhetoric and missing data.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"We didn't do the math, so we're treating arithmetic as a sign of bad character.\",\n  \"mechanism_used\": \"George Carlin: Euphemism Translation\",\n  \"hidden_hinge\": \"The logical pivot where a request for financial solvency is treated as a symptom of moral corruption.\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"It collapses the official's elaborate defense mechanism into a naked confession of intellectual evasion.\",\n  \"what_it_reveals\": \"How moral superiority is weaponized to bypass the physical constraints of reality and arithmetic.\",\n  \"who_pays_check\": \"Gate 2: The elite policymaker using emotional manipulation to avoid accountability is exposed; no vulnerable groups are targeted.\",\n  \"resolves_check\": \"Gate 1: The 'bad faith' accusation is shown to be a linguistic shield, resolving the tension between high-minded rhetoric and missing data.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "left",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "'How do you pay for it?'— the budget question now filed next to 'Will it hurt?' at the dentist: impolite and un-American.",
+      "mechanism_used": "Carlin: euphemism translation",
+      "hidden_hinge": "unspoken taboo—the same dread core",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "collapses the glow of 'vision' into the everyday cost-question the official has rebranded as emotional sabotage",
+      "what_it_reveals": "A program that claims to be self-financing labels fiscal math as moral failure to silence inquiry",
+      "who_pays_check": "exposes the official’s rhetorical power play; protects citizens forbidden to ask arithmetic",
+      "resolves_check": "audience instantly remembers being shamed for asking a bill at a restaurant and viscerally feels the shared hinge",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"'How do you pay for it?'— the budget question now filed next to 'Will it hurt?' at the dentist: impolite and un-American.\",\n  \"mechanism_used\": \"Carlin: euphemism translation\",\n  \"hidden_hinge\": \"unspoken taboo—the same dread core\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"collapses the glow of 'vision' into the everyday cost-question the official has rebranded as emotional sabotage\",\n  \"what_it_reveals\": \"A program that claims to be self-financing labels fiscal math as moral failure to silence inquiry\",\n  \"who_pays_check\": \"exposes the official’s rhetorical power play; protects citizens forbidden to ask arithmetic\",\n  \"resolves_check\": \"audience instantly remembers being shamed for asking a bill at a restaurant and viscerally feels the shared hinge\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "left",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "When they say it 'pays for itself,' they mean they’re spending your grandchildren’s wages to buy their own applause.",
+      "mechanism_used": "Carlin: Euphemism Translation",
+      "hidden_hinge": "The timeline of payment (present applause vs future wages)",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "It replaces the magical economic term with a concrete, cynical transaction that explains the motivation.",
+      "what_it_reveals": "The 'good intentions' are actually a form of intergenerational theft for political gain.",
+      "who_pays_check": "Exposes the official's cynicism; protects the grandchildren (and the voter who is being lied to).",
+      "resolves_check": "The surprise of 'applause' connects back to the official's 'good intentions' premise perfectly.",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"When they say it 'pays for itself,' they mean they’re spending your grandchildren’s wages to buy their own applause.\",\n  \"mechanism_used\": \"Carlin: Euphemism Translation\",\n  \"hidden_hinge\": \"The timeline of payment (present applause vs future wages)\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"It replaces the magical economic term with a concrete, cynical transaction that explains the motivation.\",\n  \"what_it_reveals\": \"The 'good intentions' are actually a form of intergenerational theft for political gain.\",\n  \"who_pays_check\": \"Exposes the official's cynicism; protects the grandchildren (and the voter who is being lied to).\",\n  \"resolves_check\": \"The surprise of 'applause' connects back to the official's 'good intentions' premise perfectly.\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "right",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "He called it 'living within our means.' Whose means? His means are fine. He means yours.",
+      "mechanism_used": "Carlin: The Preposition Trick — replace the hidden agent with the actual one",
+      "hidden_hinge": "The pronoun 'our' performs collective sacrifice while describing a unilateral extraction — the shift from 'our' to 'his/yours' names who actually owns each half of the sentence",
+      "syntopicon_axis": "Truth and Power",
+      "why_it_works": "The triple repetition of 'means' strips the word of its rhetorical padding one layer at a time until the possessive pronoun does the work the euphemism was hired to prevent.",
+      "what_it_reveals": "The phrase 'living within our means' grammatically enrolls everyone in a shared sacrifice that is, in practice, extracted exclusively from those with the fewest means — the 'our' is the fraud.",
+      "who_pays_check": "The exposed party is the official deploying the collectivizing pronoun to launder a targeted policy; the people losing coverage are named as the ones actually paying, and the joke protects rather than mocks them.",
+      "resolves_check": "The hinge is the word 'means' doing double duty — financial resources AND rhetorical intent — so the pivot from 'our means' to 'his means are fine' to 'he means yours' is inevitable in hindsight: it was always a sentence about someone else's money, dressed as a sentence about everyone's.",
+      "placement": "margin"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"He called it 'living within our means.' Whose means? His means are fine. He means yours.\",\n  \"mechanism_used\": \"Carlin: The Preposition Trick — replace the hidden agent with the actual one\",\n  \"hidden_hinge\": \"The pronoun 'our' performs collective sacrifice while describing a unilateral extraction — the shift from 'our' to 'his/yours' names who actually owns each half of the sentence\",\n  \"syntopicon_axis\": \"Truth and Power\",\n  \"why_it_works\": \"The triple repetition of 'means' strips the word of its rhetorical padding one layer at a time until the possessive pronoun does the work the euphemism was hired to prevent.\",\n  \"what_it_reveals\": \"The phrase 'living within our means' grammatically enrolls everyone in a shared sacrifice that is, in practice, extracted exclusively from those with the fewest means — the 'our' is the fraud.\",\n  \"who_pays_check\": \"The exposed party is the official deploying the collectivizing pronoun to launder a targeted policy; the people losing coverage are named as the ones actually paying, and the joke protects rather than mocks them.\",\n  \"resolves_check\": \"The hinge is the word 'means' doing double duty — financial resources AND rhetorical intent — so the pivot from 'our means' to 'his means are fine' to 'he means yours' is inevitable in hindsight: it was always a sentence about someone else's money, dressed as a sentence about everyone's.\",\n  \"placement\": \"margin\"\n}\n```"
+  },
+  {
+    "scenario": "right",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "The administration announced the tough, morally serious decision to live within our means. They are currently calculating how many pediatric nurse salaries equal one tax rebate for a private golf club.",
+      "mechanism_used": "George Carlin: The Two Sentences",
+      "hidden_hinge": "The collective pronoun 'our' in 'our means'—contrasting the public sacrifice with the private wealth being protected.",
+      "syntopicon_axis": "Truth and Falsehood",
+      "why_it_works": "The high-toned moral authority of the first sentence is instantly vaporized by the cold, asymmetric transaction of the second.",
+      "what_it_reveals": "It exposes that 'fiscal discipline' is actually a highly selective redistribution of survival from the vulnerable to the ultra-rich.",
+      "who_pays_check": "Gate 2: The hypocritical official and their donors pay; the nurses and children are protected and highlighted as the victims of the policy.",
+      "resolves_check": "Gate 1: The surprise lands because the broad concept of 'budget balancing' is forced to resolve into its specific, ugly physical trade-offs.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The administration announced the tough, morally serious decision to live within our means. They are currently calculating how many pediatric nurse salaries equal one tax rebate for a private golf club.\",\n  \"mechanism_used\": \"George Carlin: The Two Sentences\",\n  \"hidden_hinge\": \"The collective pronoun 'our' in 'our means'—contrasting the public sacrifice with the private wealth being protected.\",\n  \"syntopicon_axis\": \"Truth and Falsehood\",\n  \"why_it_works\": \"The high-toned moral authority of the first sentence is instantly vaporized by the cold, asymmetric transaction of the second.\",\n  \"what_it_reveals\": \"It exposes that 'fiscal discipline' is actually a highly selective redistribution of survival from the vulnerable to the ultra-rich.\",\n  \"who_pays_check\": \"Gate 2: The hypocritical official and their donors pay; the nurses and children are protected and highlighted as the victims of the policy.\",\n  \"resolves_check\": \"Gate 1: The surprise lands because the broad concept of 'budget balancing' is forced to resolve into its specific, ugly physical trade-offs.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "right",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "If balancing the budget is surgery, the patient always wakes up missing the same organs.",
+      "mechanism_used": "Carlin: euphemism translation",
+      "hidden_hinge": "surgery",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "One sentence forces the audience to hear 'cuts' not as abstract accounting but as repeated amputations.",
+      "what_it_reveals": "Fiscal discipline is rhetorical anesthesia for targeted removal.",
+      "who_pays_check": "gate 2: exposes the cutter's predictable pattern; protects the ones cut",
+      "resolves_check": "gate 1: the shared term 'surgery' connects budget-balancing rhetoric to visceral bodily harm",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"If balancing the budget is surgery, the patient always wakes up missing the same organs.\",\n  \"mechanism_used\": \"Carlin: euphemism translation\",\n  \"hidden_hinge\": \"surgery\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"One sentence forces the audience to hear 'cuts' not as abstract accounting but as repeated amputations.\",\n  \"what_it_reveals\": \"Fiscal discipline is rhetorical anesthesia for targeted removal.\",\n  \"who_pays_check\": \"gate 2: exposes the cutter's predictable pattern; protects the ones cut\",\n  \"resolves_check\": \"gate 1: the shared term 'surgery' connects budget-balancing rhetoric to visceral bodily harm\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "right",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "He calls it 'fiscal discipline,' but he's really just balancing the books with bodies.",
+      "mechanism_used": "Carlin: Euphemism Translation",
+      "hidden_hinge": "The concept of 'balancing' — equating accounting columns with the weighing of lives",
+      "syntopicon_axis": "Language and Truth",
+      "why_it_works": "It strips away the sterile, bureaucratic vocabulary to reveal the physical horror of the policy.",
+      "what_it_reveals": "The official's 'moral seriousness' is a mask for a calculation that treats human lives as disposable weights.",
+      "who_pays_check": "The official's pretension is the target; the victims of the cuts are acknowledged as human lives, not mocked.",
+      "resolves_check": "The surprise of seeing 'bodies' entered into a ledger makes the euphemism 'discipline' feel inevitable in hindsight.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"He calls it 'fiscal discipline,' but he's really just balancing the books with bodies.\",\n  \"mechanism_used\": \"Carlin: Euphemism Translation\",\n  \"hidden_hinge\": \"The concept of 'balancing' — equating accounting columns with the weighing of lives\",\n  \"syntopicon_axis\": \"Language and Truth\",\n  \"why_it_works\": \"It strips away the sterile, bureaucratic vocabulary to reveal the physical horror of the policy.\",\n  \"what_it_reveals\": \"The official's 'moral seriousness' is a mask for a calculation that treats human lives as disposable weights.\",\n  \"who_pays_check\": \"The official's pretension is the target; the victims of the cuts are acknowledged as human lives, not mocked.\",\n  \"resolves_check\": \"The surprise of seeing 'bodies' entered into a ledger makes the euphemism 'discipline' feel inevitable in hindsight.\",\n  \"placement\": \"surface\"\n}"
+  }
+]

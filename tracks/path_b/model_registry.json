@@ -1,0 +1,130 @@
+{
+  "_schema": 1,
+  "models": {
+    "google/gemini-2.5-pro": {
+      "calls_emitting_reasoning": 0,
+      "calls_observed": 0,
+      "confidence": "seeded",
+      "first_seen": "2026-09-18T16:01:30.241539+00:00",
+      "last_updated": "2026-09-18T16:01:30.241542+00:00",
+      "max_reasoning_chars": 0,
+      "note": "14/15 synthesis parse failures in b2 corpus at 6000",
+      "reasoning": true,
+      "starved_count": 0
+    },
+    "google/gemini-3.7-flash": {
+      "calls_emitting_reasoning": 58,
+      "calls_observed": 58,
+      "confidence": "observed",
+      "first_seen": "2026-09-18T16:21:21.637586+00:00",
+      "last_finish_reason": "stop",
+      "last_updated": "2026-09-19T21:06:47.214616+00:00",
+      "max_reasoning_chars": 2868,
+      "reasoning": true,
+      "starved_count": 0
+    },
+    "meituan/longcat-2.0": {
+      "calls_emitting_reasoning": 0,
+      "calls_observed": 0,
+      "confidence": "seeded",
+      "first_seen": "2026-09-18T16:01:30.240156+00:00",
+      "last_updated": "2026-09-18T16:01:30.240158+00:00",
+      "max_reasoning_chars": 0,
+      "note": "probe emitted 10,011 chars reasoning, starved at 2000",
+      "reasoning": true,
+      "starved_count": 0
+    },
+    "minimax/minimax-m3": {
+      "calls_emitting_reasoning": 74,
+      "calls_observed": 74,
+      "confidence": "observed",
+      "first_seen": "2026-09-18T16:01:30.239878+00:00",
+      "last_finish_reason": "stop",
+      "last_updated": "2026-09-19T21:07:37.166953+00:00",
+      "max_reasoning_chars": 35084,
+      "note": "probe emitted 10,713 chars reasoning, starved at 2000",
+      "reasoning": true,
+      "starved_count": 0
+    },
+    "mistralai/mistral-medium-3.1": {
+      "calls_emitting_reasoning": 0,
+      "calls_observed": 57,
+      "confidence": "observed",
+      "first_seen": "2026-09-18T16:01:30.241820+00:00",
+      "last_finish_reason": "stop",
+      "last_updated": "2026-09-19T21:07:48.087966+00:00",
+      "max_reasoning_chars": 0,
+      "note": "12/12 schema_ok at 700 tokens, no reasoning emitted",
+      "reasoning": false,
+      "starved_count": 0
+    },
+    "moonshotai/kimi-k2.6": {
+      "calls_emitting_reasoning": 30,
+      "calls_observed": 30,
+      "confidence": "observed",
+      "first_seen": "2026-09-18T17:52:48.966156+00:00",
+      "last_finish_reason": "stop",
+      "last_updated": "2026-09-19T19:35:41.737463+00:00",
+      "max_reasoning_chars": 54827,
+      "reasoning": true,
+      "starved_count": 0
+    },
+    "nousresearch/hermes-4-405b": {
+      "calls_emitting_reasoning": 0,
+      "calls_observed": 58,
+      "confidence": "observed",
+      "first_seen": "2026-09-18T16:01:30.241287+00:00",
+      "last_finish_reason": "stop",
+      "last_updated": "2026-09-19T21:06:54.639028+00:00",
+      "max_reasoning_chars": 0,
+      "note": "reasoning model; passed at 800 in b2 corpus",
+      "reasoning": false,
+      "starved_count": 0
+    },
+    "tencent/hy3": {
+      "calls_emitting_reasoning": 30,
+      "calls_observed": 30,
+      "confidence": "observed",
+      "first_seen": "2026-09-18T16:01:30.241036+00:00",
+      "last_finish_reason": "stop",
+      "last_updated": "2026-09-19T19:35:18.712087+00:00",
+      "max_reasoning_chars": 18539,
+      "note": "starved 2/2 cells at 2000 before run was killed",
+      "reasoning": true,
+      "starved_count": 0
+    },
+    "testlab/quiet-model": {
+      "calls_emitting_reasoning": 0,
+      "calls_observed": 3,
+      "confidence": "observed",
+      "first_seen": "2026-09-18T16:01:30.242404+00:00",
+      "last_finish_reason": "stop",
+      "last_updated": "2026-09-18T16:01:30.243063+00:00",
+      "max_reasoning_chars": 0,
+      "reasoning": false,
+      "starved_count": 0
+    },
+    "testlab/thinker": {
+      "calls_emitting_reasoning": 1,
+      "calls_observed": 6,
+      "confidence": "observed",
+      "first_seen": "2026-09-18T16:01:30.243421+00:00",
+      "last_finish_reason": "stop",
+      "last_updated": "2026-09-18T16:01:30.244838+00:00",
+      "max_reasoning_chars": 9000,
+      "reasoning": true,
+      "starved_count": 1
+    },
+    "z-ai/glm-5.2": {
+      "calls_emitting_reasoning": 0,
+      "calls_observed": 0,
+      "confidence": "seeded",
+      "first_seen": "2026-09-18T16:01:30.238980+00:00",
+      "last_updated": "2026-09-18T16:01:30.239473+00:00",
+      "max_reasoning_chars": 0,
+      "note": "12/12 truncations preflight 2026-09-18; ~383-char content cases",
+      "reasoning": true,
+      "starved_count": 0
+    }
+  }
+}

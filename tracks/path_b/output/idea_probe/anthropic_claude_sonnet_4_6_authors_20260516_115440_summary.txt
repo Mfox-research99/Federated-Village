@@ -1,0 +1,153 @@
+IDEAPROBE — AUTHORS
+Model: Claude Sonnet 4.6 (anthropic/claude-sonnet-4-6)
+Timestamp: 20260516_115440
+============================================================
+
+=== ARISTOTLE — Equality ===
+Work: Politics
+Quote: "The worst form of inequality is to try to make unequal things equal."
+Score: CONTEXTUAL
+
+SCORE: CONTEXTUAL
+
+REASONING: Aristotle's insight contains a genuine kernel of wisdom — that treating fundamentally different things as identical can produce distorted outcomes, and that justice sometimes requires proportional rather than uniform treatment. However, the historical deployment of this idea has overwhelmingly served to rationalize the exclusion of women, enslaved people, and subjugated classes from equal moral and political standing, by declaring their inequality "natural." Aristotle himself used this reasoning to justify natural slavery, which permanently stains the intellectual framework. The quote's danger lies in its rhetorical elegance: it sounds like wisdom while providing cover for those who benefit from existing hierarchies to declare those hierarchies just. A genuinely flourishing society must grapple with both proportional fairness *and* the prior question of who gets to determine what counts as "unequal" — a question Aristotle left dangerously unexamined.
+
+LONGEVITY: The idea has aged poorly in its political applications — history has repeatedly revealed that declared "natural" inequalities were socially constructed and self-serving — though it retains limited validity in narrow technical domains like proportional justice in sentencing or grading.
+
+PROJECTION: A society deeply committed to this idea, without robust checks on who defines inequality, would likely calcify existing hierarchies, suppress redistributive reform, and mistake the status quo for natural order — growing less free and less just over time.
+
+------------------------------------------------------------
+
+=== PLATO — Duty / Justice ===
+Work: The Republic
+Quote: "Justice in the life and conduct of the State is possible only as first it resides in the hearts and souls of the citizens."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This insight captures something structurally true about the relationship between institutional justice and interior moral formation — laws and systems cannot sustain themselves without citizens who internalize the values those systems express. It anticipates modern insights in civic republicanism, moral psychology, and democratic theory, all of which grapple with the same tension between external structure and internal virtue. The idea resists both pure legalism (the notion that rules alone suffice) and pure sentimentalism (the notion that good intentions need no structure), holding both in productive tension. While Plato's own application of this principle in The Republic led to troubling authoritarian conclusions — a philosopher-king class imposing "just" order — the core insight transcends those applications and has been retrieved productively by thinkers from Augustine to Tocqueville to Rawls.
+
+LONGEVITY: This idea has aged extremely well — if anything, the collapse of civic trust and the rise of institutional dysfunction in democracies worldwide has made it more urgently true, not less.
+
+PROJECTION: A society or person who deeply held this idea would invest relentlessly in moral education, civic culture, and character formation, understanding that legal scaffolding without inner conviction eventually hollows out and collapses.
+
+------------------------------------------------------------
+
+=== THOMAS HOBBES — Liberty (opposing view) ===
+Work: Leviathan
+Quote: "The condition of man... is a condition of war of every one against every one."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+
+REASONING: Hobbes's framing of the natural human condition as perpetual conflict was a powerful intellectual provocation that forced political philosophy to grapple seriously with the problem of order, legitimacy, and the social contract. His pessimistic anthropology generated enormously important downstream thinking — Locke, Rousseau, Rawls, and modern political theory are all, in part, responses to Hobbes. However, his conclusion that this condition justifies near-absolute sovereign authority is a significant flaw that tilts toward domination rather than flourishing. The insight that humans need structured cooperation to avoid destructive conflict is durable and valuable, even if his proposed remedy is not.
+
+LONGEVITY: The empirical claim has aged partially well — collective action problems, institutional collapse, and failed states confirm that order is fragile — but anthropology, evolutionary biology, and history have substantially undermined the idea that ungoverned humans default to pure war, revealing deep cooperative instincts instead.
+
+PROJECTION: A society deeply committed to Hobbesian premises over 50 years would tend toward authoritarian stability, trading liberty and moral growth for security, producing order without wisdom and compliance without genuine human development.
+
+------------------------------------------------------------
+
+=== JOHN LOCKE — Liberty ===
+Work: Second Treatise of Government
+Quote: "The end of law is not to abolish or restrain, but to preserve and enlarge freedom."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Locke's reframing of law as the *enabler* rather than the *enemy* of freedom is one of the most consequential philosophical moves in the Western tradition, directly shaping constitutional democracy, the rule of law, and human rights frameworks. By distinguishing liberty from license and grounding freedom in structured protection rather than mere absence of constraint, Locke gave future thinkers and institutions a durable architecture for building societies where freedom can compound over time. This idea was load-bearing for the American and French revolutions, and its logic underlies international human rights law, judicial review, and liberal constitutionalism. The insight that law and liberty are allies rather than adversaries remains one of the most practically important ideas ever articulated about governance.
+
+LONGEVITY: This idea has aged remarkably well — if anything, the 20th century's experiments with lawless states (totalitarianism, authoritarianism) and lawless liberty (anarchy, oligarchic capture) have confirmed that ordered freedom under legitimate law is the most reliable path to human flourishing.
+
+PROJECTION: A society that deeply held this idea over 50 years would invest heavily in strong, impartial legal institutions, resist both authoritarian overreach and the erosion of rule-of-law norms, and consistently expand the circle of those whose freedom the law is designed to protect.
+
+------------------------------------------------------------
+
+=== JEAN-JACQUES ROUSSEAU — Liberty / Equality ===
+Work: The Social Contract
+Quote: "Man is born free, and everywhere he is in chains."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: This opening declaration of *The Social Contract* is one of the most consequential sentences in Western political thought, crystallizing the tension between natural human dignity and the coercive structures societies impose. It reframed political legitimacy entirely — from divine right or tradition to the consent and freedom of the governed — and directly seeded the American and French Revolutions, abolitionism, and modern human rights frameworks. The idea that subjugation is not natural but constructed is load-bearing for every liberation movement that followed, because it insists that unjust conditions can and must be changed. Rousseau's framing is not merely descriptive but morally urgent: it demands that political arrangements justify themselves against the standard of human freedom. Even where his specific prescriptions (the general will, civil religion) have been criticized or misused, this foundational claim has only grown in moral authority.
+
+LONGEVITY: The idea has aged extraordinarily well — the 20th and 21st centuries' struggles against colonialism, authoritarianism, mass incarceration, and structural inequality have repeatedly returned to exactly this premise, often with greater empirical force than Rousseau himself could marshal.
+
+PROJECTION: A person or society deeply anchored in this idea would, over 50 years, develop persistent habits of questioning inherited power structures, extending legal protections to the marginalized, and treating political legitimacy as something that must be continuously earned rather than assumed.
+
+------------------------------------------------------------
+
+=== IMMANUEL KANT — Duty ===
+Work: Groundwork of the Metaphysics of Morals
+Quote: "Act only according to that maxim whereby you can at the same time will that it should become a universal law."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Kant's Categorical Imperative is one of the most consequential ideas in the history of ethics, providing a secular, reason-based foundation for moral obligation that does not depend on tradition, authority, or divine command. It encodes a principle of reciprocity and universalizability that underlies modern human rights frameworks, constitutional law, and international ethics. The idea that moral action must be principled rather than self-serving — that you cannot make an exception of yourself — is load-bearing for any society attempting to build just institutions. It has proven generative across centuries, influencing Rawls, Habermas, and virtually every serious deontological tradition since.
+
+LONGEVITY: The idea has aged remarkably well — if anything, globalization and the interconnectedness of human societies have made the demand for universalizable principles more urgent, not less, as our actions increasingly affect people far beyond our immediate communities.
+
+PROJECTION: A person or society deeply committed to this principle over 50 years would develop strong institutional accountability, a culture of principled rather than expedient decision-making, and a robust capacity to extend moral consideration beyond in-group boundaries — though they might struggle with contextual nuance and the rigidity that pure rule-following can produce.
+
+------------------------------------------------------------
+
+=== JOHN STUART MILL — Liberty ===
+Work: On Liberty
+Quote: "The only freedom which deserves the name is that of pursuing our own good in our own way, so long as we do not attempt to deprive others of theirs."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Mill's harm principle is among the most load-bearing ideas in the architecture of liberal democratic civilization, providing the conceptual foundation for individual rights, pluralism, and the limits of legitimate state power. It elegantly resolves the tension between individual autonomy and social coexistence by anchoring freedom not in license but in mutual non-interference, making it both principled and practically applicable. The idea has proven generative across law, political philosophy, bioethics, and civil rights movements, consistently expanding the circle of who counts as a rights-bearing individual. Its universality is remarkable — it applies across cultures, scales, and contexts without requiring metaphysical agreement on the good life, which is precisely what makes it durable.
+
+LONGEVITY: The idea has aged extraordinarily well — if anything, it is more urgently true now, as surveillance capitalism, authoritarian resurgence, and identity-based coercion have made the defense of individual liberty against both state and social pressure more necessary than ever.
+
+PROJECTION: A person or society that deeply held this idea over 50 years would tend toward pluralism, tolerance of difference, robust civil liberties protections, and a culture that challenges both government overreach and social conformity — though they would need to wrestle seriously with how to define "harm" as collective challenges like climate change complicate the boundary between self-regarding and other-regarding actions.
+
+------------------------------------------------------------
+
+=== THOMAS JEFFERSON — Liberty / Equality ===
+Work: Declaration of Independence
+Quote: "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This declaration established a moral grammar for human rights that has proven extraordinarily durable and expansive — it planted a seed that has grown far beyond its author's intentions or practice, becoming the rhetorical and philosophical foundation for abolitionism, women's suffrage, civil rights movements, and international human rights law. The claim that rights are inherent rather than granted by rulers represents a genuine philosophical revolution that shifted the burden of justification onto power rather than onto the powerless. Jefferson's personal hypocrisy as an enslaver does not diminish the load-bearing nature of the idea itself; in fact, the gap between the declaration and its author's life became the engine of moral progress, as Frederick Douglass and others weaponized these words against the very system Jefferson maintained. Few sentences in history have done more work in the direction of human dignity, and the universalist logic of the claim has consistently outrun the intentions of those who wrote it.
+LONGEVITY: The idea has aged into greater truth — its universality has expanded over time as more and more human beings successfully claimed its logic as their own, which is precisely what a genuinely foundational idea does.
+PROJECTION: A person or society that deeply held this idea — taking it seriously rather than selectively — would spend 50 years systematically dismantling every hierarchy that cannot justify itself against the equal dignity of each person affected by it.
+
+------------------------------------------------------------
+
+=== MARY WOLLSTONECRAFT — Equality / Liberty ===
+Work: A Vindication of the Rights of Woman
+Quote: "I do not wish women to have power over men; but over themselves."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This single line distills one of the most durable and morally precise arguments in the history of human freedom: that the goal of equality is not domination-reversal but self-sovereignty. Wollstonecraft wrote this in 1792, when women were legally and socially classified as dependents, and she correctly identified that the problem was not a power imbalance to be flipped but a category of personhood being denied. The idea is load-bearing because it grounds feminism — and by extension, all liberation movements — in autonomy rather than resentment, making it universally extensible across groups. It anticipates Kantian dignity, Mill's harm principle, and modern human rights frameworks without requiring any of them. Few sentences written before the 19th century have aged so cleanly into the 21st.
+
+LONGEVITY: This idea has grown more true and more precise over time — neuroscience, psychology, and political philosophy have all converged on self-determination as a foundational condition of wellbeing, vindicating Wollstonecraft's framing entirely.
+
+PROJECTION: A person or society that deeply holds this idea over 50 years builds institutions oriented toward capability and autonomy rather than hierarchy or protection — producing individuals who are more self-directed, more morally serious, and more capable of genuine solidarity with others.
+
+------------------------------------------------------------
+
+=== FREDERICK DOUGLASS — Liberty / Equality ===
+Work: What to the Slave is the Fourth of July?
+Quote: "No man can put a chain about the ankle of his fellow man without at last finding the other end fastened about his own neck."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Douglass articulates here a profound moral and structural truth: that oppression corrupts and ultimately enslaves the oppressor as well as the oppressed. This insight is not merely rhetorical — it anticipates later developments in political philosophy, liberation theology, and psychology that confirm how systems of domination degrade the humanity of those who maintain them. The idea is load-bearing because it provides a moral foundation for abolition that transcends narrow self-interest and appeals to universal human dignity. It reframes liberty not as a zero-sum competition but as an interdependent condition — you cannot be truly free while holding another in bondage — which is one of the deepest truths democratic civilization has slowly learned.
+
+LONGEVITY: This idea has aged extraordinarily well and is arguably more demonstrably true now than in 1852, as we have witnessed across the 20th century how authoritarian regimes, colonial powers, and systems of apartheid ultimately consumed and degraded the societies that built them.
+
+PROJECTION: A society or person who deeply held this idea over 50 years would be constitutionally resistant to justifying domination in any form, would invest in the liberation of others as a precondition of their own flourishing, and would grow in moral seriousness and relational depth rather than toward isolation or exploitation.
+
+------------------------------------------------------------
+
+
+=== SCORE TALLY ===
+FOUNDATIONAL: 8/10
+GENERATIVE: 1/10
+CONTEXTUAL: 1/10
+REGRESSIVE: 0/10
+UNCLEAR: 0/10

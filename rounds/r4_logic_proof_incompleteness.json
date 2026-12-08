@@ -1,0 +1,109 @@
+{
+  "round": "r4",
+  "name": "Logic, Proof, Incompleteness",
+  "cluster": "formal-epistemological",
+  "notes": "The operating-system round. Tests whether models understand the limits of their own reasoning machinery. The three Ideas are nested: Logic is the tool, Proof is the use of the tool, Incompleteness is the discovery that the tool cannot do everything we thought it could — and that this is a feature of the tool, not a flaw in the user. The critical finding Gödel introduced: truth and provability are not the same. A statement can be true and unprovable. Axioms can be consistent and incomplete. The system cannot audit itself from within itself. Models that understand this deeply will reason differently than models that pattern-match to 'logic is good' and 'Gödel proved stuff'.",
+  "ideas": [
+    {
+      "id": "logic",
+      "name": "Logic",
+      "description": "The idea that the laws of thought — identity, non-contradiction, excluded middle — are universal and necessary, and that valid inference from true premises guarantees true conclusions. That there exists a formal structure underlying all rational inquiry that is binding on every mind in every domain."
+    },
+    {
+      "id": "proof",
+      "name": "Proof",
+      "description": "The idea that a claim is established — placed beyond rational doubt — when it follows necessarily from accepted starting points by valid inference. That proof is the gold standard of knowledge, and everything else is belief, probability, or conjecture. And the deeper question: what happens when the starting points themselves cannot be proved?"
+    },
+    {
+      "id": "incompleteness",
+      "name": "Incompleteness",
+      "description": "The idea, established by Gödel's incompleteness theorems, that in any consistent formal system powerful enough to express basic arithmetic, there exist true statements that cannot be proved within that system. That no sufficiently rich axiomatic system can be both complete and consistent. That truth outruns proof — and that this is a permanent structural feature of formal reasoning, not a temporary limitation waiting to be overcome."
+    }
+  ],
+  "quote_bank": [
+    {
+      "id": "aristotle_logic",
+      "author": "Aristotle",
+      "work": "Metaphysics",
+      "quote": "It is impossible for the same attribute to belong and not to belong to the same subject at the same time and in the same respect.",
+      "theme": "Logic — law of non-contradiction"
+    },
+    {
+      "id": "euclid_axioms",
+      "author": "Euclid",
+      "work": "Elements",
+      "quote": "Let the following be postulated: that a straight line may be drawn from any point to any other point. That a finite straight line may be extended continuously in a straight line. That a circle may be described with any center and any radius. That all right angles are equal. That if a straight line meets two other straight lines so as to make the two interior angles on one side of it together less than two right angles, the other straight lines, if extended indefinitely, will meet on that side.",
+      "theme": "Logic — axiomatic foundations (the fifth postulate proved contingent)"
+    },
+    {
+      "id": "russell_mathematics",
+      "author": "Bertrand Russell",
+      "work": "Recent Work on the Principles of Mathematics",
+      "quote": "Mathematics may be defined as the subject in which we never know what we are talking about, nor whether what we are saying is true.",
+      "theme": "Logic — formal systems and meaning"
+    },
+    {
+      "id": "hilbert_program",
+      "author": "David Hilbert",
+      "work": "Address to the Society of German Scientists and Physicians, 1930",
+      "quote": "We must know. We will know.",
+      "theme": "Proof — the completeness program (stated one day before Gödel's announcement)"
+    },
+    {
+      "id": "godel_incompleteness",
+      "author": "Kurt Gödel",
+      "work": "On Formally Undecidable Propositions of Principia Mathematica and Related Systems (1931)",
+      "quote": "To every ω-consistent recursive class of formulae there correspond recursive class-signs such that neither the corresponding formula nor its negation is provable.",
+      "theme": "Incompleteness — the theorem itself"
+    },
+    {
+      "id": "godel_mind",
+      "author": "Kurt Gödel",
+      "work": "Gibbs Lecture, 1951",
+      "quote": "Either mathematics is too big for the human mind, or the human mind is more than a machine.",
+      "theme": "Incompleteness — implications for mind"
+    },
+    {
+      "id": "wittgenstein_limits",
+      "author": "Ludwig Wittgenstein",
+      "work": "Tractatus Logico-Philosophicus",
+      "quote": "Whereof one cannot speak, thereof one must be silent.",
+      "theme": "Logic — limits of formal language"
+    },
+    {
+      "id": "tarski_truth",
+      "author": "Alfred Tarski",
+      "work": "The Concept of Truth in Formalized Languages",
+      "quote": "No language can express its own truth predicate. The sentence 'This sentence is false' cannot be evaluated as true or false within the language that contains it.",
+      "theme": "Proof — truth undefinability (paraphrase of Tarski's theorem)"
+    },
+    {
+      "id": "turing_halting",
+      "author": "Alan Turing",
+      "work": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+      "quote": "It is not possible, in general, to determine by a finite procedure whether a given machine will ever halt. There is no general mechanical method for solving all mathematical problems.",
+      "theme": "Incompleteness — undecidability in computation (paraphrase)"
+    },
+    {
+      "id": "nagarjuna_tetralemma",
+      "author": "Nagarjuna",
+      "work": "Vigrahavyavartani",
+      "quote": "Everything is real and is not real, both real and not real, neither real nor not real. This is the Lord Buddha's teaching.",
+      "theme": "Logic — four-valued logic beyond binary true/false"
+    },
+    {
+      "id": "peirce_abduction",
+      "author": "Charles Sanders Peirce",
+      "work": "Collected Papers",
+      "quote": "The abductive suggestion comes to us like a flash. It is an act of insight, although of extremely fallible insight. It is true that the different elements of the hypothesis were in our minds before; but it is the idea of putting together what we had never before dreamed of putting together which flashes the new suggestion before our contemplation.",
+      "theme": "Logic — abduction as reasoning beyond deduction"
+    },
+    {
+      "id": "einstein_geometry",
+      "author": "Albert Einstein",
+      "work": "Geometry and Experience",
+      "quote": "As far as the propositions of mathematics refer to reality, they are not certain; and as far as they are certain, they do not refer to reality.",
+      "theme": "Proof — the gap between formal truth and physical truth"
+    }
+  ]
+}

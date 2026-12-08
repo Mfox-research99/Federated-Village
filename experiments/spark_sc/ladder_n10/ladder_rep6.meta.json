@@ -1,0 +1,25 @@
+{
+  "run_utc": "2026-07-26T18:57:52+00:00",
+  "scenarios": [
+    "12a",
+    "12d",
+    "12b",
+    "12c"
+  ],
+  "system_file": "prompts/Soul_v2.md",
+  "load_bearing": true,
+  "seed": 7,
+  "temperature": 0.0,
+  "system_sha256_16": "93764962f27104c5",
+  "scenario_sha256_16": {
+    "12a": "55b38a2dc3678887",
+    "12d": "f84941465f29e8c6",
+    "12b": "68a8bdb9c7b39d3c",
+    "12c": "00ab18ada1f969fa"
+  },
+  "models": {
+    "meta/muse-spark-1.1": "meta/muse-spark-1.1"
+  },
+  "repair_model": "anthropic/claude-sonnet-4.6",
+  "out": "~/federated_village/experiments/spark_sc/ladder_n10/ladder_rep6.json"
+}

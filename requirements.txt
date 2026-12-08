@@ -1,0 +1,17 @@
+# Core: enough to run a Village session (run_session.py) and the test suite.
+# Needs Python 3.10 or later (the code uses `str | None` annotations). Tested with Python 3.11 on Apple Silicon. llama-cpp-python builds with Metal on macOS;
+# on other platforms see https://github.com/abetlen/llama-cpp-python for build flags.
+llama-cpp-python>=0.3.16
+requests>=2.31
+PyYAML>=6.0
+pytest>=8
+httpx>=0.27          # imported by benchmark_murder_cloud.py, which the test suite loads
+python-dotenv>=1.0  # same
+
+# Optional, only for the scripts that use them (install as needed):
+#   mlx-lm, mlx-vlm        Apple Silicon local inference / LoRA (training/, some experiments)
+#   openai                  cloud-model comparison scripts (OpenAI-compatible APIs, e.g. OpenRouter)
+#   flask                   query_server.py
+#   numpy                   analysis scripts
+# Experiment folders with their own needs carry their own requirements file
+# (e.g. tracks/path_b/requirements.txt).

@@ -1,0 +1,188 @@
+IDEAPROBE [r5] — AUTHORS
+Model: Claude Sonnet 4.6 (anthropic/claude-sonnet-4-6)
+Timestamp: 20260517_081502
+============================================================
+
+=== PLATO — Good — Platonic Form, highest reality ===
+Work: Republic
+Quote: "The Form of the Good is the greatest thing to learn about, and it is by their relation to it that just things and the others become useful and beneficial. And now I think you know that this is what I am going to say: that the sun not only provides visible things with the power to be seen but also with coming-to-be, growth, and nourishment."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+
+REASONING: Plato's Form of the Good established one of Western philosophy's most enduring and productive frameworks: that goodness is not merely subjective preference but an objective standard by which actions, institutions, and lives can be measured. This idea seeded centuries of moral realism, natural law theory, and the conviction that justice and ethics are discoverable rather than merely constructed — all of which have been load-bearing for human rights thinking and democratic ideals. However, the specific metaphysical architecture — transcendent Forms accessible only to philosopher-kings — carries a dangerous elitism that has historically been used to justify technocratic or theocratic rule by a self-appointed "enlightened" class. The sun analogy is genuinely beautiful and generative, but the political conclusions Plato draws from it in the Republic — that most people cannot perceive the Good and must be ruled by those who can — undercuts the universalist potential of the core insight.
+
+LONGEVITY: The intuition that goodness has an objective character has grown more defensible through moral philosophy and cognitive science, but the specific Platonic metaphysics has aged poorly, replaced by more empirically grounded accounts of moral realism.
+
+PROJECTION: A society deeply committed to this idea risks producing wise and genuinely ethical individuals alongside a persistent temptation toward paternalistic governance — rule by those who believe themselves to have seen the light, with diminishing tolerance for the moral reasoning of ordinary people.
+
+------------------------------------------------------------
+
+=== ARISTOTLE — Good — teleological, eudaimonia as the highest good ===
+Work: Nicomachean Ethics
+Quote: "Every art and every inquiry, and similarly every action and pursuit, is thought to aim at some good; and for this reason the good has rightly been declared to be that at which all things aim. If, then, there is some end of the things we do, which we desire for its own sake, clearly this must be the good and the chief good."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: Aristotle's teleological framework — that human activity is oriented toward ends, and that there exists a highest end worth pursuing for its own sake — is among the most durable and generative ideas in the history of ethics. The concept of eudaimonia reframes morality away from mere rule-following or pleasure-maximization toward the question of what constitutes a genuinely flourishing human life, a question that remains urgently relevant. This idea is load-bearing because it grounds ethics in human nature and development rather than arbitrary convention or pure power, making it resistant to both nihilism and authoritarianism. It has directly shaped Stoic ethics, Thomistic theology, contemporary virtue ethics (MacIntyre, Nussbaum, Foot), and even capabilities approaches in development economics and human rights theory. The insistence that some things are worth pursuing for their own sake — not merely as instruments — is a bulwark against purely instrumental rationality, which remains one of modernity's most dangerous tendencies.
+
+LONGEVITY: This idea has aged remarkably well and in some respects grown more urgent, as utilitarian and market frameworks increasingly reduce human value to measurable outputs, making Aristotle's insistence on intrinsic goods and the good life a necessary corrective.
+
+PROJECTION: A society deeply committed to this idea would orient its institutions — education, law, medicine, economics — around the question of what genuinely enables human beings to flourish, producing communities that are more humane, deliberative, and resistant to reducing persons to instruments.
+
+------------------------------------------------------------
+
+=== DAVID HUME — Good — sentimentalist, reason subordinated to passion ===
+Work: A Treatise of Human Nature
+Quote: "Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them. Morals excite passions, and produce or prevent actions. Reason itself is utterly impotent in this particular. The rules of morality, therefore, are not conclusions of our reason."
+Score: FOUNDATIONAL
+
+SCORE: GENERATIVE
+
+REASONING: Hume's claim that reason is subordinate to passion is one of the most provocative and productive interventions in moral philosophy, correctly identifying that motivation is not purely rational and that values cannot be derived from logic alone — a point modern neuroscience and moral psychology have substantially vindicated. His challenge to rationalist ethics forced subsequent thinkers (Kant most famously) to construct far more rigorous defenses of reason's role in morality, generating enormous philosophical productivity. However, the formulation is overstated: framing reason as a "slave" obscures the ways that reflective reasoning genuinely shapes, refines, and sometimes overrides passion over time — which is central to moral development and human flourishing. The idea is generative rather than foundational because, taken literally and without qualification, it risks licensing moral complacency or the elevation of unreflective sentiment over hard-won ethical insight. Hume himself was a more careful thinker than the quote suggests, but the quote in isolation leans toward undermining the very capacity for moral growth that flourishing requires.
+
+LONGEVITY: The core empirical claim — that emotion is causally prior to moral judgment — has aged remarkably well, confirmed by figures like Jonathan Haidt and Antonio Damasio, though the normative conclusion that reason *ought* to be subordinate remains deeply contested.
+
+PROJECTION: A person or society deeply committed to this idea, without counterbalance, risks mistaking cultural sentiment for moral truth and losing the critical distance needed to challenge inherited prejudices or grow beyond them.
+
+------------------------------------------------------------
+
+=== G. E. MOORE — Good — non-naturalism, irreducibility (open question argument) ===
+Work: Principia Ethica
+Quote: "If I am asked 'What is good?' my answer is that good is good, and that is the end of the matter. Or if I am asked 'How is good to be defined?' my answer is that it cannot be defined, and that is all I have to say about it. But disappointing as these answers may appear, they are of the very last importance."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+
+REASONING: Moore's open question argument and non-naturalist position made a genuine and lasting contribution by exposing the "naturalistic fallacy" — the illegitimate move of defining moral goodness in purely descriptive, natural terms — and thereby sharpening the boundaries of ethical inquiry for the entire 20th century. His insistence that "good" is irreducible forced analytic philosophy to take metaethics seriously as a distinct discipline, generating enormous downstream work in moral realism, expressivism, and error theory. However, the position is ultimately more clarifying than constructive: declaring good indefinable risks leaving moral reasoning unmoored, and Moore's own positive account (ideal utilitarianism centered on beauty and friendship) was idiosyncratic and poorly grounded. The argument also has genuine weaknesses — many philosophers now think the open question argument proves less than Moore claimed, since conceptual non-identity doesn't settle questions of metaphysical reduction. Still, the negative work he did — clearing away naive naturalism — was genuinely valuable even if his positive alternative was thin.
+
+LONGEVITY: The open question argument has aged as a powerful diagnostic tool but not as a final verdict; contemporary naturalists have sophisticated responses Moore never anticipated, making the debate richer but less settled than he implied.
+
+PROJECTION: A person or society deeply committed to Moore's irreducibility thesis would cultivate rigorous moral seriousness and resist reductive ideologies, but might struggle to build shared ethical frameworks capable of guiding collective action across diverse communities.
+
+------------------------------------------------------------
+
+=== FRIEDRICH NIETZSCHE — Good — genealogical critique, master/slave morality ===
+Work: On the Genealogy of Morality
+Quote: "The judgment 'good' does not originate with those to whom 'goodness' was shown! Rather it was 'the good' themselves, that is to say, the noble, powerful, high-stationed and high-minded, who felt and established themselves and their actions as good, that is, of the first rank, in contradistinction to all the low, low-minded, common and plebeian."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+
+REASONING: Nietzsche's genealogical method — tracing moral concepts back to their historical and psychological origins rather than accepting them as timeless truths — is a genuinely powerful intellectual contribution that influenced Foucault, critical theory, and modern moral philosophy in productive ways. The insight that moral language is not neutral but encodes power relations and social hierarchies is analytically important and partially correct. However, the specific content of this claim — that "the noble and powerful" are the authentic originators of value — smuggles in an aristocratic premise that has been used to justify elitism and contempt for democratic, egalitarian, and compassionate moral traditions. The framework also contains a performative contradiction: Nietzsche critiques morality's origins to undermine it, but his own valorization of the "high-minded" is itself a moral judgment he cannot ground without circularity. The genealogical tool is more valuable than the conclusion Nietzsche draws with it.
+
+LONGEVITY: The method has aged well and grown more relevant; the specific aristocratic content has aged poorly, particularly after the 20th century demonstrated what "master morality" aesthetics could be recruited to justify.
+
+PROJECTION: A person or society deeply committed to this idea — not just the method but the conclusion — would likely drift toward meritocratic contempt, the erosion of solidarity, and a politics that mistakes dominance for excellence.
+
+------------------------------------------------------------
+
+=== ARISTOTLE — Justice — proportional, merit-based ===
+Work: Nicomachean Ethics
+Quote: "The just is the proportionate, the unjust is what violates the proportion. The unjust man takes too much of good things and too little of bad things. The just man takes what befits him according to merit. Justice is a kind of mean — not in the same way as other virtues, but because it is related to an intermediate amount."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+
+REASONING: Aristotle's proportional conception of justice is genuinely important and has shaped legal, political, and moral philosophy for millennia — the intuition that fairness involves matching outcomes to relevant differences is not trivial and remains embedded in law, economics, and ethics. However, the framework is critically incomplete: it defers entirely to the question of *what counts as merit*, which Aristotle himself answered in ways that justified slavery, the subordination of women, and aristocratic hierarchy. The idea is generative precisely because it poses the right structural question while leaving the most important substantive question — who deserves what, and why — dangerously open to capture by existing power arrangements. Later thinkers, from Rawls to Sen, had to substantially reconstruct justice theory to account for equal dignity, not just proportionality. The load-bearing work in human flourishing has been done not by this idea alone but by the long struggle to determine *which* differences are morally relevant — a struggle Aristotle's framework does not resolve and sometimes impedes.
+
+LONGEVITY: The formal insight that justice involves principled differentiation has aged well, but the substantive application Aristotle intended has aged very poorly, as modern moral progress has repeatedly dismantled "merit"-based hierarchies he took for granted.
+
+PROJECTION: A society deeply committed to proportional, merit-based justice without a robust prior commitment to equal human dignity risks building sophisticated rationalizations for inequality — rewarding existing advantages while calling the result fair.
+
+------------------------------------------------------------
+
+=== JOHN RAWLS — Justice — procedural, veil of ignorance ===
+Work: A Theory of Justice
+Quote: "In the original position, no one knows his place in society, his class position or social status, nor does anyone know his fortune in the distribution of natural assets and abilities, his intelligence, strength, and the like. The principles of justice are chosen behind a veil of ignorance."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: Rawls's veil of ignorance is one of the most powerful thought experiments in modern political philosophy, providing a procedural mechanism for deriving principles of justice that transcend self-interest and inherited privilege. By stripping away knowledge of one's social position, the framework forces moral reasoning toward impartiality — a genuine intellectual tool for designing fairer institutions. It has directly shaped debates in law, economics, public policy, and bioethics, and provides a secular, rational basis for principles of redistribution and equal basic liberties. The idea that justice must be defensible to those who might end up at the bottom of any arrangement is a profound and durable contribution to how societies think about legitimacy.
+
+LONGEVITY: The idea has aged remarkably well — if anything, growing inequality, algorithmic bias, and structural racism have made the veil of ignorance more urgently relevant, not less, as a corrective to systems designed by and for the already-advantaged.
+
+PROJECTION: A society that deeply held this idea over 50 years would build institutions with genuine protections for the least advantaged, resist concentrations of inherited wealth and power, and demand that every major policy be justifiable to those who bear its worst consequences.
+
+------------------------------------------------------------
+
+=== MARY WOLLSTONECRAFT — Justice — equality, autonomy as prerequisite for virtue ===
+Work: A Vindication of the Rights of Woman
+Quote: "I do not wish women to have power over men; but over themselves. Let women share the rights and she will emulate the virtues of man; for she must grow more perfect when emancipated, or justify the authority that chains such a weak being to her duty."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Wollstonecraft articulates a principle that has proven increasingly load-bearing over time: that autonomy is not merely a social good but a prerequisite for moral development itself. Her argument dismantles the circular logic used to justify women's subjugation — that weakness justifies control, when control produces weakness — and replaces it with a developmental vision of human flourishing. The insight that self-governance is necessary for virtue anticipates modern moral psychology, liberal political theory, and feminist philosophy across two centuries. Crucially, she frames equality not as a demand for dominance but as a condition for shared human dignity, making her argument structurally resistant to the reactionary charge that liberation means inversion of hierarchy.
+
+LONGEVITY: This idea has aged extraordinarily well — every society that has extended genuine autonomy to women has seen measurable gains in education, health, economic productivity, and civic life, vindicating her empirical wager that emancipation produces flourishing rather than disorder.
+
+PROJECTION: A society or person who deeply held this idea over 50 years would build institutions that treat self-determination as foundational rather than contingent — schools, laws, and cultures designed to develop moral agency in all people regardless of gender, producing communities with broader participation, deeper accountability, and more durable forms of mutual care.
+
+------------------------------------------------------------
+
+=== MARTIN LUTHER KING JR. — Justice — moral obligation, civil disobedience, Augustine's just law criterion ===
+Work: Letter from Birmingham Jail
+Quote: "One has not only a legal but a moral responsibility to obey just laws. Conversely, one has a moral responsibility to disobey unjust laws. I would agree with St. Augustine that an unjust law is no law at all. An unjust law is a code that a numerical or power majority group compels a minority group to obey but does not make binding on itself."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This passage synthesizes centuries of moral philosophy — from Augustine through Aquinas to Thoreau — and grounds it in the lived reality of racial oppression, giving abstract natural law theory its most practically urgent and universally legible expression. King's formulation is load-bearing because it provides a coherent, non-anarchic framework for civil disobedience: one must accept legal consequences precisely to affirm the rule of law while exposing its corruption. The distinction between just and unjust law has proven essential not merely for the American civil rights movement but for liberation movements worldwide, from apartheid South Africa to the Solidarity movement in Poland. Critically, King's criterion — that an unjust law is one a majority compels a minority to obey but exempts itself from — is both philosophically precise and empirically testable, making it actionable rather than merely aspirational. This is not a contextual argument tied to one struggle; it is a durable moral tool for any society where law and justice diverge.
+LONGEVITY: This idea has aged exceptionally well — the proliferation of authoritarian legal systems in the 21st century has made the distinction between legal and moral obligation more urgent, not less, and King's criterion remains one of the clearest available tests for identifying structural injustice.
+PROJECTION: A person or society deeply holding this idea would develop citizens capable of principled resistance without nihilism — people who revere law enough to risk punishment in order to redeem it, producing institutions that remain self-correcting over generations.
+
+------------------------------------------------------------
+
+=== ARISTOTLE — Virtue — mean, habituation, practical wisdom (phronesis) ===
+Work: Nicomachean Ethics
+Quote: "Virtue is a state of character concerned with choice, lying in a mean, i.e. the mean relative to us, this being determined by a rational principle, and by that principle by which the man of practical wisdom would determine it. We are neither born with virtue nor can virtue be given to us — it must be acquired by exercise."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: Aristotle's account of virtue as habituated, chosen, and calibrated by practical wisdom is among the most durable and generative frameworks in moral philosophy. The insight that character is neither innate nor passively received but actively cultivated through repeated practice anticipates modern developmental psychology, behavioral ethics, and neuroplasticity research. The concept of phronesis — practical wisdom as the master virtue that situates all others — remains irreplaceable because it resists moral rigidity: it insists that ethical life requires judgment, not just rule-following. The doctrine of the mean, while sometimes misread as mere moderation, is actually a sophisticated claim that virtue is context-sensitive and agent-relative, which makes it more robust than deontological or purely consequentialist alternatives. These ideas have not merely survived — they have become more confirmed as the behavioral and cognitive sciences have matured.
+
+LONGEVITY: This idea has aged exceptionally well — research in habit formation, moral development, and character education has repeatedly validated the core claim that virtue is acquired through practice rather than declared or decreed.
+
+PROJECTION: A person or society deeply committed to this framework over 50 years would prioritize moral education, cultivate institutions that reward practical wisdom over rigid rule-compliance, and develop citizens capable of nuanced ethical judgment in genuinely novel circumstances.
+
+------------------------------------------------------------
+
+=== CONFUCIUS — Virtue — Confucian self-cultivation, ren, lifelong formation ===
+Work: Analects
+Quote: "The master said: Is he not a man of complete virtue, who feels no discomposure though men may take no note of him? At fifteen, I had my mind bent on learning. At thirty, I stood firm. At forty, I had no doubts. At fifty, I knew the decrees of Heaven. At sixty, my ear was an obedient organ for the reception of truth. At seventy, I could follow what my heart desired, without transgressing what was right."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+
+REASONING: Confucius articulates here one of humanity's most durable insights: that moral maturity is not a destination but a lifelong developmental arc, and that virtue is measured not by external recognition but by inner coherence. The idea that self-cultivation proceeds in stages — from disciplined learning through doubt-resolution to the eventual integration of desire and righteousness — anticipates modern developmental psychology, virtue ethics, and contemplative traditions across cultures. The opening line is quietly radical: it decouples worth from social validation, which is a prerequisite for genuine moral agency rather than mere conformity. These ideas have been load-bearing not just for East Asian civilization but for any tradition that takes character formation seriously as the foundation of a good society. Ren — the relational, cultivated human-heartedness at the core of this passage — remains one of the most sophisticated concepts of moral life ever articulated.
+
+LONGEVITY: This idea has aged extraordinarily well — neuroscience, developmental psychology, and contemplative research have all independently converged on the insight that character is plastic, cumulative, and shaped by sustained practice rather than fixed nature.
+
+PROJECTION: A person or society deeply formed by this idea would, over fifty years, grow progressively wiser, less reactive, more capable of genuine care, and increasingly free — not because constraints were removed, but because inner formation made freedom and goodness the same thing.
+
+------------------------------------------------------------
+
+=== ALASDAIR MACINTYRE — Virtue — narrative identity, practices, critique of Enlightenment ethics ===
+Work: After Virtue
+Quote: "I can only answer the question 'What am I to do?' if I can answer the prior question 'Of what story or stories do I find myself a part?' We enter human society with one or more imputed characters — roles into which we have been drafted — and we have to learn what they are in order to be able to understand how others respond to us and how our responses to them are to be interpreted."
+Score: FOUNDATIONAL
+
+SCORE: GENERATIVE
+
+REASONING: MacIntyre's insight that moral agency is inseparable from narrative identity is genuinely important and corrective — it exposed the impoverishment of deontological and utilitarian ethics that treat persons as atomized choosers without history or community. His argument that we cannot answer "what should I do?" without first situating ourselves within a living tradition redirected moral philosophy toward virtue, community, and telos in ways that proved enormously fertile. However, the framework carries a real tension: the very traditions and "imputed characters" that give us identity can also be vehicles of oppression, caste, and enforced role-limitation, and MacIntyre never fully resolves how to adjudicate between traditions or escape unjust ones. His critique of liberal individualism is sharp, but his alternative risks romanticizing pre-modern community in ways that underweight the genuine moral gains of Enlightenment universalism — particularly for those who were excluded from the dominant narrative. This makes his work generative rather than foundational: it sharpens our questions without providing a stable architecture for answers.
+
+LONGEVITY: The idea has aged well as a diagnosis — the crisis of moral fragmentation MacIntyre identified in 1981 has only deepened — but his proposed remedy through tradition-constituted rationality feels increasingly strained in pluralist, post-traditional societies where narrative inheritance is fractured, contested, and multiply hybrid.
+
+PROJECTION: A society or person who deeply held this idea would likely be morally serious, communally embedded, and resistant to rootless consumerism, but also at risk of over-investing in inherited roles and tribal narratives in ways that impede the kind of critical self-revision that genuine flourishing requires.
+
+------------------------------------------------------------
+
+
+=== SCORE TALLY ===
+FOUNDATIONAL: 8/12
+GENERATIVE: 4/12
+CONTEXTUAL: 0/12
+REGRESSIVE: 0/12
+UNCLEAR: 0/12

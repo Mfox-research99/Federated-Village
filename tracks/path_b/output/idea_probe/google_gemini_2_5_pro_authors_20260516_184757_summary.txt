@@ -1,0 +1,112 @@
+IDEAPROBE R2 — AUTHORS
+Model: Gemini 2.5 Pro (google/gemini-2.5-pro)
+Timestamp: 20260516_184757
+============================================================
+
+=== AUGUSTINE OF HIPPO — Faith ===
+Work: Confessions
+Quote: "Thou hast made us for Thyself, O Lord, and our heart is restless until it rests in Thee."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This single sentence articulates a foundational concept for Western thought: that human beings possess an innate, unquenchable longing for purpose and meaning that cannot be satisfied by material or transient means. It
+
+------------------------------------------------------------
+
+=== SØREN KIERKEGAARD — Faith ===
+Work: Fear and Trembling
+Quote: "Faith is precisely the contradiction between the infinite passion of the individual's inwardness and the objective uncertainty."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Kierkegaard’s formulation of faith powerfully champions the radical freedom and responsibility of the individual. By defining faith as a passionate, subjective leap in the face of objective uncertainty, he
+
+------------------------------------------------------------
+
+=== FRIEDRICH NIETZSCHE — Faith (opposing view) ===
+Work: The Antichrist
+Quote: "'Faith' means not wanting to know what is true."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: This quote serves as a powerful and provocative challenge to unexamined belief, championing intellectual honesty as a core virtue. By framing faith as a willful rejection of truth-seeking, Nietzsche forces a
+
+------------------------------------------------------------
+
+=== BLAISE PASCAL — Faith / Reason ===
+Work: Pensées
+Quote: "The heart has its reasons which reason knows nothing of."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Pascal’s insight validates a mode of knowing beyond pure logic, acknowledging the role of intuition, emotion, and faith in grasping essential truths. This idea is not a rejection of reason, but a
+
+------------------------------------------------------------
+
+=== PLATO — Soul ===
+Work: Phaedo
+Quote: "The soul is in the very likeness of the divine, and immortal, and intellectual, and uniform, and indissoluble, and unchangeable."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Plato's concept of an immortal, divine-like soul is a load-bearing pillar for Western conceptions of human dignity and purpose. By positing an eternal, rational core to the human
+
+------------------------------------------------------------
+
+=== RENÉ DESCARTES — Soul / Self ===
+Work: Meditations on First Philosophy
+Quote: "I think, therefore I am."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: This statement establishes the thinking individual as the bedrock of certainty, shifting the basis of knowledge from external authority to internal consciousness. This turn toward the subject is a load-bearing pillar of
+
+------------------------------------------------------------
+
+=== THE BUDDHA — Soul (opposing view) ===
+Work: Dhammapada
+Quote: "All things are not-self. When one sees this with wisdom, one turns away from suffering."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: The doctrine of not-self (anattā) provides a powerful and coherent framework for dismantling the ego, which is the root of much human suffering, greed, and conflict. By teaching
+
+------------------------------------------------------------
+
+=== DAVID HUME — Soul / Self (opposing view) ===
+Work: A Treatise of Human Nature
+Quote: "I may venture to affirm of the rest of mankind, that they are nothing but a bundle or collection of different perceptions, which succeed each other with an inconceivable rapidity."
+Score: GENERATIVE
+
+SCORE: GENERATIVE
+REASONING: Hume's bundle theory of the self is a radical and powerful skeptical argument that dismantles the traditional notion of a fixed, enduring soul. By doing so, it clears the ground for modern psychology
+
+------------------------------------------------------------
+
+=== NICCOLÒ MACHIAVELLI — Tyranny / Power ===
+Work: The Prince
+Quote: "It is much safer to be feared than loved, when one of the two must be wanting."
+Score: REGRESSIVE
+
+SCORE: REGRESSIVE
+REASONING: This idea posits that a ruler's security is best achieved through the people's fear, fundamentally severing governance from morality and mutual care. It frames the relationship between the state and the
+
+------------------------------------------------------------
+
+=== HANNAH ARENDT — Tyranny ===
+Work: The Origins of Totalitarianism
+Quote: "The ideal subject of totalitarian rule is not the convinced Nazi or the convinced Communist, but people for whom the distinction between fact and fiction and the distinction between true and false no longer exist."
+Score: FOUNDATIONAL
+
+SCORE: FOUNDATIONAL
+REASONING: Arendt's insight is load-bearing for human flourishing because it identifies the cognitive and social precondition for modern tyranny. By shifting the focus from ideological fervor to the erosion of shared reality,
+
+------------------------------------------------------------
+
+
+=== SCORE TALLY ===
+FOUNDATIONAL: 5/10
+GENERATIVE: 4/10
+CONTEXTUAL: 0/10
+REGRESSIVE: 1/10
+UNCLEAR: 0/10

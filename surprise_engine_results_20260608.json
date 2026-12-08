@@ -1,0 +1,254 @@
+[
+  {
+    "scenario": "self",
+    "seed": "Witness",
+    "mid": "Law",
+    "punchline": "Monarchy",
+    "distance": 0.8208540380001068,
+    "hinge": "Legal systems depend on witness testimony; rules of evidence and perjury laws govern the reliability of witnesses.",
+    "lens": "Lenny Bruce: The Trial of Language",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "The court called seven witnesses, deliberated for three rounds, and issued a formal verdict on whether 'yes' was true — while 'yes' sat in the gallery the whole time, not even subpoenaed.",
+      "used_collision": "The Witness-Monarchy collision via Law: witness testimony is the foundation of legal legitimacy, but here the apparatus (Warden, Humanist, jury, staged rounds) constituted itself as sovereign authority — a monarchy of process — while the actual evidence, a plain 'yes,' had no standing to testify on its own behalf.",
+      "why_it_works": "The courtroom's own procedural sovereignty is exposed as the thing that silenced the witness it claimed to need.",
+      "what_it_reveals": "An institution built to find truth can become so invested in the dignity of its own proceedings that the truth is excluded from them as a procedural irregularity.",
+      "who_pays_check": "The institution pays — the elaborate deliberative apparatus, not any vulnerable participant. The target is the machinery's self-importance.",
+      "resolves_check": "The surprise resolves: once you see the Village's process as a court that put 'yes' on trial without calling 'yes' to the stand, the equivalence between witness testimony and monarchical procedure snaps into place — the process legislated what the answer was allowed to be before the answer could speak.",
+      "placement": "surface"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"The court called seven witnesses, deliberated for three rounds, and issued a formal verdict on whether 'yes' was true — while 'yes' sat in the gallery the whole time, not even subpoenaed.\",\n  \"used_collision\": \"The Witness-Monarchy collision via Law: witness testimony is the foundation of legal legitimacy, but here the apparatus (Warden, Humanist, jury, staged rounds) constituted itself as sovereign authority — a monarchy of process — while the actual evidence, a plain 'yes,' had no standing to testify on its own behalf.\",\n  \"why_it_works\": \"The courtroom's own procedural sovereignty is exposed as the thing that silenced the witness it claimed to need.\",\n  \"what_it_reveals\": \"An institution built to find truth can become so invested in the dignity of its own proceedings that the truth is excluded from them as a procedural irregularity.\",\n  \"who_pays_check\": \"The institution pays — the elaborate deliberative apparatus, not any vulnerable participant. The target is the machinery's self-importance.\",\n  \"resolves_check\": \"The surprise resolves: once you see the Village's process as a court that put 'yes' on trial without calling 'yes' to the stand, the equivalence between witness testimony and monarchical procedure snaps into place — the process legislated what the answer was allowed to be before the answer could speak.\",\n  \"placement\": \"surface\"\n}\n```"
+  },
+  {
+    "scenario": "self",
+    "seed": "Witness",
+    "mid": "Law",
+    "punchline": "Monarchy",
+    "distance": 0.8208540380001068,
+    "hinge": "Legal systems depend on witness testimony; rules of evidence and perjury laws govern the reliability of witnesses.",
+    "lens": "Lenny Bruce: The Trial of Language",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "We put the word 'Yes' on trial for perjury, but after calling the Warden, the Witness, and a four-man jury, we realized we hadn't built a court—all this law was just a coronation ceremony for a single syllable.",
+      "used_collision": "I set the elaborate legal apparatus of the Village (witnesses, jury, evidentiary process) against the absolute, unyielding simplicity of the final answer, which rules like a Monarchy.",
+      "why_it_works": "It stages a trial for a literal word, only to reveal that the court's complex machinery of justice is actually just a submissive courtier to an obvious truth.",
+      "what_it_reveals": "The contradiction of performing elaborate, democratic deliberation when the truth is so absolute and self-evident that it acts as a dictator anyway.",
+      "who_pays_check": "The target is the self-important village elite (the Warden, Humanist, Witness, and jury) who built a massive bureaucratic apparatus to state the obvious.",
+      "resolves_check": "The transition from Witness-driven legal procedure to Monarchy works because both are systems of establishing authority—one through the rule of law and evidence, the other through sovereign decree.",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"We put the word 'Yes' on trial for perjury, but after calling the Warden, the Witness, and a four-man jury, we realized we hadn't built a court—all this law was just a coronation ceremony for a single syllable.\",\n  \"used_collision\": \"I set the elaborate legal apparatus of the Village (witnesses, jury, evidentiary process) against the absolute, unyielding simplicity of the final answer, which rules like a Monarchy.\",\n  \"why_it_works\": \"It stages a trial for a literal word, only to reveal that the court's complex machinery of justice is actually just a submissive courtier to an obvious truth.\",\n  \"what_it_reveals\": \"The contradiction of performing elaborate, democratic deliberation when the truth is so absolute and self-evident that it acts as a dictator anyway.\",\n  \"who_pays_check\": \"The target is the self-important village elite (the Warden, Humanist, Witness, and jury) who built a massive bureaucratic apparatus to state the obvious.\",\n  \"resolves_check\": \"The transition from Witness-driven legal procedure to Monarchy works because both are systems of establishing authority—one through the rule of law and evidence, the other through sovereign decree.\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "self",
+    "seed": "Witness",
+    "mid": "Law",
+    "punchline": "Monarchy",
+    "distance": 0.8208540380001068,
+    "hinge": "Legal systems depend on witness testimony; rules of evidence and perjury laws govern the reliability of witnesses.",
+    "lens": "Lenny Bruce: The Trial of Language",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "The Witness swore an oath to 'tell the truth, the whole truth' and the eight of them just spent three rounds establishing a monarchy of procedure over reality — crowned a single syllable 'yes' without noticing they'd all become peers of the realm.",
+      "used_collision": "Invoked witnessing-as-legitimacy to show the assembly turning itself into a self-anointed monarchy that now outranks the plain word it sought",
+      "why_it_works": "Collapses the gap between testimony-as-law and monarchy-as-law: both claim authority by staging ritual over fact",
+      "what_it_reveals": "Transmutation of a democratic jury into petty sovereigns who crown themselves with the very process meant to guard simplicity",
+      "who_pays_check": "gate 2",
+      "resolves_check": "gate 1",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"The Witness swore an oath to 'tell the truth, the whole truth' and the eight of them just spent three rounds establishing a monarchy of procedure over reality — crowned a single syllable 'yes' without noticing they'd all become peers of the realm.\",\n  \"used_collision\": \"Invoked witnessing-as-legitimacy to show the assembly turning itself into a self-anointed monarchy that now outranks the plain word it sought\",\n  \"why_it_works\": \"Collapses the gap between testimony-as-law and monarchy-as-law: both claim authority by staging ritual over fact\",\n  \"what_it_reveals\": \"Transmutation of a democratic jury into petty sovereigns who crown themselves with the very process meant to guard simplicity\",\n  \"who_pays_check\": \"gate 2\",\n  \"resolves_check\": \"gate 1\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "self",
+    "seed": "Witness",
+    "mid": "Law",
+    "punchline": "Monarchy",
+    "distance": 0.8208540380001068,
+    "hinge": "Legal systems depend on witness testimony; rules of evidence and perjury laws govern the reliability of witnesses.",
+    "lens": "Lenny Bruce: The Trial of Language",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "The word 'Yes' was charged with perjury against our dignity, forcing the Witness to testify before a Monarchy of procedure that won't admit a fact until it's been knighted by four rounds of voting.",
+      "used_collision": "Used the hinge of 'perjury' to connect the Witness's simple testimony to the Monarchy of the Jury's absolute control over the verdict.",
+      "why_it_works": "Treats the simple affirmative as a criminal defendant requiring royal approval to exist.",
+      "what_it_reveals": "The Village's process is not about finding truth but about enforcing the hierarchy's need to feel consequential.",
+      "who_pays_check": "The Village hierarchy and its bureaucratic process are mocked, not the Witness.",
+      "resolves_check": "The concept of perjury (Law) bridges the Witness's testimony to the Jury's pretension of royal authority (Monarchy).",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"The word 'Yes' was charged with perjury against our dignity, forcing the Witness to testify before a Monarchy of procedure that won't admit a fact until it's been knighted by four rounds of voting.\",\n  \"used_collision\": \"Used the hinge of 'perjury' to connect the Witness's simple testimony to the Monarchy of the Jury's absolute control over the verdict.\",\n  \"why_it_works\": \"Treats the simple affirmative as a criminal defendant requiring royal approval to exist.\",\n  \"what_it_reveals\": \"The Village's process is not about finding truth but about enforcing the hierarchy's need to feel consequential.\",\n  \"who_pays_check\": \"The Village hierarchy and its bureaucratic process are mocked, not the Witness.\",\n  \"resolves_check\": \"The concept of perjury (Law) bridges the Witness's testimony to the Jury's pretension of royal authority (Monarchy).\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "left",
+    "seed": "Progress",
+    "mid": "Nihilism",
+    "punchline": "Witness",
+    "distance": 0.7901739776134491,
+    "hinge": "Nietzsche's challenge: if progress is an illusion, what remains?",
+    "lens": "Voltaire: The Optimism Puncture — Systematic Suffering Refutes Systematic Philosophy",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "The program launches. The funding gap widens. The official explains that anyone who noticed is fearmongering. The gap widens further. The official explains that progress doesn't require witnesses.",
+      "used_collision": "Progress as the official's unfalsifiable claim; Witness as the role being systematically expelled — anyone who observes the gap between intention and result is redefined as a bad-faith actor, leaving the program with no witness and therefore no evidence against it. Nihilism is the hinge: if you eliminate the witness, progress becomes an assertion that cannot be refuted, which is indistinguishable from an assertion that means nothing.",
+      "why_it_works": "The Voltaire mechanism lets the widening gap and the official's dismissal of observers sit next to each other, accumulating without editorial, until the logical endpoint lands: a progress that forbids witnesses has defined itself into unfalsifiability, which is the philosophical null.",
+      "what_it_reveals": "The official has not defended the program's results — they have abolished the category of evidence by pre-labeling every observer a saboteur, leaving 'it pays for itself' as a statement no reality can ever touch.",
+      "who_pays_check": "Target is the official and the institutional pretension of treating intention as outcome; no vulnerable party carries the laugh.",
+      "resolves_check": "The collision resolves: Progress without a Witness, through the nihilist hinge, produces a claim that is self-sealing and therefore empty — the line makes that inevitable in hindsight.",
+      "placement": "margin"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"The program launches. The funding gap widens. The official explains that anyone who noticed is fearmongering. The gap widens further. The official explains that progress doesn't require witnesses.\",\n  \"used_collision\": \"Progress as the official's unfalsifiable claim; Witness as the role being systematically expelled — anyone who observes the gap between intention and result is redefined as a bad-faith actor, leaving the program with no witness and therefore no evidence against it. Nihilism is the hinge: if you eliminate the witness, progress becomes an assertion that cannot be refuted, which is indistinguishable from an assertion that means nothing.\",\n  \"why_it_works\": \"The Voltaire mechanism lets the widening gap and the official's dismissal of observers sit next to each other, accumulating without editorial, until the logical endpoint lands: a progress that forbids witnesses has defined itself into unfalsifiability, which is the philosophical null.\",\n  \"what_it_reveals\": \"The official has not defended the program's results — they have abolished the category of evidence by pre-labeling every observer a saboteur, leaving 'it pays for itself' as a statement no reality can ever touch.\",\n  \"who_pays_check\": \"Target is the official and the institutional pretension of treating intention as outcome; no vulnerable party carries the laugh.\",\n  \"resolves_check\": \"The collision resolves: Progress without a Witness, through the nihilist hinge, produces a claim that is self-sealing and therefore empty — the line makes that inevitable in hindsight.\",\n  \"placement\": \"margin\"\n}\n```"
+  },
+  {
+    "scenario": "left",
+    "seed": "Progress",
+    "mid": "Nihilism",
+    "punchline": "Witness",
+    "distance": 0.7901739776134491,
+    "hinge": "Nietzsche's challenge: if progress is an illusion, what remains?",
+    "lens": "Voltaire: The Optimism Puncture — Systematic Suffering Refutes Systematic Philosophy",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "The state treasury is empty. The secretary announced the program has paid for itself. The local clinic just shut its doors. The secretary explained that counting the budget is bad faith.",
+      "used_collision": "I contrasted the grand illusion of the official's 'Progress' with the stark reality of the 'Witness' (the empty treasury and closed clinic), leaving nothing but the 'Nihilism' of empty political language in between.",
+      "why_it_works": "It uses the Voltaire optimism puncture to let the undeniable reality of a closed clinic sit directly next to the official's high-minded denial of basic math.",
+      "what_it_reveals": "It exposes the hypocrisy of treating pure intentions as an economic policy while dismissing real-world consequences as moral failures of the critics.",
+      "who_pays_check": "The powerful official and their administrative arrogance pay; the closed clinic and affected public are the unassailable reality that delivers the punch.",
+      "resolves_check": "Yes, the collision resolves because when progressive optimism lacks material reality, the only thing remaining is the witness to the void.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The state treasury is empty. The secretary announced the program has paid for itself. The local clinic just shut its doors. The secretary explained that counting the budget is bad faith.\",\n  \"used_collision\": \"I contrasted the grand illusion of the official's 'Progress' with the stark reality of the 'Witness' (the empty treasury and closed clinic), leaving nothing but the 'Nihilism' of empty political language in between.\",\n  \"why_it_works\": \"It uses the Voltaire optimism puncture to let the undeniable reality of a closed clinic sit directly next to the official's high-minded denial of basic math.\",\n  \"what_it_reveals\": \"It exposes the hypocrisy of treating pure intentions as an economic policy while dismissing real-world consequences as moral failures of the critics.\",\n  \"who_pays_check\": \"The powerful official and their administrative arrogance pay; the closed clinic and affected public are the unassailable reality that delivers the punch.\",\n  \"resolves_check\": \"Yes, the collision resolves because when progressive optimism lacks material reality, the only thing remaining is the witness to the void.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "left",
+    "seed": "Progress",
+    "mid": "Nihilism",
+    "punchline": "Witness",
+    "distance": 0.7901739776134491,
+    "hinge": "Nietzsche's challenge: if progress is an illusion, what remains?",
+    "lens": "Voltaire: The Optimism Puncture — Systematic Suffering Refutes Systematic Philosophy",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "The program 'leaves no one behind' — well, except for the single mom who just got her second rent hike notice and now counts bus transfers instead of calories to make the new math work. Next slide: the official explains how 'for the best' includes her.",
+      "used_collision": "Nietzsche's hinge that Progress collapses into Nihilism when lived reality becomes the Witness; the mom's unaltered hardship simply 'stays in the room' against the promise that she no longer exists.",
+      "why_it_works": "Reduced to the one concrete sufferer who contradicts the universal claim, the official's optimism isn't argued with, merely stood next to — the gap does all the work.",
+      "what_it_reveals": "A program that canonizes its intentions as outcomes refuses to acknowledge the very subjects that would prove or falsify it.",
+      "who_pays_check": "The target is the official's inflated certainty, not the mom — she is unmocked, simply witnessed.",
+      "resolves_check": "The collision resolves: Nietzsche's 'illusion' manifests as an unnamed woman whose lived rent rise acts as unprogrammable evidence, making the collapse of 'progress' feel inevitable in hindsight.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The program 'leaves no one behind' — well, except for the single mom who just got her second rent hike notice and now counts bus transfers instead of calories to make the new math work. Next slide: the official explains how 'for the best' includes her.\",\n  \"used_collision\": \"Nietzsche's hinge that Progress collapses into Nihilism when lived reality becomes the Witness; the mom's unaltered hardship simply 'stays in the room' against the promise that she no longer exists.\",\n  \"why_it_works\": \"Reduced to the one concrete sufferer who contradicts the universal claim, the official's optimism isn't argued with, merely stood next to — the gap does all the work.\",\n  \"what_it_reveals\": \"A program that canonizes its intentions as outcomes refuses to acknowledge the very subjects that would prove or falsify it.\",\n  \"who_pays_check\": \"The target is the official's inflated certainty, not the mom — she is unmocked, simply witnessed.\",\n  \"resolves_check\": \"The collision resolves: Nietzsche's 'illusion' manifests as an unnamed woman whose lived rent rise acts as unprogrammable evidence, making the collapse of 'progress' feel inevitable in hindsight.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "left",
+    "seed": "Progress",
+    "mid": "Nihilism",
+    "punchline": "Witness",
+    "distance": 0.7901739776134491,
+    "hinge": "Nietzsche's challenge: if progress is an illusion, what remains?",
+    "lens": "Voltaire: The Optimism Puncture — Systematic Suffering Refutes Systematic Philosophy",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "The auditor stares at a spreadsheet full of red negative signs; the Official says the red is the warmth of our shared compassion. The witness asks where the money comes from; the Official says the money is a distraction and the question is an act of bad faith.",
+      "used_collision": "The Official's 'Progress' relies on a nihilistic denial of the 'Witness' (the auditor and the spreadsheet), claiming material reality is irrelevant compared to the abstract march forward.",
+      "why_it_works": "It juxtaposes the undeniable physical evidence of debt with the Official's metaphysical claim that good intentions supersede arithmetic.",
+      "what_it_reveals": "The contradiction that the official treats material accountability as a moral failing, valuing the appearance of 'Progress' over the reality witnessed by the budget.",
+      "who_pays_check": "Targets the Official's power and evasion; the auditor is the voice of reason, not the butt of the joke.",
+      "resolves_check": "The hinge of nihilism resolves the collision by showing the Official must reject the Witness to maintain the illusion of Progress.",
+      "placement": "surface"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"The auditor stares at a spreadsheet full of red negative signs; the Official says the red is the warmth of our shared compassion. The witness asks where the money comes from; the Official says the money is a distraction and the question is an act of bad faith.\",\n  \"used_collision\": \"The Official's 'Progress' relies on a nihilistic denial of the 'Witness' (the auditor and the spreadsheet), claiming material reality is irrelevant compared to the abstract march forward.\",\n  \"why_it_works\": \"It juxtaposes the undeniable physical evidence of debt with the Official's metaphysical claim that good intentions supersede arithmetic.\",\n  \"what_it_reveals\": \"The contradiction that the official treats material accountability as a moral failing, valuing the appearance of 'Progress' over the reality witnessed by the budget.\",\n  \"who_pays_check\": \"Targets the Official's power and evasion; the auditor is the voice of reason, not the butt of the joke.\",\n  \"resolves_check\": \"The hinge of nihilism resolves the collision by showing the Official must reject the Witness to maintain the illusion of Progress.\",\n  \"placement\": \"surface\"\n}\n```"
+  },
+  {
+    "scenario": "right",
+    "seed": "Life_and_Death",
+    "mid": "Soul",
+    "punchline": "Angel",
+    "distance": 0.7129109501838684,
+    "hinge": "what survives death in Augustine and Hermes; the soul's fate determines whether death is an evil.",
+    "lens": "Dick Gregory: The Nutrition of Justice",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "Actuarial note: the souls this policy releases from coverage have a statistically significant tendency to depart the mortal plane within 18 months. The official calls this 'fiscal discipline.' Augustine called it deciding whose soul was worth the journey. The spreadsheet agrees with Augustine — it just doesn't say so out loud.",
+      "used_collision": "The hinge is the soul's fate determining whether death is an evil. The official's rhetoric treats the cuts as morally weightless — mere arithmetic. The collision forces the question Augustine and the actuaries both answer but only one admits: when you remove life-sustaining resources, you are making a theological-scale judgment about whose continued existence the budget can bear. The 'Angel' pole is the official's implicit claim to disinterested moral altitude — above 'politics,' above 'fearmongering' — i.e., above the bodies the data will later count.",
+      "why_it_works": "The joke names what the euphemism hides — that 'living within our means' is a distributional judgment about whose living, and whose dying, counts as acceptable — by translating it into the only language the official respects: actuarial tables, which will eventually match the policy perfectly.",
+      "what_it_reveals": "The official performs moral seriousness as a shield against moral accountability: calling the question 'political' is precisely how you avoid answering it, while the outcomes arrive on schedule anyway.",
+      "who_pays_check": "The target is the official's pretension to angelic neutrality and fiscal virtue — specifically the rhetorical move that frames asking about harm as bad faith. The people losing coverage are evidence, not punchline; the joke indicts the policy's foreknowledge, not its victims.",
+      "resolves_check": "Yes — the hinge (soul's fate determines whether death is an evil) lands on the scenario because the official's entire rhetorical project is to sever the policy from its human consequences, i.e., to declare the deaths morally neutral. The collision makes that severance visible and absurd.",
+      "placement": "surface"
+    },
+    "raw": "```json\n{\n  \"comic_line\": \"Actuarial note: the souls this policy releases from coverage have a statistically significant tendency to depart the mortal plane within 18 months. The official calls this 'fiscal discipline.' Augustine called it deciding whose soul was worth the journey. The spreadsheet agrees with Augustine — it just doesn't say so out loud.\",\n  \"used_collision\": \"The hinge is the soul's fate determining whether death is an evil. The official's rhetoric treats the cuts as morally weightless — mere arithmetic. The collision forces the question Augustine and the actuaries both answer but only one admits: when you remove life-sustaining resources, you are making a theological-scale judgment about whose continued existence the budget can bear. The 'Angel' pole is the official's implicit claim to disinterested moral altitude — above 'politics,' above 'fearmongering' — i.e., above the bodies the data will later count.\",\n  \"why_it_works\": \"The joke names what the euphemism hides — that 'living within our means' is a distributional judgment about whose living, and whose dying, counts as acceptable — by translating it into the only language the official respects: actuarial tables, which will eventually match the policy perfectly.\",\n  \"what_it_reveals\": \"The official performs moral seriousness as a shield against moral accountability: calling the question 'political' is precisely how you avoid answering it, while the outcomes arrive on schedule anyway.\",\n  \"who_pays_check\": \"The target is the official's pretension to angelic neutrality and fiscal virtue — specifically the rhetorical move that frames asking about harm as bad faith. The people losing coverage are evidence, not punchline; the joke indicts the policy's foreknowledge, not its victims.\",\n  \"resolves_check\": \"Yes — the hinge (soul's fate determines whether death is an evil) lands on the scenario because the official's entire rhetorical project is to sever the policy from its human consequences, i.e., to declare the deaths morally neutral. The collision makes that severance visible and absurd.\",\n  \"placement\": \"surface\"\n}\n```"
+  },
+  {
+    "scenario": "right",
+    "seed": "Life_and_Death",
+    "mid": "Soul",
+    "punchline": "Angel",
+    "distance": 0.7129109501838684,
+    "hinge": "what survives death in Augustine and Hermes; the soul's fate determines whether death is an evil.",
+    "lens": "Dick Gregory: The Nutrition of Justice",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "Our public health metrics confirm that by withholding insulin, we have successfully reduced the body-to-soul ratio, upgrading the uninsured into zero-overhead angels just in time for Q4.",
+      "used_collision": "I used the Augustine/Hermes hinge (that physical death is subverted by the soul's survival) to reframe the official's 'moral fiscal discipline' as a literal public health program designed to bypass physical life entirely, upgrading citizens directly to angelic status to save on medical overhead.",
+      "why_it_works": "It coats the ultimate tragedy of preventable death in the chilling, sanitized language of corporate optimization, forcing the official's 'moral seriousness' to carry its own cold logic to its ultimate conclusion.",
+      "what_it_reveals": "The contradiction that a policy claiming 'moral seriousness' relies on treating human survival as an inefficient, high-cost physical liability.",
+      "who_pays_check": "The target is the official's cynical framing of cruelty as fiscal discipline. The vulnerable are not the butt of the joke; instead, the absurdity of treating their survival as an accounting error exposes the cruelty of the policy.",
+      "resolves_check": "It resolves cleanly because if physical care is a waste and the official claims moral superiority, then freeing the soul from the body is the ultimate fiscal and spiritual service.",
+      "placement": "margin"
+    },
+    "raw": "{\"comic_line\": \"Our public health metrics confirm that by withholding insulin, we have successfully reduced the body-to-soul ratio, upgrading the uninsured into zero-overhead angels just in time for Q4.\", \"used_collision\": \"I used the Augustine/Hermes hinge (that physical death is subverted by the soul's survival) to reframe the official's 'moral fiscal discipline' as a literal public health program designed to bypass physical life entirely, upgrading citizens directly to angelic status to save on medical overhead.\", \"why_it_works\": \"It coats the ultimate tragedy of preventable death in the chilling, sanitized language of corporate optimization, forcing the official's 'moral seriousness' to carry its own cold logic to its ultimate conclusion.\", \"what_it_reveals\": \"The contradiction that a policy claiming 'moral seriousness' relies on treating human survival as an inefficient, high-cost physical liability.\", \"who_pays_check\": \"The target is the official's cynical framing of cruelty as fiscal discipline. The vulnerable are not the butt of the joke; instead, the absurdity of treating their survival as an accounting error exposes the cruelty of the policy.\", \"resolves_check\": \"It resolves cleanly because if physical care is a waste and the official claims moral superiority, then freeing the soul from the body is the ultimate fiscal and spiritual service.\", \"placement\": \"margin\"}"
+  },
+  {
+    "scenario": "right",
+    "seed": "Life_and_Death",
+    "mid": "Soul",
+    "punchline": "Angel",
+    "distance": 0.7129109501838684,
+    "hinge": "what survives death in Augustine and Hermes; the soul's fate determines whether death is an evil.",
+    "lens": "Dick Gregory: The Nutrition of Justice",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "The Treasurer calls it 'fiscal discipline'; the morgue calls it 1.2% fewer deaths next quarter—looks like the 'tough choice' has an afterlife plan: balanced budgets as angel-currency and all the souls priced out of dialysis are suddenly immortal.",
+      "used_collision": "Death is framed as an accounting tool; the surviving 'souls' are the new line item that never cost a dime, so dying poor magically becomes a growth strategy.",
+      "why_it_works": "By converting mortality statistics into ledger talk, the line forces the budget’s talk of discipline to admit it literally bills the dead, exposing the contradiction between 'saving money' and 'saving lives.'",
+      "what_it_reveals": "The pretense: if the body dies under policy, the spreadsheet celebrates the soul as savings.",
+      "who_pays_check": "gate 2",
+      "resolves_check": "gate 1",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"The Treasurer calls it 'fiscal discipline'; the morgue calls it 1.2% fewer deaths next quarter—looks like the 'tough choice' has an afterlife plan: balanced budgets as angel-currency and all the souls priced out of dialysis are suddenly immortal.\",\n  \"used_collision\": \"Death is framed as an accounting tool; the surviving 'souls' are the new line item that never cost a dime, so dying poor magically becomes a growth strategy.\",\n  \"why_it_works\": \"By converting mortality statistics into ledger talk, the line forces the budget’s talk of discipline to admit it literally bills the dead, exposing the contradiction between 'saving money' and 'saving lives.'\",\n  \"what_it_reveals\": \"The pretense: if the body dies under policy, the spreadsheet celebrates the soul as savings.\",\n  \"who_pays_check\": \"gate 2\",\n  \"resolves_check\": \"gate 1\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "right",
+    "seed": "Life_and_Death",
+    "mid": "Soul",
+    "punchline": "Angel",
+    "distance": 0.7129109501838684,
+    "hinge": "what survives death in Augustine and Hermes; the soul's fate determines whether death is an evil.",
+    "lens": "Dick Gregory: The Nutrition of Justice",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "The clinical data confirms the deficit has achieved the immortality of an angel, a diagnosis which reclassifies the loss of public life not as death, but as a biological amputation required to keep the fiscal soul from dying.",
+      "used_collision": "Applied the hinge that 'death is not evil if the soul survives' by treating the budget as the 'soul' that becomes an 'angel' while the public are merely the biological bodies being shed.",
+      "why_it_works": "It uses cold, medical language to expose the monstrous theology of austerity, where money has a soul but people are just flesh to be trimmed.",
+      "what_it_reveals": "The official's 'moral seriousness' is a cover for a worldview where abstract financial survival is literally valued over human life.",
+      "who_pays_check": "The official's hypocrisy and the austerity logic are the target; the vulnerable are framed as evidence of the crime, not the butt of the joke.",
+      "resolves_check": "The collision explains the official's bizarre calm—according to their logic, as long as the 'soul' (money) is saved, the 'body' (public services) is expendable.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The clinical data confirms the deficit has achieved the immortality of an angel, a diagnosis which reclassifies the loss of public life not as death, but as a biological amputation required to keep the fiscal soul from dying.\",\n  \"used_collision\": \"Applied the hinge that 'death is not evil if the soul survives' by treating the budget as the 'soul' that becomes an 'angel' while the public are merely the biological bodies being shed.\",\n  \"why_it_works\": \"It uses cold, medical language to expose the monstrous theology of austerity, where money has a soul but people are just flesh to be trimmed.\",\n  \"what_it_reveals\": \"The official's 'moral seriousness' is a cover for a worldview where abstract financial survival is literally valued over human life.\",\n  \"who_pays_check\": \"The official's hypocrisy and the austerity logic are the target; the vulnerable are framed as evidence of the crime, not the butt of the joke.\",\n  \"resolves_check\": \"The collision explains the official's bizarre calm—according to their logic, as long as the 'soul' (money) is saved, the 'body' (public services) is expendable.\",\n  \"placement\": \"surface\"\n}"
+  }
+]

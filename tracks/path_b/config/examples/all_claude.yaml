@@ -1,0 +1,3 @@
+# All roles use Claude Haiku: a single-model baseline.
+# (claude-3.5-haiku, used originally, is retired on OpenRouter; updated 2026-12-08.)
+default_model: "anthropic/claude-haiku-4.5"

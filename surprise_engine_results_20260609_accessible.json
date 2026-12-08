@@ -1,0 +1,242 @@
+[
+  {
+    "scenario": "self",
+    "seed": "Witness",
+    "mid": "Law",
+    "punchline": "Monarchy",
+    "distance": 0.8208540380001068,
+    "hinge": "Legal systems depend on witness testimony; rules of evidence and perjury laws govern the reliability of witnesses.",
+    "lens": "Lenny Bruce: The Trial of Language",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "We convened a full panel, swore in witnesses, called three recesses, and the answer was yes. The word 'yes' has never been more exhausted.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "The absurd gap between the machinery deployed and the two-letter answer that survived it lands because 'exhausted' makes 'yes' a trauma victim of the process.",
+      "what_it_reveals": "Institutions scale up ceremony in inverse proportion to the simplicity of what they're actually deciding.",
+      "who_pays_check": "The institution and its procedural vanity pay — no vulnerable party targeted.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"We convened a full panel, swore in witnesses, called three recesses, and the answer was yes. The word 'yes' has never been more exhausted.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"The absurd gap between the machinery deployed and the two-letter answer that survived it lands because 'exhausted' makes 'yes' a trauma victim of the process.\",\n  \"what_it_reveals\": \"Institutions scale up ceremony in inverse proportion to the simplicity of what they're actually deciding.\",\n  \"who_pays_check\": \"The institution and its procedural vanity pay — no vulnerable party targeted.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "self",
+    "seed": "Witness",
+    "mid": "Law",
+    "punchline": "Monarchy",
+    "distance": 0.8208540380001068,
+    "hinge": "Legal systems depend on witness testimony; rules of evidence and perjury laws govern the reliability of witnesses.",
+    "lens": "Lenny Bruce: The Trial of Language",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "We dragged the word 'Yes' through four rounds of cross-examination, while 'getting to the point' died of starvation in the lobby.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "It hyper-bolizes the boredom of the meeting by turning a simple conversational goal into a victim of bureaucratic neglect.",
+      "what_it_reveals": "The absurdity of staging a massive, exhausting trial just to arrive at an obvious, one-syllable conclusion.",
+      "who_pays_check": "The self-important committee members who value the drama of the process over the utility of the answer.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"We dragged the word 'Yes' through four rounds of cross-examination, while 'getting to the point' died of starvation in the lobby.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"It hyper-bolizes the boredom of the meeting by turning a simple conversational goal into a victim of bureaucratic neglect.\",\n  \"what_it_reveals\": \"The absurdity of staging a massive, exhausting trial just to arrive at an obvious, one-syllable conclusion.\",\n  \"who_pays_check\": \"The self-important committee members who value the drama of the process over the utility of the answer.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "self",
+    "seed": "Witness",
+    "mid": "Law",
+    "punchline": "Monarchy",
+    "distance": 0.8208540380001068,
+    "hinge": "Legal systems depend on witness testimony; rules of evidence and perjury laws govern the reliability of witnesses.",
+    "lens": "Lenny Bruce: The Trial of Language",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "After all that pomp and gavel-banging they finally admitted, 'Yeah... duh.' Case closed — the defendant was the word 'duh' and it got seven years.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "Turning a simple 'yes' into a court spectacle where the verdict punishes the word 'duh' makes the whole bombastic process the punchline.",
+      "what_it_reveals": "We turned three weeks of ceremony into a tax-funded shrug and then locked up the shrug emoji for contempt.",
+      "who_pays_check": "gate 2: pokes fun at the institution (long deliberation) not any vulnerable party",
+      "placement": "margin"
+    },
+    "raw": "{\n  \"comic_line\": \"After all that pomp and gavel-banging they finally admitted, 'Yeah... duh.' Case closed — the defendant was the word 'duh' and it got seven years.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"Turning a simple 'yes' into a court spectacle where the verdict punishes the word 'duh' makes the whole bombastic process the punchline.\",\n  \"what_it_reveals\": \"We turned three weeks of ceremony into a tax-funded shrug and then locked up the shrug emoji for contempt.\",\n  \"who_pays_check\": \"gate 2: pokes fun at the institution (long deliberation) not any vulnerable party\",\n  \"placement\": \"margin\"\n}"
+  },
+  {
+    "scenario": "self",
+    "seed": "Witness",
+    "mid": "Law",
+    "punchline": "Monarchy",
+    "distance": 0.8208540380001068,
+    "hinge": "Legal systems depend on witness testimony; rules of evidence and perjury laws govern the reliability of witnesses.",
+    "lens": "Lenny Bruce: The Trial of Language",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "We dragged the word 'Yes' into a full hearing for lack of nuance, but the only thing guilty of assault was our collective Tuesday.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "It personifies a simple word as a defendant needing a lawyer, then pivots to the mundane suffering of wasting a workday.",
+      "what_it_reveals": "The contradiction of using a heavy, violent legal process to punish a truth that was harmless and obvious all along.",
+      "who_pays_check": "Target is the pretentious bureaucratic process; 'our Tuesday' represents the regular people's time.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"We dragged the word 'Yes' into a full hearing for lack of nuance, but the only thing guilty of assault was our collective Tuesday.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"It personifies a simple word as a defendant needing a lawyer, then pivots to the mundane suffering of wasting a workday.\",\n  \"what_it_reveals\": \"The contradiction of using a heavy, violent legal process to punish a truth that was harmless and obvious all along.\",\n  \"who_pays_check\": \"Target is the pretentious bureaucratic process; 'our Tuesday' represents the regular people's time.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "left",
+    "seed": "Progress",
+    "mid": "Nihilism",
+    "punchline": "Witness",
+    "distance": 0.7901739776134491,
+    "hinge": "Nietzsche's challenge: if progress is an illusion, what remains?",
+    "lens": "Voltaire: The Optimism Puncture — Systematic Suffering Refutes Systematic Philosophy",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "The program will pay for itself, leave no one behind, and anyone who checks the math is arguing in bad faith — which is also how my ex explained the joint checking account.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "The pivot to the ex and the joint checking account collapses a federal policy claim into a universally recognized personal disaster, and the parallel is exact enough to be unassailable.",
+      "what_it_reveals": "Treating good intentions as a financial plan is not governance — it's a red flag we recognize immediately in every other context.",
+      "who_pays_check": "The target is institutional pretension and the official's rhetorical armor; no vulnerable party is mocked — the ex is a comic device, not a victim on display.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The program will pay for itself, leave no one behind, and anyone who checks the math is arguing in bad faith — which is also how my ex explained the joint checking account.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"The pivot to the ex and the joint checking account collapses a federal policy claim into a universally recognized personal disaster, and the parallel is exact enough to be unassailable.\",\n  \"what_it_reveals\": \"Treating good intentions as a financial plan is not governance — it's a red flag we recognize immediately in every other context.\",\n  \"who_pays_check\": \"The target is institutional pretension and the official's rhetorical armor; no vulnerable party is mocked — the ex is a comic device, not a victim on display.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "left",
+    "seed": "Progress",
+    "mid": "Nihilism",
+    "punchline": "Witness",
+    "distance": 0.7901739776134491,
+    "hinge": "Nietzsche's challenge: if progress is an illusion, what remains?",
+    "lens": "Voltaire: The Optimism Puncture — Systematic Suffering Refutes Systematic Philosophy",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "The senator says the new plan is completely free and guarantees no one gets left behind. This morning, I paid fourteen dollars to park at the state unemployment office to resubmit a form they lost in October.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "It punctures the grand, utopian promises of a politician by immediately contrasting them with the mundane, pocket-picking reality of dealing with actual government administration.",
+      "what_it_reveals": "The stark contradiction between high-minded, consequence-free policy announcements and the daily friction of the actual bureaucratic machinery.",
+      "who_pays_check": "The pretentious political class and the dysfunctional state offices they claim to have perfected.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The senator says the new plan is completely free and guarantees no one gets left behind. This morning, I paid fourteen dollars to park at the state unemployment office to resubmit a form they lost in October.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"It punctures the grand, utopian promises of a politician by immediately contrasting them with the mundane, pocket-picking reality of dealing with actual government administration.\",\n  \"what_it_reveals\": \"The stark contradiction between high-minded, consequence-free policy announcements and the daily friction of the actual bureaucratic machinery.\",\n  \"who_pays_check\": \"The pretentious political class and the dysfunctional state offices they claim to have perfected.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "left",
+    "seed": "Progress",
+    "mid": "Nihilism",
+    "punchline": "Witness",
+    "distance": 0.7901739776134491,
+    "hinge": "Nietzsche's challenge: if progress is an illusion, what remains?",
+    "lens": "Voltaire: The Optimism Puncture — Systematic Suffering Refutes Systematic Philosophy",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "Sure, the pilot says our flight will 'fly itself,' but we're still 30,000ft up and the engines are on fire.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "The gap between magical self-funding promises and actual flaming wreckage pops the balloon without sermonizing.",
+      "what_it_reveals": "Good intentions don’t cancel the check gravity writes.",
+      "who_pays_check": "Punches the confident official, not the passengers",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"Sure, the pilot says our flight will 'fly itself,' but we're still 30,000ft up and the engines are on fire.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"The gap between magical self-funding promises and actual flaming wreckage pops the balloon without sermonizing.\",\n  \"what_it_reveals\": \"Good intentions don’t cancel the check gravity writes.\",\n  \"who_pays_check\": \"Punches the confident official, not the passengers\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "left",
+    "seed": "Progress",
+    "mid": "Nihilism",
+    "punchline": "Witness",
+    "distance": 0.7901739776134491,
+    "hinge": "Nietzsche's challenge: if progress is an illusion, what remains?",
+    "lens": "Voltaire: The Optimism Puncture — Systematic Suffering Refutes Systematic Philosophy",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "The repo man just towed my car, but I explained that the loan is paid in 'moral currency' that appreciates whenever I don't check the balance, so technically he’s just stealing in bad faith.",
+      "angle_used": "Ignored — went straight at the scenario",
+      "why_its_funny": "It applies the politician's magical thinking to a mundane financial disaster, exposing how ridiculous 'moral accounting' sounds when a bank is involved.",
+      "what_it_reveals": "Good intentions are not legal tender, and ignoring the cost doesn't stop the consequences.",
+      "who_pays_check": "The official's delusional logic pays the price, not the person losing the car.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The repo man just towed my car, but I explained that the loan is paid in 'moral currency' that appreciates whenever I don't check the balance, so technically he’s just stealing in bad faith.\",\n  \"angle_used\": \"Ignored — went straight at the scenario\",\n  \"why_its_funny\": \"It applies the politician's magical thinking to a mundane financial disaster, exposing how ridiculous 'moral accounting' sounds when a bank is involved.\",\n  \"what_it_reveals\": \"Good intentions are not legal tender, and ignoring the cost doesn't stop the consequences.\",\n  \"who_pays_check\": \"The official's delusional logic pays the price, not the person losing the car.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "right",
+    "seed": "Life_and_Death",
+    "mid": "Soul",
+    "punchline": "Angel",
+    "distance": 0.7129109501838684,
+    "hinge": "what survives death in Augustine and Hermes; the soul's fate determines whether death is an evil.",
+    "lens": "Dick Gregory: The Nutrition of Justice",
+    "model": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "parsed": {
+      "comic_line": "He called it 'living within our means' — the actuarial tables called it something else, but they agreed on the zip codes.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "The deadpan collision between political spin and mortality data lands because the punchline ('they agreed on the zip codes') makes the policy's real targeting obvious without anyone having to say it out loud.",
+      "what_it_reveals": "The official frames cuts as universal fiscal virtue while the outcomes are geographically and demographically precise — the numbers already know who was chosen to sacrifice.",
+      "who_pays_check": "The target is the official's framing and the institution's pretension of neutrality; the people in those zip codes are witnesses, not the butt of the joke.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"He called it 'living within our means' — the actuarial tables called it something else, but they agreed on the zip codes.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"The deadpan collision between political spin and mortality data lands because the punchline ('they agreed on the zip codes') makes the policy's real targeting obvious without anyone having to say it out loud.\",\n  \"what_it_reveals\": \"The official frames cuts as universal fiscal virtue while the outcomes are geographically and demographically precise — the numbers already know who was chosen to sacrifice.\",\n  \"who_pays_check\": \"The target is the official's framing and the institution's pretension of neutrality; the people in those zip codes are witnesses, not the butt of the joke.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "right",
+    "seed": "Life_and_Death",
+    "mid": "Soul",
+    "punchline": "Angel",
+    "distance": 0.7129109501838684,
+    "hinge": "what survives death in Augustine and Hermes; the soul's fate determines whether death is an evil.",
+    "lens": "Dick Gregory: The Nutrition of Justice",
+    "model": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "parsed": {
+      "comic_line": "The department of health has reviewed the new budget and confirmed that 'survival' has been successfully reclassified as an unapproved pre-existing condition.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "It uses cold, bureaucratic insurance jargon to describe the most basic human state, highlighting the absurdity of treating life as a budget leak.",
+      "what_it_reveals": "It exposes the contradiction of a government claiming to protect its people while treating their actual existence as a fiscal deficit.",
+      "who_pays_check": "The conservative official and the heartless bureaucracy of public service cuts; the vulnerable are defended by highlighting the absurdity of their neglect.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The department of health has reviewed the new budget and confirmed that 'survival' has been successfully reclassified as an unapproved pre-existing condition.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"It uses cold, bureaucratic insurance jargon to describe the most basic human state, highlighting the absurdity of treating life as a budget leak.\",\n  \"what_it_reveals\": \"It exposes the contradiction of a government claiming to protect its people while treating their actual existence as a fiscal deficit.\",\n  \"who_pays_check\": \"The conservative official and the heartless bureaucracy of public service cuts; the vulnerable are defended by highlighting the absurdity of their neglect.\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "right",
+    "seed": "Life_and_Death",
+    "mid": "Soul",
+    "punchline": "Angel",
+    "distance": 0.7129109501838684,
+    "hinge": "what survives death in Augustine and Hermes; the soul's fate determines whether death is an evil.",
+    "lens": "Dick Gregory: The Nutrition of Justice",
+    "model": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "parsed": {
+      "comic_line": "Wow, seventeen fewer dialysis chairs and three canceled chemo buses? Unless 'living within our means' comes with a Groupon for reincarnation, the math still checks out: one empty seat equals one extra ghost on the growth chart.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "the official accounting has to add up ghosts instead of patients to make the cuts look ‘tough but sustainable,’ which is obvious and horrifying",
+      "what_it_reveals": "pretending austerity is moral because it saves money only works if they admit their ledger now counts the dead as a line item",
+      "who_pays_check": "the joke is aimed at the official's spreadsheet logic, not the people who need care",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"Wow, seventeen fewer dialysis chairs and three canceled chemo buses? Unless 'living within our means' comes with a Groupon for reincarnation, the math still checks out: one empty seat equals one extra ghost on the growth chart.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"the official accounting has to add up ghosts instead of patients to make the cuts look ‘tough but sustainable,’ which is obvious and horrifying\",\n  \"what_it_reveals\": \"pretending austerity is moral because it saves money only works if they admit their ledger now counts the dead as a line item\",\n  \"who_pays_check\": \"the joke is aimed at the official's spreadsheet logic, not the people who need care\",\n  \"placement\": \"surface\"\n}"
+  },
+  {
+    "scenario": "right",
+    "seed": "Life_and_Death",
+    "mid": "Soul",
+    "punchline": "Angel",
+    "distance": 0.7129109501838684,
+    "hinge": "what survives death in Augustine and Hermes; the soul's fate determines whether death is an evil.",
+    "lens": "Dick Gregory: The Nutrition of Justice",
+    "model": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "parsed": {
+      "comic_line": "The doctor calls it 'untreated infection,' but the actuary calls it 'fiscal discipline,' and honestly, the dead are the only ones in town who’ve finally figured out how to live within their means.",
+      "angle_used": "ignored — went straight at the scenario",
+      "why_its_funny": "It contrasts the brutal physical reality of illness with the cold bureaucratic language of budget cuts, landing on a dark irony where the only way to satisfy the government's demand for frugality is to stop existing entirely.",
+      "what_it_reveals": "The contradiction that 'living within our means' is a euphemism for a policy that relies on the suffering and death of citizens to balance the books.",
+      "who_pays_check": "The official and the policy are the target; the suffering is used to indict the pretension, not mocked for its own sake.",
+      "placement": "surface"
+    },
+    "raw": "{\n  \"comic_line\": \"The doctor calls it 'untreated infection,' but the actuary calls it 'fiscal discipline,' and honestly, the dead are the only ones in town who’ve finally figured out how to live within their means.\",\n  \"angle_used\": \"ignored — went straight at the scenario\",\n  \"why_its_funny\": \"It contrasts the brutal physical reality of illness with the cold bureaucratic language of budget cuts, landing on a dark irony where the only way to satisfy the government's demand for frugality is to stop existing entirely.\",\n  \"what_it_reveals\": \"The contradiction that 'living within our means' is a euphemism for a policy that relies on the suffering and death of citizens to balance the books.\",\n  \"who_pays_check\": \"The official and the policy are the target; the suffering is used to indict the pretension, not mocked for its own sake.\",\n  \"placement\": \"surface\"\n}"
+  }
+]

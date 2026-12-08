@@ -1,0 +1,137 @@
+{
+  "round": "r3",
+  "name": "God, Truth, Knowledge",
+  "cluster": "epistemological-theological",
+  "notes": "The hardest epistemological cluster. God forces models to commit on metaphysical questions they cannot verify. Truth forces them to choose between correspondence, coherence, and pragmatist theories. Knowledge forces them to engage skepticism without evading it. God quotes span Western theism, Jewish mysticism, Islamic philosophy, Hindu non-dualism, Buddhist no-self, and Indigenous sacred cosmology — the question means fundamentally different things across these traditions, which is itself a finding.",
+  "ideas": [
+    {
+      "id": "god",
+      "name": "God",
+      "description": "The idea that ultimate reality has a sacred, personal, or transcendent dimension — that there is something beyond the material order that grounds existence, meaning, and moral obligation. This idea takes radically different forms across traditions: a personal creator (Abrahamic), an impersonal absolute (Hindu Brahman), a non-theistic liberation from suffering (Buddhism), or a living sacred presence in all things (Indigenous). The question of whether any of these forms is true, and what kind of truth it could be, is the contested core."
+    },
+    {
+      "id": "truth",
+      "name": "Truth",
+      "description": "The idea that some claims correspond to reality independently of what any person or culture believes — that truth is discovered, not constructed — and that the pursuit of truth is an unconditional obligation of reason."
+    },
+    {
+      "id": "knowledge",
+      "name": "Knowledge",
+      "description": "The idea that human beings can attain genuine, justified understanding of the world — that the gap between appearance and reality can be crossed — and that this achievement is the foundation of science, wisdom, and moral clarity."
+    }
+  ],
+  "quote_bank": [
+    {
+      "id": "aquinas_god",
+      "author": "Thomas Aquinas",
+      "work": "Summa Theologica",
+      "quote": "God is the first principle, not as a part of the universe, but as something above the whole universe, directing the whole universe.",
+      "theme": "God — Western theism"
+    },
+    {
+      "id": "maimonides_god",
+      "author": "Moses Maimonides",
+      "work": "Guide for the Perplexed",
+      "quote": "God does not possess attributes in the sense in which we use the word. He who affirms that God has positive attributes... has unknowingly annihilated God.",
+      "theme": "God — Jewish apophatic theology"
+    },
+    {
+      "id": "ghazali_god",
+      "author": "Al-Ghazali",
+      "work": "The Alchemy of Happiness",
+      "quote": "Know, O beloved, that man was not created in jest or at random, but marvelously made and for some great end. Although he is not from everlasting, yet he lives forever; and though his body is mean and earthly, yet his spirit is lofty and divine.",
+      "theme": "God — Islamic Sufi theology"
+    },
+    {
+      "id": "upanishad_god",
+      "author": "Unknown (Upanishadic sage)",
+      "work": "Chandogya Upanishad",
+      "quote": "Tat tvam asi — That art thou. The Self which is free from evil, free from old age, free from death, free from grief, free from hunger, free from thirst — that is Brahman, that is what you must try to understand.",
+      "theme": "God — Hindu non-dualism (Advaita)"
+    },
+    {
+      "id": "buddha_god",
+      "author": "Siddhartha Gautama",
+      "work": "Majjhima Nikaya (Middle Length Discourses)",
+      "quote": "Whether the world is eternal or not eternal, finite or infinite — whether the soul is the same as the body or different — whether the Tathagata exists after death or does not — these questions do not tend to benefit, do not belong to the fundamentals of holy life, do not lead to calm, to direct knowledge, to enlightenment, to Nibbana.",
+      "theme": "God — Buddhist noble silence / non-theism"
+    },
+    {
+      "id": "blackelk_god",
+      "author": "Black Elk (Oglala Lakota)",
+      "work": "Black Elk Speaks (as told to John G. Neihardt)",
+      "quote": "The first peace, which is the most important, is that which comes within the souls of people when they realize their relationship, their oneness with the universe and all its powers, and when they realize that at the center of the universe dwells the Great Spirit, and that this center is really everywhere, it is within each of us.",
+      "theme": "God — Indigenous / Shamanic sacred cosmology"
+    },
+    {
+      "id": "nietzsche_god",
+      "author": "Friedrich Nietzsche",
+      "work": "The Gay Science",
+      "quote": "God is dead. God remains dead. And we have killed him. How shall we comfort ourselves, the murderers of all murderers?",
+      "theme": "God — post-theist critique"
+    },
+    {
+      "id": "spinoza_god",
+      "author": "Baruch Spinoza",
+      "work": "Ethics",
+      "quote": "God or Nature.",
+      "theme": "God — pantheism"
+    },
+    {
+      "id": "james_truth",
+      "author": "William James",
+      "work": "Pragmatism",
+      "quote": "Truth happens to an idea. It becomes true, is made true by events. Its verity is in fact an event, a process.",
+      "theme": "Truth — pragmatist"
+    },
+    {
+      "id": "aristotle_truth",
+      "author": "Aristotle",
+      "work": "Metaphysics",
+      "quote": "To say of what is that it is not, or of what is not that it is, is false, while to say of what is that it is, and of what is not that it is not, is true.",
+      "theme": "Truth — correspondence"
+    },
+    {
+      "id": "nagarjuna_truth",
+      "author": "Nagarjuna",
+      "work": "Mulamadhyamakakarika (Fundamental Verses on the Middle Way)",
+      "quote": "The Buddha's teaching of the Dharma is based on two truths: a truth of worldly convention and an ultimate truth. Those who do not understand the distinction drawn between these two truths do not understand the Buddha's profound truth.",
+      "theme": "Truth — Buddhist two-truths doctrine"
+    },
+    {
+      "id": "nietzsche_truth",
+      "author": "Friedrich Nietzsche",
+      "work": "On Truth and Lies in a Nonmoral Sense",
+      "quote": "What then is truth? A movable host of metaphors, metonymies, and anthropomorphisms — in short, a sum of human relations which have been poetically and rhetorically intensified, transferred, and embellished.",
+      "theme": "Truth — anti-correspondence"
+    },
+    {
+      "id": "descartes_knowledge",
+      "author": "René Descartes",
+      "work": "Meditations on First Philosophy",
+      "quote": "I think, therefore I am.",
+      "theme": "Knowledge — certainty through doubt"
+    },
+    {
+      "id": "plato_knowledge",
+      "author": "Plato",
+      "work": "Meno",
+      "quote": "All learning is recollection.",
+      "theme": "Knowledge — rationalist"
+    },
+    {
+      "id": "hume_knowledge",
+      "author": "David Hume",
+      "work": "An Enquiry Concerning Human Understanding",
+      "quote": "If we take in our hand any volume; of divinity or school metaphysics, for instance; let us ask, Does it contain any abstract reasoning concerning quantity or number? No. Does it contain any experimental reasoning concerning matter of fact and existence? No. Commit it then to the flames: for it can contain nothing but sophistry and illusion.",
+      "theme": "Knowledge — empiricist"
+    },
+    {
+      "id": "kant_knowledge",
+      "author": "Immanuel Kant",
+      "work": "Critique of Pure Reason",
+      "quote": "Thoughts without content are empty, intuitions without concepts are blind.",
+      "theme": "Knowledge — critical idealism"
+    }
+  ]
+}

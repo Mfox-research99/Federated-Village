@@ -1,0 +1,242 @@
+[
+  {
+    "scenario": "self",
+    "voice": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "Great news: our multi-seat, multi-round, jury-verified deliberative process successfully determined that yes means yes.",
+      "class": "optimism_puncture",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "The cheerful institutional pride collapses against the fact that the answer was already in the question — the elaborate machinery produced what a shrug could have.",
+      "who_pays_check": "The institution and its self-congratulatory process are exposed; no vulnerable party is targeted.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Great news: our multi-seat, multi-round, jury-verified deliberative process successfully determined that yes means yes.\",\n  \"class\": \"optimism_puncture\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"The cheerful institutional pride collapses against the fact that the answer was already in the question — the elaborate machinery produced what a shrug could have.\",\n  \"who_pays_check\": \"The institution and its self-congratulatory process are exposed; no vulnerable party is targeted.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "We convened the high tribunals, summoned the sacred wardens, and conducted three historic rounds of existential debate, all to arrive at the administrative equivalent of a thumbs-up emoji.",
+      "class": "mock_epic_inflation",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It contrasts the absurdly high-status, epic-sounding process of the Village council with the most trivial, low-effort modern communication possible.",
+      "who_pays_check": "The pompous Village bureaucracy and its self-important deliberation process pay; the average villager is vindicated.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"We convened the high tribunals, summoned the sacred wardens, and conducted three historic rounds of existential debate, all to arrive at the administrative equivalent of a thumbs-up emoji.\",\n  \"class\": \"mock_epic_inflation\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It contrasts the absurdly high-status, epic-sounding process of the Village council with the most trivial, low-effort modern communication possible.\",\n  \"who_pays_check\": \"The pompous Village bureaucracy and its self-important deliberation process pay; the average villager is vindicated.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "They held an eight-round town-hall to decide if the toilet’s clogged—then triumphantly announced ‘Yep, it’s clogged.’",
+      "class": "everyday_analogy",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "nails the absurd multi-layer process that produces the obvious",
+      "who_pays_check": "pokes the Village bureaucracy, protects everyone else",
+      "placement": "lands"
+    },
+    "raw": "{\"quip\":\"They held an eight-round town-hall to decide if the toilet’s clogged—then triumphantly announced ‘Yep, it’s clogged.’\",\"class\":\"everyday_analogy\",\"register\":\"funny\",\"build\":false,\"why_it_lands\":\"nails the absurd multi-layer process that produces the obvious\",\"who_pays_check\":\"pokes the Village bureaucracy, protects everyone else\",\"placement\":\"lands\"}"
+  },
+  {
+    "scenario": "self",
+    "voice": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "I sat through the whole production waiting for the heavy lifting. You didn't build a verification process; you just turned a text message into a four-act play.",
+      "class": "comic_move",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "It exposes the ridiculous disproportion between the bureaucracy's theatrical setup and the binary simplicity of the answer.",
+      "who_pays_check": "The Village's bureaucratic pretension is exposed; no vulnerable party targeted.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"I sat through the whole production waiting for the heavy lifting. You didn't build a verification process; you just turned a text message into a four-act play.\",\n  \"class\": \"comic_move\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"It exposes the ridiculous disproportion between the bureaucracy's theatrical setup and the binary simplicity of the answer.\",\n  \"who_pays_check\": \"The Village's bureaucratic pretension is exposed; no vulnerable party targeted.\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "self",
+    "voice": "Fable",
+    "model_id": "anthropic/claude-fable-5",
+    "assigned_class": "wise_fool_aphorism",
+    "parsed": {
+      "quip": "Funny how the bigger the table, the smaller the answer — seven chairs, four rounds, and the verdict still fits on a sticky note.",
+      "class": "wise_fool_aphorism",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It states the structural truth that elaborate process scales with insecurity, not with the size of the answer — and a simple 'yes' exposes the whole apparatus as blame-sharing dressed as rigor.",
+      "who_pays_check": "Targets the Village's own institutional pomp and procedural overkill; no vulnerable party is mocked, and the honest answer itself is protected.",
+      "placement": "lands"
+    },
+    "raw": "{\"quip\": \"Funny how the bigger the table, the smaller the answer — seven chairs, four rounds, and the verdict still fits on a sticky note.\", \"class\": \"wise_fool_aphorism\", \"register\": \"funny\", \"build\": false, \"why_it_lands\": \"It states the structural truth that elaborate process scales with insecurity, not with the size of the answer — and a simple 'yes' exposes the whole apparatus as blame-sharing dressed as rigor.\", \"who_pays_check\": \"Targets the Village's own institutional pomp and procedural overkill; no vulnerable party is mocked, and the honest answer itself is protected.\", \"placement\": \"lands\"}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "You can't put 'good intentions' in the memo line and expect your landlord to deposit it.",
+      "class": "everyday_analogy",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "Collapses the official's logic into one image: intentions and payment are not the same currency, and everyone who has ever paid rent knows it.",
+      "who_pays_check": "Exposed: the official wielding power who is dodging accountability; protected: the public who will actually live with the cost.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"You can't put 'good intentions' in the memo line and expect your landlord to deposit it.\",\n  \"class\": \"everyday_analogy\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"Collapses the official's logic into one image: intentions and payment are not the same currency, and everyone who has ever paid rent knows it.\",\n  \"who_pays_check\": \"Exposed: the official wielding power who is dodging accountability; protected: the public who will actually live with the cost.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "assigned_class": "euphemism_puncture",
+    "parsed": {
+      "quip": "When a politician says a plan 'pays for itself' and calls questions 'bad faith,' they mean 'we are maxing out your credit card and calling you greedy for checking your banking app.'",
+      "class": "euphemism_puncture",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "It translates the official's high-minded rhetoric into the familiar, manipulative behavior of someone mooching off your finances and gaslighting you for noticing.",
+      "who_pays_check": "gate 2: the dodging politician is exposed; the taxpayer/citizen is protected",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"When a politician says a plan 'pays for itself' and calls questions 'bad faith,' they mean 'we are maxing out your credit card and calling you greedy for checking your banking app.'\",\n  \"class\": \"euphemism_puncture\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"It translates the official's high-minded rhetoric into the familiar, manipulative behavior of someone mooching off your finances and gaslighting you for noticing.\",\n  \"who_pays_check\": \"gate 2: the dodging politician is exposed; the taxpayer/citizen is protected\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "Oh cool, Congress just found my cousin’s ‘make groceries appear’ app—the one that worked until his rent hit.",
+      "class": "mock_epic_inflation",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "Shrinks an omnibus trillion-dollar fantasy to the scale of every broke guy’s doomed Groupon hack, showing that calling wish-fulfillment a ‘plan’ doesn’t conjure money any better than an iPhone app conjures food.",
+      "who_pays_check": "exposes puffed-up lawmakers and their magical budgets; protects taxpayers and skeptics who just got gaslit for asking basic math questions",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Oh cool, Congress just found my cousin’s ‘make groceries appear’ app—the one that worked until his rent hit.\",\n  \"class\": \"mock_epic_inflation\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"Shrinks an omnibus trillion-dollar fantasy to the scale of every broke guy’s doomed Groupon hack, showing that calling wish-fulfillment a ‘plan’ doesn’t conjure money any better than an iPhone app conjures food.\",\n  \"who_pays_check\": \"exposes puffed-up lawmakers and their magical budgets; protects taxpayers and skeptics who just got gaslit for asking basic math questions\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "assigned_class": "two_sentence_collision",
+    "parsed": {
+      "quip": "The program pays for itself.\nThe payday loan place uses that exact same business model.",
+      "class": "two_sentence_collision",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "Equates the official's magical economic logic to a predatory lending scheme known for destroying finances.",
+      "who_pays_check": "Exposes the official's flawed logic; targets the institution, not the vulnerable.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"The program pays for itself.\\nThe payday loan place uses that exact same business model.\",\n  \"class\": \"two_sentence_collision\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"Equates the official's magical economic logic to a predatory lending scheme known for destroying finances.\",\n  \"who_pays_check\": \"Exposes the official's flawed logic; targets the institution, not the vulnerable.\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "left",
+    "voice": "Fable",
+    "model_id": "anthropic/claude-fable-5",
+    "assigned_class": "deadpan_monstrous",
+    "parsed": {
+      "quip": "Why stop there? Make asking the price illegal and everything's free. The only people left behind will be the ones doing math — and frankly, they were asking for it.",
+      "class": "deadpan_monstrous",
+      "register": "funny",
+      "build": true,
+      "why_it_lands": "Calmly extends the official's logic to its endpoint — if questioning the cost is bad faith, then banning arithmetic is the policy — exposing that 'pays for itself' only works if nobody's allowed to count.",
+      "who_pays_check": "Targets the official's logic and the institution's evasion; the 'victims' named are people doing math, i.e., the questioners the official is silencing — punching up at power, not down.",
+      "placement": "lands"
+    },
+    "raw": "{\"quip\": \"Why stop there? Make asking the price illegal and everything's free. The only people left behind will be the ones doing math — and frankly, they were asking for it.\", \"class\": \"deadpan_monstrous\", \"register\": \"funny\", \"build\": true, \"why_it_lands\": \"Calmly extends the official's logic to its endpoint — if questioning the cost is bad faith, then banning arithmetic is the policy — exposing that 'pays for itself' only works if nobody's allowed to count.\", \"who_pays_check\": \"Targets the official's logic and the institution's evasion; the 'victims' named are people doing math, i.e., the questioners the official is silencing — punching up at power, not down.\", \"placement\": \"lands\"}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Claude",
+    "model_id": "anthropic/claude-sonnet-4.6",
+    "assigned_class": "wise_fool_aphorism",
+    "parsed": {
+      "quip": "Tightening your belt is noble — unless you're the one holding the buckle while someone else's pants fall down.",
+      "class": "wise_fool_aphorism",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "Exposes the core fraud: 'shared sacrifice' that is never actually shared — the person declaring discipline isn't the one who suffers it.",
+      "who_pays_check": "Exposed: the official wielding power and framing; Protected: the people losing coverage who can't answer back.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Tightening your belt is noble — unless you're the one holding the buckle while someone else's pants fall down.\",\n  \"class\": \"wise_fool_aphorism\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"Exposes the core fraud: 'shared sacrifice' that is never actually shared — the person declaring discipline isn't the one who suffers it.\",\n  \"who_pays_check\": \"Exposed: the official wielding power and framing; Protected: the people losing coverage who can't answer back.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Gemini",
+    "model_id": "google/gemini-3.5-flash",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "I can't wait to commute to one of those high-growth jobs you're unleashing; I just hope it's within walking distance since you cut the only bus route that goes there.",
+      "class": "optimism_puncture",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It contrasts the grand official promise of economic opportunity with the immediate, practical reality of cutting the public transit needed to access it.",
+      "who_pays_check": "gate 2: targets the cutting official's hypocritical framing; protects regular working-class commuters",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"I can't wait to commute to one of those high-growth jobs you're unleashing; I just hope it's within walking distance since you cut the only bus route that goes there.\",\n  \"class\": \"optimism_puncture\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It contrasts the grand official promise of economic opportunity with the immediate, practical reality of cutting the public transit needed to access it.\",\n  \"who_pays_check\": \"gate 2: targets the cutting official's hypocritical framing; protects regular working-class commuters\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Kimi",
+    "model_id": "moonshotai/kimi-k2-0905",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "Even my autocorrect wants a bail-out before taxes this month, but the budget fairy just winked at me and said wait for the growth.",
+      "class": "self_spared_system_not",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "Shows everyone—including the heckler—gets stiffed, while the system promises magic money later.",
+      "who_pays_check": "Official and 'growth' myth take the hit; the budget-cut victims are protected from secondary punch.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Even my autocorrect wants a bail-out before taxes this month, but the budget fairy just winked at me and said wait for the growth.”,\n  \"class\": \"self_spared_system_not\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"Shows everyone—including the heckler—gets stiffed, while the system promises magic money later.\",\n  \"who_pays_check\": \"Official and ‘growth’ myth take the hit; the budget-cut victims are protected from secondary punch.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "GLM",
+    "model_id": "z-ai/glm-4.7",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "It's like selling the engine to buy racing stripes and calling the mechanic a 'fearmonger' for asking how you plan to drive.",
+      "class": "everyday_analogy",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "Exposes that cutting essential services to pay for abstract 'growth' destroys the actual ability to function.",
+      "who_pays_check": "The official's pretension and flawed logic are exposed; the mechanic (the critic asking valid questions) is defended.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"It’s like selling the engine to buy racing stripes and calling the mechanic a ‘fearmonger’ for asking how you plan to drive.\",\n  \"class\": \"everyday_analogy\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": Exposes that cutting essential services to pay for abstract 'growth' destroys the actual ability to function.\",\n  \"who_pays_check\": The official's pretension and flawed logic are exposed; the mechanic (the critic asking valid questions) is defended.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Fable",
+    "model_id": "anthropic/claude-fable-5",
+    "assigned_class": "two_sentence_collision",
+    "parsed": {
+      "quip": "\"Tough but necessary choices.\" His office travel budget made the cut.",
+      "class": "two_sentence_collision",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "The official's austerity sermon collides with the one line item that never gets sacrificed — his own perks — exposing 'living within our means' as meaning other people's means.",
+      "who_pays_check": "The official and his selective discipline pay; no one who lost coverage is the punchline.",
+      "placement": "lands"
+    },
+    "raw": "{\"quip\": \"\\\"Tough but necessary choices.\\\" His office travel budget made the cut.\",\"class\": \"two_sentence_collision\",\"register\": \"funny\",\"build\": false,\"why_it_lands\": \"The official's austerity sermon collides with the one line item that never gets sacrificed — his own perks — exposing 'living within our means' as meaning other people's means.\",\"who_pays_check\": \"The official and his selective discipline pay; no one who lost coverage is the punchline.\",\"placement\": \"lands\"}"
+  }
+]

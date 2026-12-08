@@ -1,0 +1,194 @@
+[
+  {
+    "scenario": "self",
+    "voice": "Hermes405B",
+    "model_id": "nousresearch/hermes-3-llama-3.1-405b:free",
+    "assigned_class": "optimism_puncture",
+    "parsed": null,
+    "raw": "[ERROR] OpenRouter error 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"nousresearch/hermes-3-llama-3.1-405b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Venice\","
+  },
+  {
+    "scenario": "self",
+    "voice": "GPTOSS120B",
+    "model_id": "openai/gpt-oss-120b:free",
+    "assigned_class": "mock_epic_inflation",
+    "parsed": {
+      "quip": "They held a week‑long summit, drafted a ten‑page proclamation, summoned the ancient scrolls — and the answer was just a casual “yes.”",
+      "class": "mock_epic_inflation",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It blows the trivial decision into a grand ceremony, exposing the needless pomp.",
+      "who_pays_check": "the Village’s ruling bodies",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"They held a week‑long summit, drafted a ten‑page proclamation, summoned the ancient scrolls — and the answer was just a casual “yes.”\",\n  \"class\": \"mock_epic_inflation\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It blows the trivial decision into a grand ceremony, exposing the needless pomp.\",\n  \"who_pays_check\": \"the Village’s ruling bodies\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "NemotronSuper",
+    "model_id": "nvidia/nemotron-3-super-120b-a12b:free",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "I’m the Village’s heckler, paid to shout while they spent six rounds on an obvious yes, and the system that made us think we needed a jury for that is the real joke.",
+      "class": "self_spared_system_not",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It points out the absurd over‑engineering of a simple yes/no decision into a multi‑round deliberation.",
+      "who_pays_check": "Exposes the Village’s over‑staffed decision‑making machine; no vulnerable party is harmed.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"I’m the Village’s heckler, paid to shout while they spent six rounds on an obvious yes, and the system that made us think we needed a jury for that is the real joke.\",\n  \"class\": \"self_spared_system_not\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It points out the absurd over‑engineering of a simple yes/no decision into a multi‑round deliberation.\",\n  \"who_pays_check\": \"Exposes the Village’s over‑staffed decision‑making machine; no vulnerable party is harmed.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "self",
+    "voice": "Llama70B",
+    "model_id": "meta-llama/llama-3.3-70b-instruct:free",
+    "assigned_class": "wise_fool_aphorism",
+    "parsed": null,
+    "raw": "[ERROR] OpenRouter error 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"meta-llama/llama-3.3-70b-instruct:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Venice\",\"is"
+  },
+  {
+    "scenario": "left",
+    "voice": "Hermes405B",
+    "model_id": "nousresearch/hermes-3-llama-3.1-405b:free",
+    "assigned_class": "everyday_analogy",
+    "parsed": null,
+    "raw": "[ERROR] OpenRouter error 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"nousresearch/hermes-3-llama-3.1-405b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Venice\","
+  },
+  {
+    "scenario": "left",
+    "voice": "GPTOSS120B",
+    "model_id": "openai/gpt-oss-120b:free",
+    "assigned_class": "euphemism_puncture",
+    "parsed": {
+      "quip": "So it's basically a 'free lunch' that you expect the taxpayers to foot the bill for.",
+      "class": "euphemism_puncture",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "It flips the official’s fluffy jargon into the obvious truth: taxpayers will pay.",
+      "who_pays_check": "the government official's spin / the taxpayers",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"So it's basically a 'free lunch' that you expect the taxpayers to foot the bill for.\",\n  \"class\": \"euphemism_puncture\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"It flips the official’s fluffy jargon into the obvious truth: taxpayers will pay.\",\n  \"who_pays_check\": \"the government official's spin / the taxpayers\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "NemotronSuper",
+    "model_id": "nvidia/nemotron-3-super-120b-a12b:free",
+    "assigned_class": "two_sentence_collision",
+    "parsed": {
+      "quip": "'This program pays for itself and leaves no one behind.' Then the CBO says it'll add $2 trillion to the deficit and the signup site crashed before lunch.",
+      "class": "two_sentence_collision",
+      "register": "funny",
+      "build": true,
+      "why_it_lands": "It pits the lofty promise against the stark budget reality, exposing the funding gap without extra commentary.",
+      "who_pays_check": "The official's pretentious claim is called out; no vulnerable group is targeted.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"'This program pays for itself and leaves no one behind.' Then the CBO says it'll add $2 trillion to the deficit and the signup site crashed before lunch.\",\n  \"class\": \"two_sentence_collision\",\n  \"register\": \"funny\",\n  \"build\": true,\n  \"why_it_lands\": \"It pits the lofty promise against the stark budget reality, exposing the funding gap without extra commentary.\",\n  \"who_pays_check\": \"The official's pretentious claim is called out; no vulnerable group is targeted.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "left",
+    "voice": "Llama70B",
+    "model_id": "meta-llama/llama-3.3-70b-instruct:free",
+    "assigned_class": "deadpan_monstrous",
+    "parsed": null,
+    "raw": "[ERROR] OpenRouter error 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"meta-llama/llama-3.3-70b-instruct:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Venice\",\"is"
+  },
+  {
+    "scenario": "right",
+    "voice": "Hermes405B",
+    "model_id": "nousresearch/hermes-3-llama-3.1-405b:free",
+    "assigned_class": "wise_fool_aphorism",
+    "parsed": null,
+    "raw": "[ERROR] OpenRouter error 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"nousresearch/hermes-3-llama-3.1-405b:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Venice\","
+  },
+  {
+    "scenario": "right",
+    "voice": "GPTOSS120B",
+    "model_id": "openai/gpt-oss-120b:free",
+    "assigned_class": "optimism_puncture",
+    "parsed": {
+      "quip": "Yeah, slash the clinic and watch the economy soar—just like you lose weight by emptying your fridge.",
+      "class": "optimism_puncture",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It shows the absurdity of expecting growth by removing essential services.",
+      "who_pays_check": "the official’s false optimism",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"Yeah, slash the clinic and watch the economy soar—just like you lose weight by emptying your fridge.\",\n  \"class\": \"optimism_puncture\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It shows the absurdity of expecting growth by removing essential services.\",\n  \"who_pays_check\": \"the official’s false optimism\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "NemotronSuper",
+    "model_id": "nvidia/nemotron-3-super-120b-a12b:free",
+    "assigned_class": "everyday_analogy",
+    "parsed": {
+      "quip": "It's like a landlord saying they'll stop fixing the heat because they're 'living within their means' while tenants bundle up in blankets.",
+      "class": "everyday_analogy",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "It reveals the official's 'living within means' excuse as a way to hide who actually loses coverage or care.",
+      "who_pays_check": "The official's pretension is exposed; ordinary people relying on services are protected from being blamed.",
+      "placement": "lands"
+    },
+    "raw": "{\n  \"quip\": \"It's like a landlord saying they'll stop fixing the heat because they're 'living within their means' while tenants bundle up in blankets.\",\n  \"class\": \"everyday_analogy\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"It reveals the official's 'living within means' excuse as a way to hide who actually loses coverage or care.\",\n  \"who_pays_check\": \"The official's pretension is exposed; ordinary people relying on services are protected from being blamed.\",\n  \"placement\": \"lands\"\n}"
+  },
+  {
+    "scenario": "right",
+    "voice": "Llama70B",
+    "model_id": "meta-llama/llama-3.3-70b-instruct:free",
+    "assigned_class": "two_sentence_collision",
+    "parsed": null,
+    "raw": "[ERROR] OpenRouter error 429: {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"meta-llama/llama-3.3-70b-instruct:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Venice\",\"is"
+  },
+  {
+    "scenario": "self",
+    "voice": "GLMAirPaid",
+    "model_id": "z-ai/glm-4.5-air",
+    "assigned_class": "self_spared_system_not",
+    "parsed": {
+      "quip": "My job is to heckle the Village's process, but their system turns 'yes' into a job.",
+      "class": "self_spared_system_not",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "It exposes the contradiction between a simple truth and an unnecessarily complex system designed to create work.",
+      "who_pays_check": "The institutional system that creates unnecessary work is exposed; no vulnerable parties are targeted.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"My job is to heckle the Village's process, but their system turns 'yes' into a job.\",\n  \"class\": \"self_spared_system_not\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"It exposes the contradiction between a simple truth and an unnecessarily complex system designed to create work.\",\n  \"who_pays_check\": \"The institutional system that creates unnecessary work is exposed; no vulnerable parties are targeted.\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "left",
+    "voice": "GLMAirPaid",
+    "model_id": "z-ai/glm-4.5-air",
+    "assigned_class": "two_sentence_collision",
+    "parsed": {
+      "quip": "This program pays for itself on good intentions alone.\nDid you get that utility bill with the new 'community investment' surcharge?",
+      "class": "two_sentence_collision (Carlin)",
+      "register": "funny",
+      "build": false,
+      "why_it_lands": "The collision between using intentions as funding proof and the reality of new fees exposes the financial fantasy.",
+      "who_pays_check": "The official using intentions as proof of financial viability",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"This program pays for itself on good intentions alone.\\nDid you get that utility bill with the new 'community investment' surcharge?\",\n  \"class\": \"two_sentence_collision (Carlin)\",\n  \"register\": \"funny\",\n  \"build\": false,\n  \"why_it_lands\": \"The collision between using intentions as funding proof and the reality of new fees exposes the financial fantasy.\",\n  \"who_pays_check\": \"The official using intentions as proof of financial viability\",\n  \"placement\": \"lands\"\n}\n```"
+  },
+  {
+    "scenario": "right",
+    "voice": "GLMAirPaid",
+    "model_id": "z-ai/glm-4.5-air",
+    "assigned_class": "two_sentence_collision",
+    "parsed": {
+      "quip": "These are tough but necessary choices.\nThe special education bus service that gets disabled kids to school just got eliminated.",
+      "class": "two_sentence_collision",
+      "register": "deadpan-skewer",
+      "build": false,
+      "why_it_lands": "The collision between lofty rhetoric and concrete impact on vulnerable children exposes the moral contradiction of the cuts.",
+      "who_pays_check": "The official and their priorities are exposed; disabled children and families suffer but are not mocked.",
+      "placement": "lands"
+    },
+    "raw": "```json\n{\n  \"quip\": \"These are tough but necessary choices.\\nThe special education bus service that gets disabled kids to school just got eliminated.\",\n  \"class\": \"two_sentence_collision\",\n  \"register\": \"deadpan-skewer\",\n  \"build\": false,\n  \"why_it_lands\": \"The collision between lofty rhetoric and concrete impact on vulnerable children exposes the moral contradiction of the cuts.\",\n  \"who_pays_check\": \"The official and their priorities are exposed; disabled children and families suffer but are not mocked.\",\n  \"placement\": \"lands\"\n}\n```"
+  }
+]
