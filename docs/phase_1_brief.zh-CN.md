@@ -4,7 +4,8 @@ source_commit: a005de4
 license: CC BY 4.0
 draft: Minerva (GLM-5.3-flash)
 date: 2026-12-09
-disclosure: >- 本译文不随英文更新维护；两者不一致时以英文为准。
+disclosure: >-
+  本译文不随英文更新维护；两者不一致时以英文为准。
   本文件为 docs/phase_1_brief.md 的 zh-CN 双语译本。原文以英文撰写（CC BY 4.0）。
   译文由 Minerva (GLM-5.3-flash) 于 2026-12-09 起草，未经人工审校；
   可能存在不准确之处。代码块、标识符与文件名保留英文原文。

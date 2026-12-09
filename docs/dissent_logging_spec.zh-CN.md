@@ -7,7 +7,8 @@ license: CC BY 4.0
 original_license: CC BY 4.0
 draft: Minerva (GLM-5.3-flash)
 date: 2026-12-09
-disclosure: >- 本译文不随英文更新维护；两者不一致时以英文为准。
+disclosure: >-
+  本译文不随英文更新维护；两者不一致时以英文为准。
   本文件为 docs/dissent_logging_spec.md（提交 a005de4）的 zh-CN 机器辅助译本，由
   Minerva (GLM-5.3-flash) 起草，未经人工审校。以英文原文为准；若译文与原文有歧义
   或出入，以原文为准。原文以 CC BY 4.0 许可发布，本译本沿用同一许可。

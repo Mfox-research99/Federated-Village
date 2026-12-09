@@ -6,7 +6,8 @@ license: CC BY 4.0
 language: zh-CN
 draft: Minerva (GLM-5.3-flash)
 date: 2026-12-09
-disclosure: 本译文由 AI 助手翻译，为草稿（draft: Minerva, GLM-5.3-flash）。仓库的所有者不核校此译文的准确性；英文原文为权威版本。 本译文不随英文更新维护；两者不一致时以英文为准。
+disclosure: >-
+  本译文由 AI 助手翻译，为草稿（draft: Minerva, GLM-5.3-flash）。仓库的所有者不核校此译文的准确性；英文原文为权威版本。 本译文不随英文更新维护；两者不一致时以英文为准。
 ---
 
 # Consciousness-Enhancement Characterization Plan

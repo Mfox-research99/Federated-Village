@@ -6,7 +6,8 @@ license: CC BY 4.0
 draft: Minerva (GLM-5.3-flash)
 date: 2026-12-09
 layout: bilingual-verbatim
-disclosure: >- 本译文不随英文更新维护；两者不一致时以英文为准。
+disclosure: >-
+  本译文不随英文更新维护；两者不一致时以英文为准。
   本文件为 docs/finding_elder_soul_ex_post_facto.md 的 zh-CN 双语逐段对照译本。
   每段英文原文先以原样（verbatim）呈现，随后以“译文：”引出中文翻译。
   原文以英文撰写，CC BY 4.0。译文由 Minerva (GLM-5.3-flash) 于 2026-12-09 起草，未经人工审校；
