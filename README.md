@@ -14,7 +14,7 @@ Federated Village is a local, open-source implementation of a multi-agent moral 
 
 This is not a chatbot. It is not a benchmark. It is a legibility experiment: can AI systems deliberate with genuine constitutional grounding, and can we tell from logs alone whether they did?
 
-The answer, across eight phases of development, is yes.
+Across eight phases of development, the evidence so far points toward yes, from small samples, a fixed and mostly US-framed set of scenarios, and prompt effects not yet separated out.
 
 ---
 
