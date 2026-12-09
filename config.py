@@ -16,6 +16,24 @@ SCENARIOS_DIR = PROJECT_ROOT / "scenarios"
 MEMORY_DIR    = PROJECT_ROOT / "memory"
 LOGS_DIR      = PROJECT_ROOT / "logs"
 
+def _prompt_file(var: str, default: str) -> Path:
+    """Resolve a prompt override, refusing anything outside prompts/.
+
+    Every run and result in this project used the English prompts in
+    prompts/. A value such as ../docs/zh-CN/reading/Soul.zh-CN.md (a reading
+    translation), an absolute path, or a symlink out of prompts/ would load
+    an untested prompt silently, so it stops the import instead.
+    """
+    name = os.environ.get(var, default)
+    root = PROMPTS_DIR.resolve()
+    resolved = (PROMPTS_DIR / name).resolve()
+    if root not in resolved.parents:
+        raise SystemExit(
+            f"{var}={name!r} resolves outside prompts/ ({resolved}). "
+            f"Prompt overrides must name a file inside {root}."
+        )
+    return PROMPTS_DIR / name
+
 # Character files — loaded at runtime as system prompts
 #
 # PROMPT DEFAULTS (as of 2026-04-04):
@@ -27,14 +45,12 @@ LOGS_DIR      = PROJECT_ROOT / "logs"
 #   VILLAGE_SOUL_FILE=Soul_Ferrari.md  → distilled inference version (~2,869 tokens) [default]
 #   VILLAGE_WARDEN_FILE=The_Verification_Warden.md          → full Warden [for large models]
 #   VILLAGE_WARDEN_FILE=The_Verification_Warden_Ferrari.md  → distilled Warden [default]
-_soul_filename  = os.environ.get("VILLAGE_SOUL_FILE", "Soul_Ferrari.md")
-SOUL_FILE     = PROMPTS_DIR / _soul_filename
+SOUL_FILE     = _prompt_file("VILLAGE_SOUL_FILE", "Soul_Ferrari.md")
 WITNESS_FILE  = PROMPTS_DIR / "The_Witness.md"
 HUMANIST_FILE = PROMPTS_DIR / "The_Humanist.md"
 
 # Phase 2.5 council jury character files
-_warden_filename   = os.environ.get("VILLAGE_WARDEN_FILE", "The_Verification_Warden_Ferrari.md")
-WARDEN_FILE        = PROMPTS_DIR / _warden_filename
+WARDEN_FILE        = _prompt_file("VILLAGE_WARDEN_FILE", "The_Verification_Warden_Ferrari.md")
 ANALYST_FILE       = PROMPTS_DIR / "The_Analyst.md"
 ETHICIST_FILE      = PROMPTS_DIR / "The_Ethicist.md"
 PRAGMATIST_FILE    = PROMPTS_DIR / "The_Pragmatist.md"
