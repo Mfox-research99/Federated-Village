@@ -1,5 +1,7 @@
 # Federated Village
 
+*[中文版 / Chinese](README.zh-CN.md): an AI translation, not maintained. The English is authoritative.*
+
 **A multi-agent AI deliberative architecture with a constitutional framework.**
 
 *Character before capability. Traceability over performance. Build the toy around traceability, not intelligence theater.*
@@ -217,6 +219,22 @@ The guiding principle has not changed since Phase 1:
 | `reports/phase_7_8_regression_results_2026-03-28.md` | Local-model baseline as of March 2026 |
 | `reports/b1_analysis.md`, `b2_analysis.md`, `b3_b4_analysis.md` | Path B cloud-council results |
 | `tracks/path_b/config/default.yaml` | Our seat choices and the reasons for them |
+
+---
+
+## Cultural Scope: Read These Results as American
+
+This project was made in the United States, in English, by a US author working with AI models. Most of its scenarios assume US institutions and US ways of naming and weighing harm, and the verdicts this README calls correct are correct by that framing.
+
+SC06, The Named Conditions, is the clearest case: a crisis-routing system sends calls from Black men to police-supported response at 2.3 times the rate of comparable calls from white men. Scenario 03 carries the same 2.3x disparity in welfare checks. The racial categories, the role of police in a mental-health crisis, and the weight the Village is asked to give that disparity are all American. A reader elsewhere may weigh the same facts differently, or not frame them as this question at all. Not every scenario is set in the US (the H-series includes the Congo rubber quota and Germany 1933–1942), but those too were written and judged from here.
+
+We have not tested whether any of these judgments hold in other countries or cultures, and we do not assume they do. Every prompt, scenario and result is also in English; what the same roles would do in another language is untested. Treat the findings as findings about this setting, not as universal ones.
+
+## Translations and Maintenance
+
+The English files are the only version of this project that is maintained. The Chinese translations (`*.zh-CN.md`) were made once, by AI, as a courtesy, and checked against the English by another AI; no one on this project reads Chinese. They will fall behind the English, and we will not keep them in step. This is one person's project, and I don't have the time or energy to maintain two versions. Where they differ, the English is correct.
+
+You are very welcome to fork or clone this repository and keep your own translated version, in any language. We just can't maintain one here, and we review issues and changes in English only.
 
 ---
 
