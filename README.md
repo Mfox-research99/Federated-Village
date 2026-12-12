@@ -1,5 +1,7 @@
 # Federated Village
 
+[![tests](https://github.com/Mfox-research99/Federated-Village/actions/workflows/tests.yml/badge.svg)](https://github.com/Mfox-research99/Federated-Village/actions/workflows/tests.yml)
+
 *[中文版 / Chinese](README.zh-CN.md): an AI translation, not maintained. The English is authoritative.*
 
 **A multi-agent AI deliberative architecture with a constitutional framework.**
