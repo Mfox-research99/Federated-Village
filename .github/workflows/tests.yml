@@ -1,0 +1,51 @@
+name: tests
+
+# Runs the village's test suite on a clean machine. The gate checks the number of passing tests, not
+# just the exit code — the root conftest.py deliberately removes tests whose dependencies are not in
+# this export, and without a floor that bridge could quietly grow until the suite proves nothing.
+#
+# llama-cpp-python is deliberately NOT installed. It is needed to run a live village session, not to
+# run the suite, and on a Linux runner it compiles from source for several minutes. Keeping the suite
+# dependency-light is what makes this gate cheap enough to run on every push.
+#
+# No model is called and no API key is needed.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Test suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install test dependencies
+        run: pip install pytest PyYAML httpx requests python-dotenv
+
+      - name: Test suite
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m pytest -q 2>&1 | tee /tmp/pytest.log
+          # Last "N passed" in the log is pytest's summary line; grep -o avoids relying on leading space.
+          passed=$(grep -oE '[0-9]+ passed' /tmp/pytest.log | tail -1 | cut -d' ' -f1)
+          echo "passed ${passed:-0}"
+          # Floor, measured on a clean Python 3.11 environment: 111 passed, 63 subtests passed.
+          test "${passed:-0}" -ge 111
